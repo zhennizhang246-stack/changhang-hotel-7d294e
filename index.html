@@ -3,7 +3,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>武汉长航酒店概念设计汇报｜电脑横版</title><meta name="description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=harbor6"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜电脑横版"><meta property="og:description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=harbor6"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
+<title>武汉长航酒店概念设计汇报｜电脑横版</title><meta name="description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=boarding7"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜电脑横版"><meta property="og:description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=boarding7"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -1171,6 +1171,39 @@ ${homes}
 <g class="sailing"><g transform="translate(156 215)"><g class="sail">${yacht}</g><g class="water" stroke-width=".7">${glints(39,0,8,29,53)}</g></g></g>
 </svg>`
 stage.prepend(port)
+
+const quay=port.querySelector('svg')
+const ns='http://www.w3.org/2000/svg'
+const people=document.createElementNS(ns,'g')
+quay.append(people)
+people.innerHTML='<path fill="#f0ebde" stroke="#28446a" d="M1448 204L1488 225H1497L1457 204Z"/><path d="M1450 204v-8l40 21v8M1470 215v-8"/><path fill="#203959" d="M1499 225v-12h7v12Z"/>'
+const travelers=[0,1,2,3,4].map(i=>{
+ const g=document.createElementNS(ns,'g')
+ const c=['#173357','#785e44','#294873','#193457','#526985'][i]
+ g.innerHTML='<ellipse cx="0" cy="0" rx="5" ry=".65" fill="#253b59" opacity=".24" stroke="none"/><path stroke="'+c+'" fill="none" stroke-width="1.8" stroke-linecap="round"/><path fill="'+c+'" stroke="none" d="M-2 -15Q0 -17 2 -14L3 -7H-2Z"/><circle cy="-18" r="2.3" fill="'+c+'" stroke="none"/><path stroke="'+c+'" stroke-width="1.5" fill="none"/>'+(i%2===0?'<path d="M-4 -10L-8 -6" stroke-width=".9"/><rect x="-11" y="-6" width="5" height="5.5" rx=".8" fill="'+c+'"/>':'')
+ people.append(g);return g
+})
+function walk(t){
+ travelers.forEach((g,i)=>{
+ const strolling=i===4
+ const phase=(t/1000+i*5.25)%21
+ const d=phase*14
+ let x,y,dir=1
+ if(strolling){const u=(t/1000+2)%14;dir=u<7?1:-1;x=1268+Math.min(u,14-u)*6;y=204}
+ else if(d<183){x=1270+d;y=204}
+ else if(d<228){x=1453+(d-183)*.89;y=204+(d-183)*.46}
+ else{x=1493+Math.min(10,d-228);y=225}
+ const step=t*(strolling?.0048:.0067)+i,leg=Math.sin(step)*3.4,lift=Math.cos(step)
+ const scale=strolling?.82:1-i*.036
+ g.setAttribute('opacity',strolling?1:Math.max(0,Math.min(1,d/9,(240-d)/7)))
+ g.setAttribute('transform','translate('+x+' '+(y-.6*Math.abs(lift))+') scale('+(dir*scale)+' '+scale+')')
+ g.children[1].setAttribute('d','M0 -8L'+(leg*.5+1)+' -4L'+leg+' '+(-1.7*Math.max(0,lift))+' M0 -8L'+(1-leg*.5)+' -4L'+(-leg)+' '+(-1.7*Math.max(0,-lift)))
+ g.children[4].setAttribute('d','M0 -14L'+(-leg*.62)+' -10l2 2 M0 -14L'+(leg*.62)+' -10l2 2')
+ })
+ if(!reduced.matches)requestAnimationFrame(walk)
+}
+walk(0)
+
 function reveal(svg,i){
  if(reduced.matches||!svg||i!==current)return
  const nodes=[...svg.querySelectorAll('path,image,text')]
