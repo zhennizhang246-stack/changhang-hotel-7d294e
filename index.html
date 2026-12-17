@@ -3,7 +3,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>武汉长航酒店概念设计汇报｜电脑横版</title><meta name="description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=share1"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜电脑横版"><meta property="og:description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=share1"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
+<title>武汉长航酒店概念设计汇报｜电脑横版</title><meta name="description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=motion1"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜电脑横版"><meta property="og:description" content="武汉长航酒店室内设计提案，涵盖前期调研、概念设计、专项设计与投资模型。建议横屏查看。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/index.html?v=motion1"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -831,7 +831,28 @@ nav{bottom:2%}
 .hero{width:100%;min-height:0;flex:1;object-fit:cover;object-position:48% center}
 @media(max-aspect-ratio:4/3){.stage .plate .frame{touch-action:pan-x pinch-zoom}}.stage .plate .frame.aerial{touch-action:pinch-zoom}.stage:before{opacity:.4}
 .plate:not(.active){visibility:hidden}
-</style><style>#status{z-index:40;background:var(--paper)}.plate .frame{overscroll-behavior:contain}</style></head>
+</style><style>#status{z-index:40;background:var(--paper)}.plate .frame{overscroll-behavior:contain}</style>
+<style>
+.stage:not(.first) .plate .frame{inset:0 0 48px;overflow:hidden;display:block}
+.stage:not(.first) .plate .frame>svg{width:100%!important;height:100%!important}
+.stage:not(.first) nav{height:48px;border-top:1px solid var(--ink);background:var(--paper)}
+#curtain,.rail{position:absolute;pointer-events:none;overflow:hidden}
+#curtain{inset:0;z-index:28;background:var(--ink);color:var(--paper);visibility:hidden;display:grid;place-items:center}
+#curtain svg{width:min(80vw,115vh);height:auto}
+#curtain b{position:absolute;bottom:13%;font:400 clamp(20px,3vw,52px) 'Newsreader',serif;letter-spacing:.13em}
+#curtain small{position:absolute;top:12%;font:14px 'DM Mono',monospace;letter-spacing:.2em}
+.rail{top:0;bottom:48px;width:calc(50vw - 66.667vh + 30px);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:28px;z-index:4}
+.rail svg{width:92%}.rail small{font:12px 'DM Mono',monospace;letter-spacing:.18em;writing-mode:vertical-rl}
+#starboard{right:0}#port{left:0}
+.first .rail{display:none}
+@media(max-aspect-ratio:3/2){.rail{display:none}}
+@media(prefers-reduced-motion:no-preference){
+.pixel-glitch svg rect{animation:rise 1s cubic-bezier(.22,.8,.2,1) backwards}
+.s-cover.active .titlewrap{animation:rise .75s ease-out}
+@keyframes rise{from{transform:translateY(25px);opacity:0}to{transform:none;opacity:1}}
+}
+</style>
+</head>
 <body><img src="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg" alt="" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" fetchpriority="low">
 <!-- Reusable SVG that draws the staircase of vertical-scanline blocks.
      Used on cover, chapter divider, quote, and colophon. -->
@@ -919,7 +940,7 @@ nav{bottom:2%}
     if (i > slides.length - 1) i = slides.length - 1;
     slides[current].classList.remove('active');
     slides[i].classList.add('active');
-    current = i;paint();
+    flip(current,i);current = i;paint();
   }
   document.addEventListener('keydown', (e) => {
     if(e.target.matches('select'))return;if(!full.hidden){if(e.key==='Escape')full.hidden=true;return}if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(current + 1); }
@@ -951,7 +972,7 @@ function render(el,i){
 
  el.innerHTML=(el===full.firstChild?pages[i].replaceAll('p'+i+'_','full'+i+'_'):pages[i]).replace(/art\/[a-f0-9]+\.webp/g,key=>assets[key]||key)
  const svg=el.firstElementChild
- if(el!==full.firstChild&&i===6){
+ if(false){
  const photo=svg.querySelector('image[width="3798"]')
  const hero=document.createElement('img');hero.className='hero';hero.src=photo.getAttribute('xlink:href');hero.alt='长航酒店建筑航拍'
  photo.parentNode.remove();el.append(hero);el.classList.add('aerial')
@@ -990,6 +1011,53 @@ document.addEventListener('touchend',e=>{if(!getSelection().isCollapsed||!t||win
  const box=slides[current].firstChild
  if(current&&current!==6&&((Math.abs(x)>Math.abs(y)&&box.scrollWidth>box.clientWidth+1)||(Math.abs(y)>=Math.abs(x)&&box.scrollHeight>box.clientHeight+1)))return
  if(Math.abs(d)>35){e.preventDefault();show(current+Math.sign(d))}},{passive:false})
+
+const motifs=[
+[1,'在汉口，靠岸一晚','HANKOU','ship'],
+[3,'沿江大道 147 号','RIVERFRONT','bank'],
+[26,'在汉口，靠岸一晚','ARRIVAL','ship'],
+[40,'空间与动线','SPATIAL PLAN','plan'],
+[52,'长江客轮','RIVER LINER','port'],
+[55,'江城湖石','CARVED BY WATER','stone'],
+[61,'长航酒店','CHANG HANG','bank'],
+[85,'专项设计','LIGHT & DETAIL','port'],
+[104,'投资模型','INVESTMENT','plan'],
+[121,'在汉口，靠岸一晚','HANKOU','ship']]
+const curtain=document.createElement('div');curtain.id='curtain';stage.append(curtain)
+const rails=['port','starboard'].map(id=>{let el=document.createElement('div');el.id=id;el.className='rail';stage.append(el);return el})
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+function mark(kind,n){
+ let lines=''
+ const path=d=>'<path pathLength="1" d="'+d+'"/>'
+ const circle=(x,y,r)=>'<circle pathLength="1" cx="'+x+'" cy="'+y+'" r="'+r+'"/>'
+ if(kind==='ship')lines=path('M87 158H512L463 198H131Z M147 158V116H443L464 158 M195 116V85H396V116 M248 85L241 48H269L280 85 M333 85V31L372 44L333 52')+rep(14,i=>circle(172+19*i,137,4))+rep(8,i=>path('M'+(216+i*22)+' 96v12'))
+ if(kind==='bank')lines=path('M126 204V77L285 32L474 72V204M107 80L285 25L490 73M285 32V202')+rep(4,i=>path('M126 '+(90+i*33)+'L285 '+(55+i*37)+'L474 '+(86+i*34)))+rep(4,j=>rep(10,i=>path('M'+(139+34*i)+' '+(95+j*33-Math.max(0,30-6*Math.abs(i-4)))+'v18h14v-18Z')))
+ if(kind==='port')lines=[110,99,81].map(r=>circle(300,123,r)).join('')+rep(12,i=>circle(300+90*Math.cos(i*Math.PI/6),123+90*Math.sin(i*Math.PI/6),3))+path('M225 139Q260 120 300 140T375 140M234 157Q270 138 300 157T366 157 M240 106H360')+circle(324,84,13)
+ if(kind==='stone')lines=rep(10,i=>'<g transform="translate(300 123) scale('+(1-i*.065)+') translate(-300 -123)">'+path('M132 187C92 122 230 136 199 74S287 4 342 53S520 21 453 102S529 213 367 196S196 238 132 187Z')+'</g>')
+ if(kind==='plan')lines=path('M112 31H481V197H112Z M127 46H466V182H127Z M127 102H466 M127 125H466 M268 46V102 M332 125V182')+rep(6,i=>path('M'+(166+i*52)+' 46v39a17 17 0 0 1 -17 17 M'+(166+i*52)+' 182v-40a17 17 0 0 0 17 -17'))
+ if(kind!=='port')lines+=rep(3,i=>path('M25 '+(214+i*10)+'q36 -9 70 0t70 0t70 0t70 0t70 0t70 0t70 0t70 0'))
+ return '<svg viewBox="0 0 610 250" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">'+lines+'</svg>'
+}
+function flip(old,i){
+ const n=i+1,[start,cn,en,kind]=motifs.filter(m=>m[0]<=n).pop()
+ const art=mark(kind,n)
+ rails[0].innerHTML='<small>'+en+'</small>'+art
+ rails[1].innerHTML=mark(n%2?'port':'stone')+'<small>'+cn+'</small>'
+ if(reduced.matches||i===old)return
+ const big=old===0||n===start||Math.abs(i-old)>1
+ const duration=big?1320:780
+ const dir=i>old?1:-1
+ curtain.getAnimations().forEach(a=>a.cancel())
+ curtain.innerHTML='<small>'+en+'   /   '+String(n).padStart(3,'0')+'</small>'+art+'<b>'+cn+'</b>'
+ curtain.animate([{visibility:'visible',transform:'translateX('+dir*101+'%)'},{visibility:'visible',transform:'none',offset:.24},{visibility:'visible',transform:'none',offset:.69},{visibility:'visible',transform:'translateX('+(-dir*101)+'%)'}],{duration,easing:'linear'})
+ curtain.querySelectorAll('path,circle').forEach((e,k)=>e.animate([{strokeDasharray:1,strokeDashoffset:1},{strokeDasharray:1,strokeDashoffset:0}],{duration:duration*.44,delay:duration*.11+(k%6)*12,fill:'both'}))
+ slides[i].animate([{opacity:0,transform:'translateX('+dir*32+'px)'},{opacity:1,transform:'none'}],{duration:duration*.42,delay:duration*.52,fill:'backwards'})
+ rails.forEach(el=>el.animate([{opacity:0,transform:'translateY(34px)'},{opacity:1,transform:'none'}],{delay:duration*.75,duration:520,fill:'backwards'}))
+}
+let wheelAt=0
+document.addEventListener('wheel',e=>{if(!full.hidden||e.ctrlKey||Math.abs(e.deltaY)<18||Date.now()-wheelAt<950)return;wheelAt=Date.now();show(current+Math.sign(e.deltaY))},{passive:true})
+
 paint()
 </script></body>
 </html>
