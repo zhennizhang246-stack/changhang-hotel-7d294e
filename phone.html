@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>武汉长航酒店概念设计汇报</title>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,300;1,400;1,500&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
+<style>
+  :root {
+    --paper:    #F0EBDE;   /* warm cream / ivory paper canvas */
+    --paper-2:  #E6E0CE;
+    --ink:      #1F2BE0;   /* electric cobalt / royal blue */
+    --ink-soft: #5560E5;   /* lighter cobalt for secondary marks */
+    --grid:     rgba(31, 43, 224, 0.10);  /* very faint blue grid */
+    --rule:     #1F2BE0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; background: #0a0a0a; }
+  body {
+    font-family: 'Hanken Grotesk', 'Helvetica Neue', sans-serif;
+    color: var(--ink);
+    overflow: hidden;
+  }
+
+  /* Deck wrapper — fills the viewport */
+  .deck { position: fixed; inset: 0; display: grid; place-items: center; }
+  .stage {
+    position: relative;
+    width: 100vw; height: 100vh;
+    overflow: hidden;
+    background: var(--paper);
+  }
+
+  /* Graph-paper grid behind every slide */
+  .stage::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, var(--grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+    background-size: clamp(28px, 2.2vw, 44px) clamp(28px, 2.2vw, 44px);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .slide {
+    position: absolute; inset: 0;
+    opacity: 0; pointer-events: none;
+    transition: opacity 280ms ease;
+    z-index: 2;
+  }
+  .slide.active { opacity: 1; pointer-events: auto; }
+
+  /* ─── TYPE SYSTEM ──────────────────────────────────────────── */
+  .disp {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    line-height: 0.92;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+  }
+  .body-tx {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .micro {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--ink);
+  }
+  .mono {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-weight: 400;
+    color: var(--ink);
+  }
+
+  /* Single page-number marker, shared across slides.
+     Sits ABOVE the bottom hairline rule, with deliberate space between the
+     two so the chrome elements don't collide on any slide. */
+  .pagenum {
+    position: absolute;
+    right: clamp(28px, 2.4vw, 48px);
+    bottom: clamp(48px, 4.8vh, 76px);
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(11px, 0.82vw, 13px);
+    color: var(--ink);
+    letter-spacing: 0.06em;
+    z-index: 9;
+  }
+
+  /* Top + bottom slim hairlines that frame each slide.
+     Echo of the reference's thin rule above and below the composition. The
+     bottom rule is pinned at the slide's lower edge so the page number,
+     which sits above it, has clear space and never overlaps. */
+  .hairlines::before,
+  .hairlines::after {
+    content: '';
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    right: clamp(36px, 3.6vw, 80px);
+    height: 1.5px;
+    background: var(--ink);
+    z-index: 4;
+    pointer-events: none;
+  }
+  .hairlines::before { top: clamp(28px, 2.6vh, 48px); }
+  .hairlines::after  { bottom: clamp(20px, 2vh, 32px); }
+
+  /* Fixed nav hint — sits above the bottom hairline, same vertical level
+     as the page number on the opposite side, so neither overlaps the rule. */
+  .nav-hint {
+    position: fixed;
+    left: clamp(36px, 3.6vw, 80px);
+    bottom: clamp(48px, 4.8vh, 76px);
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(10px, 0.75vw, 12px);
+    color: var(--ink);
+    letter-spacing: 0.08em;
+    opacity: 0.4;
+    z-index: 12;
+    pointer-events: none;
+  }
+
+  /* ─── DECORATIVE: pixel-glitch stair (reusable SVG) ─────────── */
+  /* The SVG below renders a column of stair-stepped rectangles, each
+     filled with vertical scanlines — a direct echo of the reference's
+     "pixelated" shape on the right side. Decorative only, pointer-events
+     disabled, sits behind content. */
+  .pixel-glitch {
+    position: absolute;
+    pointer-events: none;
+    z-index: 3;
+  }
+  .pixel-glitch svg { display: block; width: 100%; height: 100%; }
+
+  /* ─── DECORATIVE: small QR-style block ───────────────────────── */
+  /* The QR is paper-backgrounded so it reads as a discrete patch when it
+     overlaps the pixel-glitch column behind it — without the paper fill,
+     the empty grid cells let the glitch's vertical scanlines bleed
+     through and the QR loses its shape. */
+  .qr-block {
+    position: absolute;
+    pointer-events: none;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 1.5px;
+    background: var(--paper);
+    padding: 4px;
+    box-shadow: 0 0 0 1.5px var(--paper);
+  }
+  .qr-block .px { background: var(--paper); }
+  .qr-block .px.on { background: var(--ink); }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 1 — COVER
+     ────────────────────────────────────────────────────────────── */
+  .s-cover { background: var(--paper); }
+
+  .s-cover .titlewrap {
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    top: clamp(80px, 9vh, 160px);
+    z-index: 5;
+    max-width: 60%;
+  }
+  .s-cover .title {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(100px, min(11vw, 18vh), 200px);
+    line-height: 0.92;
+    letter-spacing: -0.008em;
+    color: var(--ink);
+  }
+  .s-cover .subkicker {
+    margin-top: clamp(20px, 2.2vh, 36px);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .s-cover .subkicker .l {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: clamp(13px, 1vw, 16px);
+    color: var(--ink);
+  }
+  .s-cover .subkicker .ed {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-size: clamp(28px, min(2.8vw, 4.6vh), 50px);
+    line-height: 1.1;
+    color: var(--ink);
+  }
+
+  /* Pixel-glitch column on the right side of the cover */
+  .s-cover .pixel-glitch {
+    top: clamp(60px, 6vh, 120px);
+    right: clamp(36px, 3.6vw, 80px);
+    width: clamp(280px, 32vw, 560px);
+    bottom: clamp(110px, 12vh, 200px);
+  }
+
+  /* QR block top-right */
+  .s-cover .qr-block {
+    top: clamp(60px, 6vh, 120px);
+    right: clamp(120px, 8vw, 200px);
+    width: clamp(58px, 4.2vw, 84px);
+    height: clamp(58px, 4.2vw, 84px);
+  }
+
+  /* Vertical right-side label column (reads as a stack of micro-text,
+     replacing the Korean column in the reference). */
+  .s-cover .vstack {
+    position: absolute;
+    right: clamp(36px, 3.6vw, 60px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    display: flex; flex-direction: column;
+    gap: clamp(10px, 1.2vh, 18px);
+    align-items: end;
+  }
+  .s-cover .vstack .v-row {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(12px, 0.9vw, 15px);
+    line-height: 1;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  /* Footer row */
+  .s-cover .cfooter {
+    /* Constrained to the left half so it never runs under the right-side
+       pixel-glitch column on any viewport. */
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    right: clamp(680px, 40vw, 880px);
+    bottom: clamp(82px, 8vh, 120px);
+    display: flex; justify-content: flex-start; align-items: end;
+    z-index: 5;
+    gap: clamp(28px, 3vw, 56px);
+  }
+  .s-cover .cfooter .colf {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: clamp(14px, 0.92vw, 15px);
+    line-height: 1.45;
+    color: var(--ink);
+  }
+  .s-cover .cfooter .colf .ftag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: clamp(11px, 0.78vw, 13px);
+    margin-bottom: 4px;
+    color: var(--ink);
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 2 — MANIFESTO
+     ────────────────────────────────────────────────────────────── */
+  .s-manifesto { background: var(--paper); }
+  .s-manifesto .stmt-wrap {
+    position: absolute;
+    left: clamp(60px, 8vw, 160px);
+    right: clamp(60px, 8vw, 160px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    text-align: left;
+  }
+  .s-manifesto .stmt {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(56px, min(6.4vw, 11vh), 120px);
+    line-height: 1.05;
+    letter-spacing: -0.005em;
+    color: var(--ink);
+  }
+  .s-manifesto .stmt .roman {
+    font-style: normal;
+    font-weight: 500;
+  }
+  .s-manifesto .attr {
+    margin-top: clamp(28px, 3vh, 50px);
+    display: flex; gap: clamp(14px, 1.4vw, 24px); align-items: center;
+    border-top: 1px solid var(--ink);
+    padding-top: clamp(10px, 1.2vh, 18px);
+  }
+  .s-manifesto .attr .who {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: clamp(12px, 0.85vw, 14px);
+    color: var(--ink);
+  }
+  .s-manifesto .attr .meta-tag {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(12px, 0.82vw, 14px);
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    opacity: 0.78;
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 3 — INDEX (numbered list of trends)
+     ────────────────────────────────────────────────────────────── */
+  .s-index { background: var(--paper); }
+  .s-index .frame {
+    position: absolute;
+    inset: clamp(76px, 8vh, 130px) clamp(36px, 3.6vw, 80px) clamp(100px, 10vh, 150px);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    gap: clamp(20px, 2.2vh, 36px);
+    z-index: 5;
+  }
+  .s-index .topbar {
+    display: flex; align-items: end; justify-content: space-between;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: clamp(12px, 1.4vh, 22px);
+    gap: 30px;
+  }
+  .s-index .topbar .h {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-size: clamp(48px, min(5vw, 8.5vh), 100px);
+    line-height: 0.95;
+    color: var(--ink);
+  }
+  .s-index .topbar .lab-tag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: clamp(12px, 0.9vw, 14px);
+    color: var(--ink); text-align: right;
+  }
+  .s-index .list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: clamp(14px, 2vh, 28px) clamp(28px, 3vw, 56px);
+  }
+  .s-index .row { align-self: stretch; }
+  .s-index .row {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: clamp(12px, 1.4vw, 22px);
+    border-bottom: 1px solid rgba(31, 43, 224, 0.18);
+    padding-bottom: clamp(12px, 1.4vh, 20px);
+  }
+  .s-index .row .num-tag {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(13px, 0.9vw, 15px);
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    padding-top: 6px;
+  }
+  .s-index .row h3 {
+    margin: 0 0 6px 0;
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(26px, 2vw, 40px);
+    line-height: 1.05;
+    color: var(--ink);
+  }
+  .s-index .row p {
+    margin: 0;
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: clamp(14px, 0.95vw, 15px);
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 92%;
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 4 — CHAPTER (display + intro on glitch background)
+     ────────────────────────────────────────────────────────────── */
+  .s-chapter { background: var(--paper); }
+  .s-chapter .pixel-glitch {
+    top: clamp(60px, 6vh, 120px);
+    right: clamp(0px, 0vw, 0px);
+    width: clamp(220px, 26vw, 460px);
+    bottom: clamp(110px, 12vh, 200px);
+    opacity: 0.75;
+  }
+  .s-chapter .frame {
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    right: clamp(280px, 30vw, 540px);
+    top: clamp(80px, 9vh, 140px);
+    bottom: clamp(110px, 11vh, 170px);
+    display: flex; flex-direction: column;
+    justify-content: center;
+    z-index: 5;
+    gap: clamp(18px, 2vh, 32px);
+  }
+  .s-chapter .nm-tag {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(13px, 0.92vw, 15px);
+    color: var(--ink);
+    letter-spacing: 0.06em;
+  }
+  .s-chapter .ttl {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(56px, min(6vw, 10vh), 130px);
+    line-height: 1.0;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+  .s-chapter .lede {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 400;
+    font-size: clamp(15px, 1vw, 18px);
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 56ch;
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 5 — DATA (vertical pixel-stack bar chart)
+     ────────────────────────────────────────────────────────────── */
+  .s-data { background: var(--paper); }
+  .s-data .frame {
+    position: absolute;
+    inset: clamp(76px, 8vh, 130px) clamp(36px, 3.6vw, 80px) clamp(100px, 10vh, 150px);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: clamp(20px, 2vh, 36px);
+    z-index: 5;
+  }
+  .s-data .topbar {
+    display: flex; align-items: end; justify-content: space-between;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: clamp(12px, 1.4vh, 22px);
+    gap: 30px;
+  }
+  .s-data .topbar .h {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-size: clamp(46px, min(4.8vw, 8.2vh), 92px);
+    line-height: 0.95;
+    color: var(--ink);
+  }
+  .s-data .topbar .lab-tag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: clamp(12px, 0.9vw, 14px);
+    color: var(--ink); text-align: right;
+  }
+  .s-data .body {
+    display: grid;
+    grid-template-columns: 0.8fr 1.6fr;
+    gap: clamp(28px, 3vw, 56px);
+  }
+  .s-data .col-a {
+    display: flex; flex-direction: column; justify-content: center;
+    gap: clamp(20px, 2.4vh, 36px);
+  }
+  .s-data .stat .vbig {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(110px, min(11vw, 18vh), 240px);
+    line-height: 0.92;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+  .s-data .stat .lab2 {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: clamp(13px, 0.95vw, 15px);
+    color: var(--ink);
+    margin-top: 6px;
+  }
+  .s-data .stat .desc {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: clamp(15px, 1vw, 17px);
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 30ch;
+    margin-top: 6px;
+  }
+
+  /* The chart itself: a row of vertical "pixel stacks" — each track is
+     a column of small filled cells, with cell count proportional to the
+     value. Visually echoes the reference's pixel-glitch decoration. */
+  .s-data .chart {
+    display: flex; flex-direction: column; justify-content: end;
+    gap: clamp(10px, 1.2vh, 18px);
+  }
+  .s-data .chart .bars {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: clamp(10px, 1vw, 18px);
+    align-items: end;
+    height: 100%;
+    min-height: clamp(280px, 38vh, 540px);
+  }
+  .s-data .chart .stack {
+    display: flex; flex-direction: column-reverse; gap: 3px;
+    height: 100%;
+  }
+  .s-data .chart .stack .cell {
+    flex: 1 1 0;
+    min-height: 6px;
+    background: rgba(31, 43, 224, 0.10);
+  }
+  .s-data .chart .stack .cell.on { background: var(--ink); }
+  .s-data .chart .ticks {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: clamp(10px, 1vw, 18px);
+    border-top: 1.5px solid var(--ink);
+    padding-top: clamp(8px, 1vh, 14px);
+  }
+  .s-data .chart .ticks .ticklab {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(12px, 0.85vw, 14px);
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    text-align: center;
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 6 — QUOTE
+     ────────────────────────────────────────────────────────────── */
+  .s-quote { background: var(--paper); }
+  .s-quote .pixel-glitch {
+    top: clamp(40px, 4vh, 80px);
+    right: clamp(36px, 3.6vw, 80px);
+    width: clamp(160px, 16vw, 280px);
+    bottom: clamp(40px, 4vh, 80px);
+    opacity: 0.6;
+  }
+  .s-quote .qframe {
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    right: clamp(220px, 22vw, 380px);
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+  }
+  .s-quote .qkicker {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: clamp(12px, 0.9vw, 14px);
+    color: var(--ink);
+    margin-bottom: clamp(16px, 1.8vh, 28px);
+  }
+  .s-quote .qbody {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(50px, min(5.6vw, 9vh), 110px);
+    line-height: 1.05;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+    max-width: 92%;
+  }
+  .s-quote .qattr {
+    margin-top: clamp(24px, 2.6vh, 40px);
+    display: grid; grid-template-columns: auto 1fr;
+    gap: clamp(14px, 1.4vw, 24px);
+    align-items: end;
+    border-top: 1px solid var(--ink);
+    padding-top: clamp(10px, 1.2vh, 18px);
+  }
+  .s-quote .qattr .who-tag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: clamp(13px, 0.92vw, 15px);
+    color: var(--ink);
+  }
+  .s-quote .qattr .role-meta {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(12px, 0.85vw, 14px);
+    color: var(--ink);
+    letter-spacing: 0.04em;
+    opacity: 0.78;
+  }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 7 — TREND TABLE (dense ledger)
+     ────────────────────────────────────────────────────────────── */
+  .s-table { background: var(--paper); }
+  .s-table .frame {
+    position: absolute;
+    inset: clamp(76px, 8vh, 130px) clamp(36px, 3.6vw, 80px) clamp(100px, 10vh, 150px);
+    display: flex; flex-direction: column;
+    z-index: 5;
+  }
+  .s-table .topbar {
+    display: flex; align-items: end; justify-content: space-between;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: clamp(12px, 1.4vh, 22px);
+    margin-bottom: clamp(14px, 1.6vh, 24px);
+    gap: 30px;
+  }
+  .s-table .topbar .h {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-size: clamp(46px, min(4.8vw, 8.2vh), 92px);
+    line-height: 0.95;
+    color: var(--ink);
+  }
+  .s-table .topbar .lab-tag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: clamp(12px, 0.9vw, 14px);
+    color: var(--ink); text-align: right;
+  }
+  .s-table .ledger {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    /* Distribute the rows so they fill the available height.
+       The header row stays at the top, body rows space evenly below. */
+    justify-content: stretch;
+  }
+  .s-table .row {
+    display: grid;
+    grid-template-columns: 76px 0.6fr 1.4fr 0.7fr 0.5fr;
+    gap: clamp(14px, 1.4vw, 28px);
+    align-items: center;
+    padding: 0;
+    flex: 1 1 0;
+    min-height: clamp(46px, 6vh, 80px);
+    border-bottom: 1px solid rgba(31, 43, 224, 0.18);
+  }
+  .s-table .row.headrow {
+    border-bottom: 1.5px solid var(--ink);
+    flex: 0 0 auto;
+    min-height: 0;
+    padding: 8px 0;
+  }
+  .s-table .row.headrow > div {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em;
+    font-size: clamp(11px, 0.75vw, 12px);
+    color: var(--ink);
+  }
+  .s-table .num-tag {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(13px, 0.95vw, 15px);
+    color: var(--ink);
+    letter-spacing: 0.04em;
+  }
+  .s-table .nm {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-size: clamp(20px, 1.6vw, 28px);
+    line-height: 1.15;
+    color: var(--ink);
+  }
+  .s-table .desc {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: clamp(14px, 0.95vw, 15px);
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .s-table .mood-tag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: clamp(13px, 0.92vw, 15px);
+    color: var(--ink);
+  }
+  .s-table .delta-tag {
+    font-family: 'DM Mono', ui-monospace, monospace;
+    font-size: clamp(13px, 0.92vw, 15px);
+    text-align: right;
+    color: var(--ink);
+    letter-spacing: 0.04em;
+  }
+  .s-table .delta-tag.up::before  { content: '↑ '; }
+  .s-table .delta-tag.down::before { content: '↓ '; opacity: 0.6; }
+  .s-table .delta-tag.flat::before { content: '— '; opacity: 0.6; }
+
+  /* ──────────────────────────────────────────────────────────────
+     SLIDE 8 — COLOPHON / CLOSING
+     ────────────────────────────────────────────────────────────── */
+  .s-colophon { background: var(--paper); }
+  .s-colophon .pixel-glitch {
+    top: clamp(80px, 9vh, 160px);
+    left: clamp(36px, 3.6vw, 80px);
+    width: clamp(220px, 26vw, 460px);
+    bottom: clamp(220px, 22vh, 360px);
+    opacity: 0.75;
+  }
+  .s-colophon .qr-block {
+    top: clamp(80px, 9vh, 160px);
+    right: clamp(36px, 3.6vw, 80px);
+    width: clamp(72px, 5vw, 100px);
+    height: clamp(72px, 5vw, 100px);
+  }
+  .s-colophon .titlewrap {
+    position: absolute;
+    right: clamp(36px, 3.6vw, 80px);
+    top: 28%;
+    z-index: 5;
+    max-width: 56%;
+    text-align: right;
+  }
+  .s-colophon .ktag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: clamp(12px, 0.9vw, 14px);
+    color: var(--ink);
+    margin-bottom: clamp(14px, 1.6vh, 24px);
+  }
+  .s-colophon .ttl {
+    font-family: 'Newsreader', Georgia, serif;
+    
+    font-weight: 400;
+    font-size: clamp(72px, min(8.4vw, 14vh), 180px);
+    line-height: 0.96;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+  .s-colophon .col-footer {
+    position: absolute;
+    left: clamp(36px, 3.6vw, 80px);
+    right: clamp(36px, 3.6vw, 80px);
+    bottom: clamp(106px, 10.4vh, 160px);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.2fr;
+    gap: clamp(20px, 2.4vw, 44px);
+    z-index: 5;
+  }
+  .s-colophon .col-footer > div {
+    border-top: 1.5px solid var(--ink);
+    padding-top: clamp(10px, 1.2vh, 16px);
+  }
+  .s-colophon .col-footer .ftag {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: clamp(11px, 0.78vw, 13px);
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+  .s-colophon .col-footer .ftxt {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: clamp(14px, 0.95vw, 15px);
+    line-height: 1.5;
+    color: var(--ink);
+  }
+.frame svg text{user-select:text;-webkit-user-select:text;cursor:text;white-space:pre}.frame svg image{pointer-events:none}.frame svg{background:transparent!important}.frame svg text::selection{background:#bdd8ff} </style>
+<meta property="og:title" content="武汉长航酒店概念设计汇报"><meta name="robots" content="noindex,nofollow"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/1.jpg"><style>
+.stage{height:100%;touch-action:pinch-zoom}
+h1.title{margin:0}
+.s-cover .cfooter{right:36%;white-space:nowrap}
+.s-cover .subkicker{margin-top:5vh}
+.s-cover .titlewrap{top:13%}
+.s-cover .pixel-glitch{width:32vw}
+.plate .frame{position:absolute;inset:5% 3.6% 10%;width:92.8%;height:83%;object-fit:contain}
+nav{position:absolute;z-index:20;bottom:3%;left:3.6%;right:3.6%;display:flex;align-items:center;gap:12px;height:42px}
+button,select{appearance:none;background:none;border:none;color:var(--ink);font:inherit;cursor:pointer;padding:0;min-height:40px}
+button:disabled{opacity:.32}
+nav button{font-size:22px;min-width:32px}
+#jump{margin-left:auto;text-align:center;text-align-last:center}
+nav{font-size:13px!important}
+#original,#zoom{font-size:13px}
+.hairlines:after{bottom:2%}.hairlines:before{top:2%}
+#label{position:absolute;top:3%;left:3.6%;font-size:12px;z-index:5}
+#status{position:absolute;top:50%;width:100%;text-align:center;z-index:6}
+#full{position:fixed;inset:0;z-index:30;background:var(--paper)}
+#full .frame{width:100%;height:100%;object-fit:contain}
+#full button{position:absolute;top:4%;right:4%;background:var(--paper);padding:0 12px}
+@media(max-width:760px){
+.s-cover .titlewrap,.s-cover .cfooter{left:7%}
+.s-cover .title{font-size:min(19vw,16vh)}
+.s-cover .pixel-glitch{right:6%;width:31%;top:8%;bottom:22%}
+.s-cover .vstack{right:4%}
+.s-cover .subkicker .ed{font-size:6vw}
+.s-cover .cfooter{bottom:18%;gap:6vw}
+.s-cover .cfooter .colf{font-size:12px}
+.s-cover .qr-block{right:8%;width:36px;height:36px;top:7%}
+.hairlines:before,.hairlines:after{left:5%;right:5%}
+nav{gap:5px;bottom:5%;left:5%;right:5%}
+.hairlines:after{bottom:4%}
+}
+@media(max-height:640px){
+.s-cover .titlewrap{top:8%}.s-cover .title{font-size:18vh}
+.s-cover .cfooter{bottom:17%}.s-cover .cfooter .colf{font-size:11px}
+.s-cover .subkicker{margin-top:3vh}.s-cover .subkicker .ed{font-size:5vh}
+.s-cover .pixel-glitch{top:8%;bottom:17%}
+.s-cover .qr-block{top:8%;right:10%;width:36px;height:36px}
+.plate .frame{inset:0;width:100%;height:100%}
+.plate:before,.plate:after{display:none}
+.stage:not(.first) nav{left:auto;right:1%;top:0;height:100%;flex-direction:column;justify-content:center;gap:4px}
+.stage:not(.first) #label{writing-mode:vertical-rl;top:15%;left:2%}
+nav{bottom:2%}
+}
+@media(max-height:640px) and (max-aspect-ratio:21/10){
+.stage:not(.first) nav{top:auto;bottom:0;left:0;right:0;height:40px;flex-direction:row;background:var(--paper)}
+.plate .frame{height:calc(100% - 40px)}#label{display:none}
+}
+.frame svg text{user-select:text;-webkit-user-select:text;cursor:text;white-space:pre}.frame svg image{pointer-events:none}.frame svg{background:transparent!important}.frame svg text::selection{background:#bdd8ff} </style><style>
+.stage:not(.first) #label,.plate:before,.plate:after{display:none}
+.stage:not(.first) nav{inset:auto 3% 0;width:94%;height:calc(44px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);flex-direction:row;justify-content:flex-start;background:transparent}
+.stage:not(.first){touch-action:auto}
+.stage .plate .frame{inset:0 0 calc(44px + env(safe-area-inset-bottom));width:100%;height:auto;overflow:auto;overscroll-behavior:contain;container-type:size;touch-action:pan-x pan-y pinch-zoom}
+.plate .frame>svg{width:max(100cqw,133.333cqh)!important;height:max(75cqw,100cqh)!important}
+.stage .plate .frame.aerial{overflow:hidden;display:flex;flex-direction:column}
+.plate .frame.aerial>svg{width:100%!important;height:clamp(52px,9cqh,90px)!important;flex:none}
+.hero{width:100%;min-height:0;flex:1;object-fit:cover;object-position:48% center}
+@media(max-aspect-ratio:4/3){.stage .plate .frame{touch-action:pan-x pinch-zoom}}.stage .plate .frame.aerial{touch-action:pinch-zoom}.stage:before{opacity:.4}
+.plate:not(.active){visibility:hidden}
+</style><style>
+.stage .plate .frame,.stage .plate .frame.aerial{display:block;touch-action:pan-y pinch-zoom;overflow-x:hidden;overflow-y:auto;container-type:normal;padding:0 0 22px}
+.stage .plate .frame>svg,.stage .plate .frame.aerial>svg{width:100%!important;height:auto!important;aspect-ratio:4/3}
+.stage .plate .frame.aerial>svg{display:none!important}
+.frame .hero{height:66dvh;object-fit:cover}
+.intro,.reading{padding:0 6vw;max-width:780px;margin:auto}
+.intro{padding-top:max(4vh,env(safe-area-inset-top));padding-bottom:2.6vh}
+.intro small{display:block;border-top:1px solid var(--ink);padding-top:14px;letter-spacing:.08em;font-size:12px}
+.intro h2{font-weight:500;font-size:clamp(24px,7vw,40px);line-height:1.25;margin:18px 0 0}
+.reading p{font-size:17px;line-height:1.85;color:#22252c;margin:16px 0}
+.reading button{display:block;text-align:left;width:100%;border-top:1px solid var(--ink);font-size:17px;min-height:54px}
+.stage:not(.first) nav{background:var(--paper);border-top:1px solid var(--ink)}
+@media(orientation:landscape){.stage .plate .frame>svg{max-height:78dvh}.intro{padding-top:12px}.intro h2{font-size:22px}}
+</style></head>
+<body>
+<!-- Reusable SVG that draws the staircase of vertical-scanline blocks.
+     Used on cover, chapter divider, quote, and colophon. -->
+<svg aria-hidden="true" style="display:none">
+<defs>
+<pattern height="100" id="vstripes" patternUnits="userSpaceOnUse" width="3">
+<line stroke="#1F2BE0" stroke-width="1.2" x1="0.5" x2="0.5" y1="0" y2="100"></line>
+</pattern>
+</defs>
+</svg>
+<div class="deck">
+<div class="stage">
+<!-- 1. COVER ──────────────────────────────────────────────── -->
+<section class="slide s-cover hairlines active">
+<div class="titlewrap">
+<h1 class="title">Chang<br/>Hang</h1>
+<div class="subkicker">
+<div class="l caption">武汉长航酒店</div>
+<div class="ed">概念设计汇报</div>
+</div>
+</div>
+<!-- Pixel-glitch staircase decoration -->
+<div aria-hidden="true" class="pixel-glitch">
+<svg preserveaspectratio="none" viewbox="0 0 100 100">
+<defs>
+<pattern height="100" id="vs1" patternUnits="userSpaceOnUse" width="2.4">
+<line stroke="#1F2BE0" stroke-width="1.0" x1="0.5" x2="0.5" y1="0" y2="100"></line>
+</pattern>
+</defs>
+<rect fill="url(#vs1)" height="14" width="38" x="36" y="0"></rect>
+<rect fill="url(#vs1)" height="12" width="50" x="22" y="14"></rect>
+<rect fill="url(#vs1)" height="11" width="46" x="34" y="26"></rect>
+<rect fill="url(#vs1)" height="13" width="60" x="16" y="37"></rect>
+<rect fill="url(#vs1)" height="11" width="48" x="28" y="50"></rect>
+<rect fill="url(#vs1)" height="14" width="62" x="18" y="61"></rect>
+<rect fill="url(#vs1)" height="12" width="44" x="34" y="75"></rect>
+<rect fill="url(#vs1)" height="13" width="50" x="22" y="87"></rect>
+</svg>
+</div>
+<!-- Vertical stack of micro-text on far right (replaces Korean) -->
+<div class="vstack">
+<div class="v-row caption">Hotel</div>
+<div class="v-row caption">2026.11.25</div>
+<div class="v-row caption">Wuhan · China</div>
+</div>
+<!-- Footer row — two columns, sized to clear the right-side pixel-glitch -->
+<div class="cfooter">
+<div class="colf">
+<div class="ftag caption">项目</div>
+<div>武汉长航酒店</div>
+</div>
+<div class="colf">
+<div class="ftag caption">阶段</div>
+<div>室内概念设计</div>
+</div>
+</div>
+
+</section><div id="label" class="mono"></div><button id="status" hidden></button>
+<nav class="mono"><button id="back" aria-label="上一页">←</button><button id="next" aria-label="下一页">→</button><button id="original">原封面</button><button id="zoom">原图</button><select id="jump" aria-label="跳转页码"></select></nav>
+<div id="full" hidden><div class="frame"></div><button>关闭 ×</button></div>
+<!-- 2. MANIFESTO ───────────────────────────────────────────── -->
+
+<!-- 3. INDEX OF TRENDS ─────────────────────────────────────── -->
+
+<!-- 4. CHAPTER DIVIDER ─────────────────────────────────────── -->
+
+<!-- 5. DATA / PIXEL-STACK CHART ───────────────────────────── -->
+
+<!-- 6. QUOTE ──────────────────────────────────────────────── -->
+
+<!-- 7. TREND TABLE ─────────────────────────────────────────── -->
+
+<!-- 8. COLOPHON / CLOSING ─────────────────────────────────── -->
+
+</div>
+</div>
+
+
+<script>const pages=["<svg style=\"display:block;width:100%;height:100%\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" width=\"1008\" height=\"756\" viewBox=\"0 0 1008 756\">\n<defs>\n<clipPath id=\"p0_clip_1\">\n<path d=\"M0 0H1008V756H0Z\" clip-rule=\"evenodd\"/>\n</clipPath>\n<mask id=\"p0_mask_3\">\n<g transform=\"matrix(.1114108,0,0,.11106382,450.36,721.32)\">\n<image id=\"p0_image_4\" width=\"964\" height=\"94\" xlink:href=\"art/97b73d1bf4c37e00.webp\"/>\n</g>\n</mask>\n</defs>\n<g>\n<g clip-path=\"url(#p0_clip_1)\">\n\n<g transform=\"matrix(.34600608,0,0,.34626193,273.6,102)\">\n<image id=\"p0_image_2\" width=\"1312\" height=\"1153\" xlink:href=\"art/104b8d0f9ba806e1.webp\"/>\n</g>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial-BoldMT\" font-weight=\"bold\"><tspan y=\"611.741\" x=\"286.575 290.42503 294.27503 298.12504 301.97505 305.82505 309.67506 313.52507 317.37507 321.22508 325.07508\">           </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"328.925\">武</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"350.125 353.975\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"357.825\">汉</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"379.025 382.875\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"386.725\">长</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"407.925 411.775\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"415.625\">航</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"436.825 440.67503\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"444.525\">酒</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"465.725 469.575 473.42503\">   </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"477.275\">店</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"498.475 502.325 506.17503\">   </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"510.025\">概</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"531.225 535.07498\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"538.925\">念</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"560.125 563.975\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"567.825\">设</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"589.025 592.875\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"596.725\">计</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"617.925 621.77499\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"625.625\">汇</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial\"><tspan y=\"611.741\" x=\"646.825 650.675\">  </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"SimSun\"><tspan y=\"611.741\" x=\"654.525\">报</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"24\" font-family=\"Arial-BoldMT\" font-weight=\"bold\"><tspan y=\"641.491\" x=\"286.575 290.42503 294.27503 298.12504 301.97505 305.82505 309.67506 313.52507 317.37507 321.22508 325.07508 328.92509 332.7751 336.6251 340.4751 344.3251 348.1751 352.02513 355.87513 359.72514 363.57514 367.42515 371.27516 375.12516 378.97517 382.82518 386.67518 390.52519 394.37519 398.2252 402.0752 405.9252 409.7752 413.6252 417.47523 421.32524 425.17524 429.02525 432.87525 436.72526 440.57527 444.42527 448.27528 452.12528 455.97529\">                                             </tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"641.491\" x=\"459.825 465.92503 467.575 469.225 475.325 476.975 478.625 484.725 486.375 488.025 494.125 495.775 497.425 499.07499 500.72499 502.37498 508.47499 510.12498 516.225 517.875 519.525 521.17507 522.8251 528.92507 530.5751 532.2251\">2  0  2  6   . 1 1 .  2  5</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"72.5\" font-family=\"Cambria\"><tspan y=\"571.192\" x=\"286.075 326.875 376.625 421.775 471.125 515.425 531.375 581.125 626.275 675.625\">CHANG HANG</tspan></text>\n<g mask=\"url(#p0_mask_3)\">\n<g transform=\"matrix(.1114108,0,0,.11106382,450.36,721.32)\">\n<image id=\"p0_image_5\" width=\"964\" height=\"94\" xlink:href=\"art/b6d7cb40af08d83b.webp\"/>\n</g>\n</g>\n</g>\n</g>\n</svg>\n", "<svg style=\"display:block;width:100%;height:100%\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" width=\"1008\" height=\"756\" viewBox=\"0 0 1008 756\">\n<defs>\n<clipPath id=\"p1_clip_1\">\n<path d=\"M0 0H1008V756H0Z\" clip-rule=\"evenodd\"/>\n</clipPath>\n<mask id=\"p1_mask_2\">\n<g transform=\"matrix(.20228218,0,0,.20170212,558,696)\">\n<image id=\"p1_image_3\" width=\"964\" height=\"94\" xlink:href=\"art/97b73d1bf4c37e00.webp\"/>\n</g>\n</mask>\n</defs>\n<g>\n<g clip-path=\"url(#p1_clip_1)\">\n\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"536.3 545.14999\">TH</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"555.8\">E</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"566.4\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"571.55 586.3 597.5 608.7\">WUHA</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"619\">N</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"630.5\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"636.2 647.05 657.89999 667.85 678.69998 690.44998 701.2999 711.24996 722.0999\">CHANGHANG</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.95\" font-family=\"Arial\"><tspan y=\"133.35\" x=\"733.85\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12.95\" font-family=\"SimSun\"><tspan y=\"133.35\" x=\"737.35 750.89999\">武汉</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12.95\" font-family=\"SimSun\"><tspan y=\"133.35\" x=\"764.45 778\">长航</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12.95\" font-family=\"SimSun\"><tspan y=\"133.35\" x=\"791.55\">酒</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12.95\" font-family=\"SimSun\"><tspan y=\"133.35\" x=\"805.1\">店</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"536.3\">C</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"544.65\">O</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"553.75 562.1 570.44998 578.14999\">NCEP</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"585.85\">T</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"593.2\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"595.8 603.2 611.25 618.65 626.05007 633.4501\">PRESEN</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"641.5\">T</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"647.4\">A</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"653.9 660.7 663.5\">TIO</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"672.3\">N</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"680.95 683.35006 685.75009\"> II</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"149.35\" x=\"688.15\">I</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"SimSun\"><tspan y=\"164.95\" x=\"536.3 547.8 559.3 570.8 582.3\">概念设计汇</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"SimSun\"><tspan y=\"164.95\" x=\"593.8\">报</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"913.8 919.25\">20</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"924.7 930.15\">26</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"935.6\">.</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"938.3 943.75\">11</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"949.2\">.</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"165.251\" x=\"951.9 957.35006\">25</tspan></text>\n<path d=\"M968.267 178.051H536.55V175.551H968.267V178.051\" fill=\"#57585b\" fill-rule=\"evenodd\"/>\n<path d=\"M968.267 679.007H536.55V678.007H968.267V679.007\" fill=\"#a0a0a3\" fill-rule=\"evenodd\"/>\n<path d=\"M968.267 113H536.55V110.5H968.267V113\" fill=\"#57585b\" fill-rule=\"evenodd\"/>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"Arial\"><tspan y=\"191.701\" x=\"536.55 543.95 547.05 553.8 561.2 564.3 572.3 579.7 587.10006 594.50009 601.9001 609.9001 617.9001\">SITE RESEARCH</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.2\" font-family=\"Arial\"><tspan y=\"192.001\" x=\"625.9\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"191.701\" x=\"628.55 639.95 651.35006 662.75009\">前期调研</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"386.453\" x=\"536.55 538.5 544.45 546.4 551.35006 553.30007 558.75009 563.2001 565.1501 570.6001 572.5501 578.0001\">INITIAL PIAN</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"386.453\" x=\"583.95\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"386.453\" x=\"585.9\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"386.453\" x=\"591.2 601.75 612.3 622.85\">项目定位</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"400.903\" x=\"536.55 541.5 545.95 552.4 560.35006 562.30007 567.75009 572.2001 577.6501 583.6001 589.5501 591.5001 597.45016 603.90017\">FLOW PLANNING </tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.9\" font-family=\"SimSun\"><tspan y=\"400.903\" x=\"605.85\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"400.903\" x=\"609 619.55 630.1 640.64999\">初步规划</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"415.353\" x=\"536.55 542 547.45 552.9 558.85006 560.80007 566.25009 570.7001 572.6501 578.1001 584.0501 586.0001 590.95016\">SPECIAL SUITE</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"415.353\" x=\"596.4\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"415.353\" x=\"599.2 609.75 620.3 630.85\">动线规划</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"429.803\" x=\"536.55 541 545.45 549.9 551.85006 557.30007 563.25009 565.2001 569.6501 575.6001 577.5501 583.5001 589.95016 591.90017 597.85018 603.8002 610.7502 616.2002 621.6502\">107 BUILDING NUMBER</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"429.803\" x=\"627.6\"> </tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"429.803\" x=\"629.55\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"429.803\" x=\"631.5 636.8 642.1\">107</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"429.803\" x=\"647.4 657.95 668.5 679.05 689.6 700.14999\">号楼客房数量</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"444.253\" x=\"536.55 541 545.45 549.9 551.85006 557.30007 563.25009 565.2001 569.6501 575.6001 577.5501 583.5001 589.95016 591.90017 597.85018 603.8002 610.7502 616.2002 621.6502\">101 BUILDING NUMBER</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"444.253\" x=\"627.6\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"444.253\" x=\"629.55 634.85 640.14999 645.44998\"> 101</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"444.253\" x=\"650.75 661.3 671.85 682.39999 692.94998 703.49996\">号楼客房数量</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"458.703\" x=\"536.55 543 548.95 554.4 559.85006 564.80007 570.75009 577.2001 583.6501\">GUESTROOM</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"458.703\" x=\"590.6\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"458.703\" x=\"593.05\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"458.703\" x=\"595.5 606.05 616.6 627.14999\">客房总数</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"473.253\" x=\"536.55 541.85 547.14999 552.44998 554.7999 560.0999 565.3999 570.6999 573.04989 578.34988 584.79989 591.2499 598.84988 605.89987\">107/101 LAYOUT</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"473.253\" x=\"611.75\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"473.253\" x=\"614.1\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"473.253\" x=\"619.4 624.7 630\">107</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"473.253\" x=\"635.3\">号</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"473.253\" x=\"645.85 651.14999 656.44998 661.74996\">/101</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"473.253\" x=\"667.05 677.6 688.14999 698.69998\">号楼平面</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"487.703\" x=\"536.55 543.35 550.14999 556.94998 559.64999 567.05 569.75 576.55 579.25 586.65 594.60006 597.30007 604.7001 612.6501 620.6001 629.1501 631.8501 638.0501 643.70016 651.65017 659.60018 667.0002 669.7002 675.3502 682.1502 688.9502 696.9002 704.30026\">BASIC KING ROOM FLOOR LAYOUT</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"487.703\" x=\"710.5\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"487.703\" x=\"713.2\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"487.703\" x=\"715.9 726.45 737 747.55 758.1\">基础大床房</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"502.153\" x=\"536.55 542.39999 549.39999 556.39999 564.55 572.14999 578.55 581.45 589.60006 596.00009 598.9001 605.3001 612.9001 619.9001 622.8001 629.8001 632.70016 640.85018 648.45016 655.45016 661.85018 669.45016 677.0501 684.0501 686.95016 693.95016 701.5501 704.45016 710.85018\">LAYOUT OF THE SIGNATURE SUITE</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"502.153\" x=\"717.85\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"502.153\" x=\"720.2 730.75 741.3 751.85\">特色套房</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"516.603\" x=\"536.55\">1</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"516.603\" x=\"542.2 549 555.8 562.6 565.3 572.7 575.4 582.2 584.9 592.30007 600.25009 602.9501 610.3501 618.3001 626.2501 634.8001 637.5001 643.70016 650.5001 657.90017 660.60018 666.2502 668.9502 675.1502 677.8502 684.6502\">BASIC KING ROOM FACILITIES</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"516.603\" x=\"691.45\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"516.603\" x=\"693.8 704.35 714.89999 725.44998 735.99996 746.5499 757.0999\">基础大床房设施</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"531.053\" x=\"536.55 543.35 550.14999 556.94998 564.35 567.05 573.85 579.5 582.2 589 596.4 599.10006 605.30007 612.10006 614.80007 621.60006 630.15 636.95 644.35006 647.05007 653.25009 655.9501 662.75009\">SPECIAL SUITE AMENITIES</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"531.053\" x=\"669.55\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"531.053\" x=\"671.9 682.45 693 703.55 714.1 724.64999\">特色套房设施</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"581.956\" x=\"534.75 540.3 543.1 550.89999 558.1 564.19998 566.99996 574.19998 581.99996 584.7999 591.99996 598.64999 605.3 608.1 615.89999 623.1\">LIGHTING DESIGN </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"581.956\" x=\"625.9 636.45 647 657.55\">照明设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"597.006\" x=\"535.75 541.3 549.1 556.89999 564.69998 567.49996 574.69998 581.35 588 590.8 598.6 605.8\">LOGO DESIGN </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"597.006\" x=\"608.6\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"597.006\" x=\"611.5 622.05 632.6 643.14999\">标识设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"610.706\" x=\"534.75 537.55 544.75 550.85 557.5 564.7 567.5 575.3 582.5 585.3 592.5 599.15 606.35006 614.15 621.35006 628.00009 634.10006 636.9 644.7\">INTERIOR DECORATION</tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"6.85\" font-family=\"SimSun\"><tspan y=\"610.706\" x=\"651.9\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"610.706\" x=\"655.5 666.05 676.6 687.14999\">软装设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"624.706\" x=\"534.75 541.15 548.75 555.75 563.9 571.5 578.5 586.1 593.69998 600.69998 603.6 610.6 618.19998 625.7999 628.69998 635.69998 643.2999 651.44998 659.0499 666.0499 672.44998 675.35\">FRAGRANCE AND ACOUSTIC</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"638.556\" x=\"534.75 537.65 544.65 552.25 559.25 562.15 569.75 577.9 585.5 594.25 601.25 608.85 615.25 618.15 625.75 632.75 639.75 642.65 650.80007\"> ENVIRONMENT DESIGN</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"638.556\" x=\"658.4\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"638.556\" x=\"661.3 671.85 682.39999 692.94998 703.49996 714.0499 724.5999 735.1499 745.6999\">香氛与声学环境设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"652.406\" x=\"535.75 542.75 551.5 558.5 566.1 572.5 575.4 583 591.15 597.55007 604.55007 610.4 613.30007 620.30007 627.9 635.5 638.4 646.55007 654.15 661.15 668.15 674.55007 677.4501 685.05007 693.2001 700.80007 707.2001 714.80007 722.9501 728.80007 731.7001 738.7001 745.7001 752.7001 759.1001 766.1001 774.8501\">SMART HOTEL AND GUEST CONTROL SYSTEM </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"666.256\" x=\"535.75 543.35 550.35 557.35 560.25 568.4\">DESIGN</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"666.256\" x=\"576 586.55 597.1 607.64999 618.19998 628.74996 639.2999 649.8499 660.3999 670.9499 681.4999\">智慧酒店与客控系统设计</tspan></text>\n<path d=\"M968.017 346.853H536.3V345.853H968.017V346.853\" fill=\"#a0a0a3\" fill-rule=\"evenodd\"/>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"385.753\" x=\"799 805.1 812.3 818.95 821.75 828.95 835.60006 842.80007 849.4501 856.1001 863.3001 866.1001 874.4501 881.1001 887.7501\">THE CARVED MASS</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"385.753\" x=\"894.4\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"385.753\" x=\"896.7 907.25\">湖石</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"399.803\" x=\"799 805.1 807.89999 815.1 821.75 827.85 831.19998 837.2999 842.8499 850.6499 858.4499 865.6499 868.4499 875.0999 882.2999 889.49996 892.2999 899.49996 907.2999 915.0999 921.1999 927.29989 935.09988 941.7499\">FIRST-FLOOR AND ROOFTOP </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"414.003\" x=\"799 806.8 813.45 820.65 827.85006 834.50009 841.7001 844.50009 850.60006 857.25009 864.4501 867.25009 872.80007 875.60006 881.7 884.5 891.15 897.80007\">GARDEN FACILITIES </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"414.003\" x=\"900.6\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"414.003\" x=\"905.9 916.45 927 937.55 948.1 958.64999 969.19998\">一层及屋顶花园</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"428.553\" x=\"799 809.55\">设施</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"442.903\" x=\"799 805.65 812.85006 820.65 825.65 832.30007 839.50009 845.60006 848.4 855.05007 862.85006 869.50009 872.30007 878.4 881.2 889 896.2 899 906.2 914\">PROJECT POSITIONING </tspan></text>\n<text fill=\"#4b4d4f\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.9\" font-family=\"SimSun\"><tspan y=\"442.903\" x=\"916.8\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"442.903\" x=\"919.95 930.5 941.05 951.6\">概念意向</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"581.956\" x=\"805 811.65 818.85006 825.50009 832.7001 839.9001 842.7001 849.3501 855.4501 862.6501 869.3001 875.4001 882.0501 889.8501\">BRAND STRATEGY</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"SimSun\"><tspan y=\"581.956\" x=\"896.5\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"SimSun\"><tspan y=\"581.956\" x=\"901.55 911.6 921.64999 931.69998\">品牌策略</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"596.356\" x=\"805 813.35 820 827.2 833.85006 840.50009 846.60006 849.4 856.60006 864.4 867.2 873.85006 879.95 887.15 893.80007 899.9 906.55007 914.35006\">MARKETING STRATEGY</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"596.356\" x=\"921\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"SimSun\"><tspan y=\"596.356\" x=\"923.8 933.85 943.89999 953.94998\">营销策略</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"610.756\" x=\"805 812.2 820 826.1 832.75 838.3 841.1 848.89999 855.55 862.2 869.4 876.05007 882.15 884.95 892.75 899.95 906.60006\">HOTEL OPERATIONS </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"610.756\" x=\"909.4\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"SimSun\"><tspan y=\"610.756\" x=\"912.2 922.25 932.3 942.35\">酒店运营</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"625.156\" x=\"805 807.8 815 821.65 828.30007 834.9501 841.05007 849.4 856.05007 863.25009 869.35006 872.15 880.5 888.3 895.5 902.15 907.7\">INVESTMENT MODEL </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"625.156\" x=\"910.5\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"SimSun\"><tspan y=\"625.156\" x=\"913.35 923.39999 933.44998 943.49996\">投资模型</tspan></text>\n<path d=\"M967.983 540.989H536.281V539.989H967.983V540.989\" fill=\"#a0a0a3\" fill-rule=\"evenodd\"/>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"Arial\"><tspan y=\"557.05\" x=\"536.3 543.7 551.10006 558.50009 566.50009 569.60006 577.00009 583.1501 586.25009 593.00009 600.4001 608.4001 611.50009 619.50009 626.9001 634.3001 637.4001 646.00009\">SPECIALIZED DESIGN</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"557.05\" x=\"654 656.85\">  </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"557.05\" x=\"659.7 671.10006 682.50009 693.9001\">专项设计</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"Arial\"><tspan y=\"361.401\" x=\"536.3 543.05 551.05\">THE</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"Arial\"><tspan y=\"361.401\" x=\"558.45 561.55 569.55 576.95 584.35006 587.45 596.05\"> DESIGN</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"11.05\" font-family=\"Arial\"><tspan y=\"361.401\" x=\"604.05\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"361.401\" x=\"608 619.4 630.80007 642.2001\">概念设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"72\" font-family=\"Verdana\"><tspan y=\"373.55\" x=\"151\">C</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"39.95\" font-family=\"Verdana\"><tspan y=\"358.85\" x=\"199.2 222.4 246.59999 261.25 284 308.2 322.85\">ontents</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"33.5\" x=\"936.95 940.3 944.14999 947.44998\">THE </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"33.5\" x=\"948.95\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"932.45\">W</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"937.1\">U</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"940.65\">H</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"944.55\">A</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"947.85\">N</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"32.05\" font-family=\"Cambria\"><tspan y=\"63.1\" x=\"780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5\">CHANG HANG</tspan></text>\n<g mask=\"url(#p1_mask_2)\">\n<g transform=\"matrix(.20228218,0,0,.20170212,558,696)\">\n<image id=\"p1_image_4\" width=\"964\" height=\"94\" xlink:href=\"art/b6d7cb40af08d83b.webp\"/>\n</g>\n</g>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"788.55\">艺</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"800.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"806.55\">格</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"818.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"824.55\">智</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"836.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"842.55\">造</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"854.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"860.55\">设</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"872.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"878.55\">计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"890.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"896.55\">事</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"908.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"914.55\">务</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"709\" x=\"926.55\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"709\" x=\"932.55\">所</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"217.254\" x=\"536.55 542.85 549.64999 556.94998 562.74996 568.5499 573.8499 576.1499 581.4499 588.2499 594.54989 596.84988 602.64987 608.9498 614.7498 619.5498 625.3498 631.1498 633.44979\">COMPETITOR ANALYSIS</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"217.254\" x=\"639.25\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"217.254\" x=\"643.1 654.55\">设计</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"217.254\" x=\"666 677.45\">思考</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"234.054\" x=\"536.55 543.95 551.9 560.45 567.25 574.05 580.25 582.95 589.15 597.10006 604.50009 607.2001 614.00009 621.4001 628.2001 633.8501 640.6501 647.4501 650.1501\">COMPETITOR ANALYSIS</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"234.054\" x=\"656.95\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"234.054\" x=\"660.8 672.25 683.7 695.15\">地理位置</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"249.704\" x=\"536.55 542.35 548.64999 555.44998 559.74996 565.5499 571.8499 577.1499 579.4499 585.2499 592.04989 597.84988 600.14987 605.4498 607.7498 614.5498 620.8498 623.1498 629.44979\">PROJECT POSITIONING</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"249.704\" x=\"636.25\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"249.704\" x=\"639.1 650.55 662 673.45\">基地研究</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"265.454\" x=\"536.55 538.7 544.85006 547.00009 552.1501 554.3001 559.95016 564.60018 566.7502 572.4002 574.55026 580.20028 586.3503\">INITIAL PIAN </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"265.454\" x=\"588.5 599.95 611.4 622.85006\">基地条件</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"281.304\" x=\"536.55 541.8 546.55 553.3 561.55 563.8 569.55 574.3 580.05 586.3 592.55 594.8 601.05\">FLOW PLANNING</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"281.304\" x=\"607.8\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"281.304\" x=\"611.65 623.10006\">核心</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"281.304\" x=\"634.55 646\">亮点</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"296.954\" x=\"536.55 542.35 548.14999 553.94998 560.24996 562.5499 568.3499\">SPECIAL</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"296.954\" x=\"573.15\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"296.954\" x=\"575.45 577.75 583.55 589.85 592.14999 597.44998\"> SUITE</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"296.954\" x=\"603.25\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"296.954\" x=\"605.55\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"296.954\" x=\"608.35 619.8 631.25 642.7\">竞品分析</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"313.354\" x=\"536.55 542.35 544.64999 549.94998\">SITE</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"313.354\" x=\"555.75\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"313.354\" x=\"558.05\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"313.354\" x=\"561.25 572.7 584.15 595.60006\">产品分析</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"327.104\" x=\"536.55 542.85 549.14999 554.94998 560.74996 567.0499 569.3499 575.1499 581.4499 587.2499 592.04989 597.84988 603.64987 605.9498 611.7498 614.0498\">URBAN ANALYSIS  </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"327.104\" x=\"616.35 627.8 639.25\">老武汉</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"341.054\" x=\"536.55 541.85 546.64999 553.44998 561.74996 564.0499 569.8499 574.6499 580.4499 586.7499 593.04989 595.34988 601.64987\">FLOW PLANNING</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"341.054\" x=\"608.45\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"341.054\" x=\"611.35\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"341.054\" x=\"614.25 625.7 637.15 648.60006\">长航映像</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"217.354\" x=\"799 807.3 813.6 815.89999 822.19998 827.99996 834.2999 836.5999 842.8999 849.1999 853.9999 859.29989 865.59988 871.89987 877.6998 879.9998 885.7998 892.5998 898.8998 904.19979 906.49978 912.79977 915.09976 920.3997\">WU HAN CULTURE:PORT CITY</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"217.354\" x=\"926.2 928.5\">  </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"217.354\" x=\"930.8 941.35 951.89999\">武汉与</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"234.404\" x=\"799 809.55 820.1 830.64999 841.19998 851.74996 862.2999 872.8499\">长航集团的共同点</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"251.404\" x=\"799 804.8 811.1 817.39999 823.69998 825.99996 831.2999 837.0999 843.3999 848.6999 854.9999 861.29989 867.09988 871.89987 877.6998 882.4998 888.2998 895.5998 901.3998 907.69979 912.99978\">ARCHITECTURALELEMENTS</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.2\" font-family=\"Arial\"><tspan y=\"251.704\" x=\"918.8\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"251.404\" x=\"921.65 932.2\">长航</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"251.404\" x=\"942.75\">/</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"251.404\" x=\"948.05\">招</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"268.404\" x=\"799\">商</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"268.404\" x=\"809.55\">/</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"268.404\" x=\"814.85 825.39999 835.94998 846.49996 857.0499 867.5999 878.1499 888.6999\">武汉的文化与精髓</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"285.454\" x=\"799 804.8 810.6 816.39999 822.19998 824.49996 830.7999 837.5999 843.8999 850.1999 852.4999 857.79989 860.09988 866.89987 873.1998\">BASE CONDITIONS</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"285.454\" x=\"879\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"285.454\" x=\"881.85 892.39999 902.94998 913.49996\">基地条件</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9\" font-family=\"Arial\"><tspan y=\"302.454\" x=\"799 805.3 811.1 816.89999 819.19998 825.99996 832.2999 834.5999 840.3999 845.6999 851.9999 857.79989 863.09988 868.89987 875.6998\">DESIGN STRATEGY</tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"Arial\"><tspan y=\"302.454\" x=\"881.5\"> </tspan></text>\n<text fill=\"#57585b\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"10.55\" font-family=\"SimSun\"><tspan y=\"302.454\" x=\"884.35 894.8 905.25 915.7\">设计策略</tspan></text>\n</g>\n</g>\n</svg>\n", "<svg style=\"display:block;width:100%;height:100%\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:inkscape=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" width=\"1008\" height=\"756\" viewBox=\"0 0 1008 756\">\n<defs>\n<clipPath id=\"p2_clip_1\">\n<path d=\"M0 0H1008V756H0Z\" clip-rule=\"evenodd\"/>\n</clipPath>\n<mask id=\"p2_mask_2\">\n<g transform=\"matrix(.1114108,0,0,.11106382,450.36,702)\">\n<image id=\"p2_image_3\" width=\"964\" height=\"94\" xlink:href=\"art/97b73d1bf4c37e00.webp\"/>\n</g>\n</mask>\n</defs>\n<g>\n<g clip-path=\"url(#p2_clip_1)\">\n\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"14.05\" font-family=\"FangSong\"><tspan y=\"376.45\" x=\"702.55 716.55 730.55 744.55 758.55 772.55\">武汉沿江大道</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"14.05\" font-family=\"FangSong\"><tspan y=\"376.45\" x=\"786.55 793.55 800.55\">147</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"14.05\" font-family=\"FangSong\"><tspan y=\"376.45\" x=\"807.55\">号</tspan></text>\n<text fill=\"#808080\" xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"14.05\" font-family=\"FangSong\"><tspan y=\"403.3\" x=\"702.55 716.55 730.55 744.55 758.55 772.55\">身份是什么？</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"Arial\"><tspan y=\"41.65\" x=\"36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55\">SITE RESEARCH</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"9.95\" font-family=\"Arial\"><tspan y=\"42.1\" x=\"160.7\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"SimSun\"><tspan y=\"41.65\" x=\"165.2 181.75 198.3\">前期调</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"SimSun\"><tspan y=\"41.65\" x=\"214.85\">研</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"SimSun\"><tspan y=\"41.65\" x=\"230.15\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"Arial\"><tspan y=\"41.65\" x=\"235.8\">|</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"Arial\"><tspan y=\"41.65\" x=\"239.75\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"Arial\"><tspan y=\"41.65\" x=\"244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999\">ANALYSIS</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"Arial\"><tspan y=\"41.65\" x=\"327.6\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"15.35\" font-family=\"SimSun\"><tspan y=\"41.65\" x=\"333.05 349.59999 366.14997 382.69996\">城市研究</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"FangSong\"><tspan y=\"59.45\" x=\"36.15 42.15 48.15 54.15 60.15 66.15 72.15 78.15 84.15 90.15 96.15 102.15 108.15 114.15 120.15 126.15 132.15 138.15\">PROJECT REFLECTION</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"Arial\"><tspan y=\"59.45\" x=\"144.15\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"59.45\" x=\"146.95 158.4\">设计</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"12\" font-family=\"SimSun\"><tspan y=\"59.45\" x=\"169.85 182.05\">思考</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"32.05\" font-family=\"Cambria\"><tspan y=\"63.1\" x=\"780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5\">CHANG HANG</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"33.5\" x=\"936.95 940.3 944.14999 947.44998\">THE </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"33.5\" x=\"948.95\"> </tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"932.45\">W</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"937.1\">U</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"940.65\">H</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"944.55\">A</tspan></text>\n<text xml:space=\"preserve\" transform=\"matrix(1 0 0 1 0 0)\" font-size=\"5.05\" font-family=\"Cambria\"><tspan y=\"39\" x=\"947.85\">N</tspan></text>\n<g mask=\"url(#p2_mask_2)\">\n<g transform=\"matrix(.1114108,0,0,.11106382,450.36,702)\">\n<image id=\"p2_image_4\" width=\"964\" height=\"94\" xlink:href=\"art/bbe5dd3c7cdb2bc3.webp\"/>\n</g>\n</g>\n</g>\n</g>\n</svg>\n"],assets={};const meta=[["长航酒店", "长航酒店", ["武  汉  长  航  酒   店   概  念  设  计  汇  报"]], ["长航酒店", "汇报目录", ["THE WUHAN CHANGHANG 武汉长航酒店SITE RESEARCH 前期调研INITIAL PIAN  项目定位FLOW PLANNING  初步规划SPECIAL SUITE 动线规划107 BUILDING NUMBER  107号楼客房数量101 BUILDING NUMBER  101号楼客房数量107/101 LAYOUT  107号/101号楼平面BASIC KING ROOM FLOOR LAYOUT  基础大床房LAYOUT OF THE SIGNATURE SUITE 特色套房1BASIC KING ROOM FACILITIES 基础大床房设施SPECIAL SUITE AMENITIES 特色套房设施LIGHTING DESIGN 照明设计LOGO DESIGN  标识设计INTERIOR DECORATION 软装设计ENVIRONMENT DESIGN 香氛与声学环境设计DESIGN智慧酒店与客控系统设计GARDEN FACILITIES  一层及屋顶花园PROJECT POSITIONING  概念意向BRAND STRATEGY 品牌策略MARKETING STRATEGY 营销策略HOTEL OPERATIONS  酒店运营INVESTMENT MODEL  投资模型SPECIALIZED DESIGN  专项设计COMPETITOR ANALYSIS 设计思考COMPETITOR ANALYSIS 地理位置PROJECT POSITIONING 基地研究INITIAL PIAN 基地条件FLOW PLANNING 核心亮点SPECIAL  SUITE  竞品分析FLOW PLANNING  长航映像BASE CONDITIONS 基地条件DESIGN STRATEGY 设计策略"]], ["前期调研", "武汉沿江大道147号", []], ["前期调研", "设计思考", ["武汉沿江大道147号，一面临江，一面接入老汉口街巷。长航酒店的设计可以从这两种尺度出发：长江的开阔，适合在窗边坐下来慢慢看；老汉口街巷的尺度，适合从酒店门口出发，走进街区日常。", "更新以既有建筑的窗洞、阳台与临街尺度为基础。首层入口和大堂为住客提供清晰的步行指引，串联汉口江滩、黎黄陂路与巴公房子；公共空间和具备江景条件的客房，则把窗边留给真正可以坐下来的位置。住客可以清晨沿江散步，午后走进老街，傍晚回到窗边看江。在一次短住里，武汉的江岸与街巷都成为可亲身经历的城市记忆。", "“一座以长江为窗、以老汉口为邻的滨江精品酒店，也是住客步行体验武汉的起点。”"]], ["前期调研", "地理位置", ["沿江大道连接江滩与历史街巷，形成以滨江游览和城市漫游为特色的短住场景。"]], ["前期调研", "基地区域研究", ["邻近汉口江滩。江岸步道与沿江街景为住客提供了步行休闲空间。", "周边有黎黄陂路步行街与江汉路步行街，餐饮、咖啡和零售集中，便于住客就餐、购物与街区漫游。", "项目串联汉口江滩与老汉口街巷，跨江可衔接黄鹤楼、湖北省博物馆与东湖，适合武汉周末短途商旅。", "汉口站、武昌站与武汉站分别服务不同方向的来汉旅客，为酒店承接异地商旅与周末游客提供交通条件。", "江汉路步行街与黎黄陂路步行街年客流超9000万，为项目带来天然客流。"]], ["前期调研", "基地条件", []], ["前期调研", "基地条件", []], ["前期调研", "核心亮点", ["立足武汉沿江大道147号，以长江的开阔气象承接城市的繁华脉动。现场照片中，江面、桥梁与对岸天际线共同构成鲜明的武汉意象，为长航酒店塑造“住进江城风景”的体验提供了基础。具备实际观江条件的客房与公共空间，可进一步成为酒店的核心吸引点。", "沿江大道是汉口历史风貌的重要组成部分，周边街区承载着近代商业、航运与城市生活的记忆。长航酒店可将这份地域文化融入空间设计、艺术陈设与服务体验，让入住成为一次认识武汉、感受老汉口的旅程。", "连续有序的窗列、层次清晰的横向线脚、铁艺阳台与高低错落的建筑轮廓，呈现出端正而舒展的立面气质。通过立面修缮、入口梳理与夜景照明，可进一步强化建筑辨识度，让酒店拥有令人记住的抵达形象。", "汉口江滩与沿江大道相邻，滨水休闲与城市街区共同构成了这一带的生活场景。酒店可围绕晨间散步、江畔慢跑、街区漫游与夜间观景组织入住体验，让宾客获得超越客房本身的旅行价值，也为城市微度假定位提照片可见建筑设有多处阳台及屋顶平台，具备营造特色停留场景的设计潜力。在核实使用权、结构承载、消防及防水条件后，可研究将适宜空间转化为阅读、茶饮、早餐或观景休憩场所，以更丰富的空间体验建立产品差异。", "“长航”之名与眼前江面、舟船和滨江环境形成自然呼应，可提炼出“江流、远行、停泊、归来”的品牌线索。从入口、大堂到客房与导视，建立统一而克制的航旅叙事，让酒店既有地方特色，也有容易被记住和传播的情感主题。"]], ["前期调研", "竞品分析", ["沿江大道147号周边直线 3 公里，覆盖汉口与武昌两岸有公开报价的住宿门店。"]], ["前期调研", "竞品分析", ["·部分基础大床房仅约7–10㎡，双人入住", "时活动空间偏紧。", "·部分基础大床房无窗，缺少自然采光。", "·小面积房型展开行李后，床边通行空间", "可能受限。"]], ["前期调研", "竞品分析", ["城市商旅客、周末短住客及亲子家庭，关注睡眠品质、早餐洗衣和江滩步行便利。", "标准大床约 26㎡ / 标准双床约 30㎡ / 尊享江景大床约 25–35㎡/ 亲子双床约 40㎡。", "靠近汉口江滩与黎黄陂路，可兼顾出差与周末短住。", "舒适，深睡床品和小冰箱打底，进阶房加办公区、沙发或江景。", "早餐餐厅、阅读区、健身房、自助洗衣房。平台列有住客停车。"]], ["前期调研", "竞品分析", ["年轻情侣、结伴朋友及家庭短住客，偏好历史街区漫游、设计感住宿及 Loft 多床房。", "前卫大床约 22–32㎡ / 智能双床约 33–35㎡ / Loft 大床、双床及家庭 Loft 约 50–55㎡。", "落位汉口江滩历史街区，以设计型短住为主。", "复式挑空、城市夜景阳台与影音主题，给周末短住提供升级理由。", "前台接待、行李寄存，公共区设艺术陈设。平台标注无早餐。"]], ["前期调研", "竞品分析", ["·单晚支出较高，对价格敏感的短住客吸引", "·公馆氛围与街区体验更匹配文化旅居客，", "对基础过夜需求的吸引力有限。", "·开业时间较短，公开口碑积累有限，首次", "预订更依赖照片和房型介绍来判断值不值。"]], ["前期调研", "竞品分析", ["均价约 520~600 元 / 晚", "江景房8 0 0 ~ 9 0 0 元/ 晚三阳路地铁站综合体内，共 187 间客房，面向中高端商旅。", "高层落地窗、城市与江景分级，以及办公和洗衣等商旅服务。", "餐厅、大堂吧、多功能会议厅、24 小时健身中心与洗衣房。", "单店入住率测算约 77%，（情景区间约 72%–82%）。"]], ["前期调研", "竞品分析", ["均价约 550~650 元 / 晚", "江景房7 5 0 ~ 9 0 0 元/ 晚位于沿江大道， 356 间客房和套房。", "江景与行政楼层分级，江景可与浴缸和行政礼遇组合。", "餐厅、酒吧、会议宴会空间、室内恒温泳池和健身中心。", "入住率测算约 78%（情景区间 73%–83%）高端商务与接待客、江景休闲客，重视一线江景、行政礼遇和餐饮宴会配套。"]], ["前期调研", "产品分析", ["武汉酒店市场（尤其是汉口沿江大道、江汉路商圈及历史风貌区一带）早已是巨头林立、高中低端档位贴身肉搏的红海。", "高端国际品牌溢价极高但缺乏在地文化温度；", "中端连锁品牌效率至上，但千店一面、毫无精神共鸣，只能卷服务卷低价。", "处于武汉酒店业充分内卷的红海，单纯拼硬件或盲目跟风“侘寂风”毫无出路，必须将“长航特色”转化为独特的产品溢价符号。"]], ["前期调研", "产品分析", ["本次竞品样本中，周边经济型酒店参考价为 100–199元／晚， 主题精品民宿约为 830–1,430元／晚。长航·一元里将主力房型定在500元／晚，面向愿意为住宿升级付费、预算尚未达到高价主题民宿的客群。以客房舒适度与设计品质支撑基础房价，以航运档案展示和汉口水岸漫游提供专程来住的理由。", "以百年航运文化为特色的汉口滨江精品酒店", "长航·一元里面向城市短住与周末微度假客群，把百年航运文化融入一次入住。住客在酒店首层通过船票、航线图与船舶档案读懂汉口与长江的关系，再从沿江大道147号步行走进江滩与老街。住一晚，读懂一段汉口水岸史。"]], ["前期调研", "产品分析", ["基础房型走量引流 + 57㎡特色套房×观江露台与双床房拉高均价× 一楼咖啡×七楼酒廊×水上联动增值体验"]], ["前期调研", "前期调研概念研究", []], ["前期调研", "老武汉", []], ["前期调研", "长航映像", ["FROM HANKOU’S STEAMSHIP ROUTES TO RIVER–SEA SHIPPING AND CRUISE TOURISM. 长航的航运源流可追溯至1873年设立的轮船招商公局汉口分局。从连接沿江城镇的客货班轮，到今天的江海联运与游轮旅游，船舶和航线的变化，记录了汉口与长江一百多年来的联系。"]], ["前期调研", "自古都沿着长江展开，同在汉口商埠的历史中留下印记，并随着", []], ["前期调研", "长航/招商/武汉的文化与精髓", ["长航酒店｜一处滨江物业与武汉航运史的渊源", "招商局在汉口设立分局，长航集团由此追溯自己的航运源流。沿江大道147号的项目，则有机会让住客从今天的汉口江岸走进这段历史。", "长航集团的历史源流可追溯至1873年设立的招商局汉口分局。集团总部设在武汉，今天的业务延续了长江干线运输，并拓展至江海联运与游轮旅游。", "1873年，轮船招商公局设立汉口分局，汉口成为其联系长江上下游的航运枢纽。2015年，经国务院批准，中国外运长航集团整体并入招商局集团，两段企业历史由此在今天的组织体系中再次交汇。", "沿江大道147号｜航运记忆在场地上的落点"]], ["前期调研", "基地条件", ["·白楼临街（107号楼）：具备一线城市展示面、面向公众与商务核心流。", "·红顶楼内侧及平房区（101号楼及庭院）：具备极佳的私密性、围合庭院感与巷弄肌理沿江大道 147 号   约 4,000 ㎡   2 栋主楼"]], ["前期调研", "设计策略", ["长航·一元里的项目打造，核心在于把一线江景、老汉口街巷和百年航运文化，转化为住客愿意专程来住、也愿意为之付费的旅居体验。一期以人文民宿验证客群与房价，两期合体后，以江景客房、航运主题公区和水岸漫游形成完整的滨江精品酒店产品，让区位与文化资源真正支撑房价与口碑。"]], ["前期调研", "设计策略", []], ["前期调研", "设计策略", ["而在于将长航独有的航运记忆融入住宿、展陈与休闲空间，再把江滩、老街和水上游览串成一段可体验、可付费的微度假旅程，形成长航·一元里的商业护城河。"]], ["前期调研", "设计策略", ["是集团存量资产盘活的“破局试验田”；", "是串联长江水岸经济的“水陆生态连接器”；", "是擦亮百年航运金字招牌的“品牌年轻化传播器”。"]], ["前期调研", "设计策略", ["长航·一元里，更是集团以存量物业更新为起点，联动长江水岸消费、焕新百年航运品牌的战略示范项目。", "它以酒店为切入口，验证老物业能否通过分期更新实现持续经营，把住客从沿江大道带向江滩、老街与水上游览，也让年轻客群在一次入住中认识长航。对集团而言，项目的长期价值，是将这套做法沉淀为可在其他沿江存量物业中检验和复用的更新模式。"]], ["前期调研", "设计策略", ["沿江大道147号不仅仅是一处商业物业，", "它是带有长航（招商局系）红色基因的近代工业 / 航运历史资产。", "在当前国家大力支持基础设施及优质文旅资产发行 REITs（不动产投资信托基金） 的背景下，具备极强的故事性。", "将“长航 · 一元里”打造成武汉乃至长江流域标杆级的“水陆联动度假美学综合体”成为标准化的“城市更新与文化度假微地标样板”未来向宜昌、重庆、南京等长江沿线重镇进行品牌授权与，实现从“开一家店”到“输出一整套长江流域度假标准”的跃升。"]], ["前期调研", "设计策略", ["武汉沿江大道不缺民营网红设计酒店，", "也不缺国际五星，但极缺“百年国企/", "近代航运文脉”的文化地标型酒店。", "天然自带高端政企商务接待、部委/央", "企考察、长江经济带文旅交流的绿色通"]], ["前期调研", "设计策略", ["长航一元里:武汉首个“水陆双栖”都市疗愈微度假行馆"]], ["前期调研", "设计策略", ["「一元」取自项目所在的一元街道，与沿江大道147号形成可识别的地点关联。", "「长航」呼应长江航运，「里」借用老汉口里份与街巷的生活意象，将江岸停留与街区旅居相连。"]], ["前期调研", "设计策略", ["从长江航运的靠岸意象出发，表达在汉口江岸停留一晚的旅居体验。"]], ["前期调研", "前期调研", ["THE  DESIGN 概念设计", "INITIAL PIAN  项目定位", "FLOW PLANNING  初步规划", "SPECIAL SUITE 动线规划", "107 BUILDING NUMBER  107号楼客房数量101 BUILDING NUMBER  101号楼客房数量107/101 LAYOUT  107号/101号楼平面BASIC KING ROOM FLOOR LAYOUT  基础大床房LAYOUT OF THE SIGNATURE SUITE  特色套房BASIC KING ROOM FACILITIES  基础大床房设施SPECIAL SUITE AMENITIES  特色套房设施FIRST-FLOOR AND ROOFTOP GARDEN FACILITIES  一层及屋顶花园设施PROJECT POSITIONING  概念意向"]], ["前期调研", "项目定位", []], ["前期调研", "项目定位", ["独行差旅、双人同行及小型项目团队，涵盖短住、项目会客与商务协作。", "重视快速入住、安静睡眠、稳定网络与早餐选择，客房内可灵活办公。", "大床房与双床房匹配不同同行方式，升级大床房兼顾办公与休憩，并提供行李寄存、洗衣、共享会客及会议服务。"]], ["前期调研", "项目定位", ["以周末短住的情侣和结伴出游的朋友为主，兼顾少量亲子家庭，偏好江滩散步与街区漫游。", "看重步行游览的便利与客房的设计感，也期待实际房间和窗景与预订照片一致。", "以基础大床房和双床房满足主要需求，少量升级房及经确认的江景房提供更多选择。到达指引、街区地图与行李寄存，让入住前后都能轻松出游。"]], ["概念设计", "初步规划", []], ["概念设计", "动线规划", []], ["概念设计", "号楼", ["分栋客房数量测算 - 107号楼"]], ["概念设计", "号楼", ["分栋客房数量测算 - 101号楼"]], ["概念设计", "客房总数", []], ["概念设计", "号楼平面布局", []], ["概念设计", "号楼平面布局", []], ["概念设计", "号楼平面布局", []], ["概念设计", "号楼平面布局", []], ["概念设计", "号楼平面布局", []], ["概念设计", "号楼平面布局", []], ["概念设计", "基础大床房平面布局", ["2000x2000mm大床，三分离卫浴，", "1500x700mm书桌满足办公需求。"]], ["概念设计", "基础大床房设施", ["汲取近代长江豪华客轮（长航经典涉外游船）的精细化木作与黄铜舱室美学，采用弧形流畅线条、柚木饰面与舷窗元素的现代解构。", "配备长江源珍稀植物香氛 / 江上航行日志手帐 / 定制茶咖，主打高效商旅中的“精神停泊”。"]], ["概念设计", "特色套房平面布局", ["57㎡(44㎡室内+13㎡阳台)", "2000x2000mm大床，疗愈泡池。"]], ["概念设计", "特色套房设施", ["拥有大面积露台与极佳视野，引入复古皮具、航海地图、老汉口租界洋行，老汉口里分元素。", "主打“高定私密社交与高品质商旅接待”，", "不仅是住宿，更是武汉百年水运历史的微型展览馆。"]], ["概念设计", "形态", []], ["概念设计", "空间", []], ["概念设计", "材质", ["TRADITIONAL ARCHITECTURE ELEMENTS 传统民居砖石元素"]], ["概念设计", "汉剧和汉绣", ["汉剧是湖北戏曲的统称, 清代则称为汉调或楚调, 楚是传统上对湖北省的称谓.汉字则取自汉水.汉剧中的汉河派, 以武汉三镇为中心, 已有300多年的历史。", "与汉剧相辅相成的汉绣, 从春秋时期就开始出现, 它与苏绣湘绣蜀绣等被列为中国非物质文化遗产。", "而当今的艺术家及传承人, 对武汉的传统文化进行重新的诠释, 赋予了汉剧与汉绣更多的时代精神。"]], ["概念设计", "-一层及屋顶花园设施", ["将酒店大堂升级为“长航· 码头会客厅”", "屋顶打造“微醺酒廊+露台观江座席”，", "形成白天连通江滩、夜晚俯瞰江风的立体商业磁场。"]], ["概念设计", "概念意向", []], ["概念设计", "概念意向", ["色调、材质等与街道整体复古文化气质保持统一。", "不刻意仿古做旧，用现代设计手法呼应在地文化与历史肌理。"]], ["概念设计", "外立面意向", []], ["概念设计", "前台接待意向", []], ["概念设计", "前台接待意向", []], ["概念设计", "客房意向", []], ["概念设计", "客房意向", []], ["概念设计", "屋顶轻餐酒廊意向", []], ["概念设计", "餐厅意向", []], ["概念设计", "概念意向", ["色彩、灯光与艺术陈设相互呼应，用戏剧化的手法形成空间层次。", "从汉口街巷和长江航运中提取元素，用当代艺术手法融入酒店空间。"]], ["概念设计", "外立面意向", []], ["概念设计", "前台接待意向", []], ["概念设计", "咖啡店意向", []], ["概念设计", "客房意向", []], ["概念设计", "客房意向", []], ["概念设计", "屋顶轻餐酒廊意向", []], ["概念设计", "餐厅意向", []], ["概念设计", "概念意向", ["色调清爽，材质简洁，以利落的线条和有序的布局营造现代商旅氛围。", "通过温润的材质和柔和的灯光，在满足办公与会客需求的同时，保留休息空间的舒适感。"]], ["概念设计", "外立面意向", []], ["概念设计", "前台接待意向", []], ["概念设计", "咖啡店意向", []], ["概念设计", "客房意向", []], ["概念设计", "客房意向", []], ["概念设计", "屋顶轻餐酒廊意向", []], ["概念设计", "餐厅意向", []], ["专项设计", "专项设计", ["照明设计   X   标识设计   X   软装设计   X   香氛与声学环境设计   X   智慧酒店与客控系统设计   X   品牌VI"]], ["专项设计", "照明专篇", ["建筑照明、地脚灯带、重点射灯与景观环境光，以多层次灯光烘托石材与木作，唤醒老建筑温润厚重的肌理。"]], ["专项设计", "标识专篇", ["品牌标识、地面刻字、空间导视与墙面定制铭牌，以金属精工细节呼应建筑肌理，建立统一的视觉语言。"]], ["专项设计", "软装专项设计", ["家具基调、织物肌理、手工器物、艺术挂画与庭院绿植，层层烘托温润内敛的空间气质。"]], ["专项设计", "香薰与声学专篇", ["木饰面、格栅、肌理墙布与香氛器物，通过触感、光影与嗅觉，构建层次丰富的沉浸式体验。"]], ["专项设计", "智慧酒店与客控系统专篇", ["智能门锁、客房标牌、电动窗帘与入户灯光系统，以克制的科技细节提升入住体验与空间质感。"]], ["专项设计", "品牌", []], ["专项设计", "品牌", []], ["专项设计", "品牌", []], ["专项设计", "品牌", []], ["专项设计", "品牌策略", ["THINK 两阶段分期实施与整体运营方案的思考……"]], ["专项设计", "品牌策略", ["一期营业与二期施工并行时，住客从抵达、穿行到入睡，都需要连贯、安静且安全的体验。", "通过动线隔离、视觉隐藏、声环境管控与安全边界，将施工对住客的干扰控制在运营区之外。", "重点处理107号楼与101号楼之间的过渡空间。", "侧巷物理硬隔断，动线与视觉切断在107号", "楼与101号楼之间的过渡侧巷，搭建美观、"]], ["专项设计", "营销策略", ["MARKETING STRATEGY   营销策略"]], ["专项设计", "营销策略", []], ["专项设计", "营销策略", ["根据客群搭建货盘，再围绕货盘做视觉和体验改造，让每一套套餐都 \"可出片、可打卡、可传播\"，流量来了接得住从 0 到 1 为主理人打造专属商业IP。不仅为酒店持续导流，主理人个人品牌未来可延伸至其他商业项目具备长期资产价值。"]], ["专项设计", "营销策略", ["拥有丰富达人资源库，精准匹配垂类主播、全案操盘直播，短期快速提升产品曝光与套餐销量。", "\"100 位达人探店\" 成熟打法，精选本地垂直达人，覆盖 5 大平台一站式内容产出，快速提升品牌声量与真实口碑。"]], ["专项设计", "营销策略", ["依托汉口江滩核心区位与城市级活动节点，以较低投入获取城市级曝光，同时联动周边商户实现交叉引流。", "以业态开业为契机，举办 \"一元路靠岸之夜\" 主题活动，邀请本地达人、媒体与街区商户参与，形成开业期新闻事件。", "在樱花季、汉马、渡江节、江滩音乐节、黎黄陂路街头艺术节、跨年等城市节点，组织账号矩阵集中内容输出，借势获取城市级免费曝光。", "与黎黄陂路沿线咖啡馆、酒吧、画廊、餐饮商户推出 \"靠岸联票\"，实现客流互导；承接周边高端酒店周末满房后的溢出需求。"]], ["专项设计", "酒店运营", ["专注流量与转化，包含IP孵化、达人探店、直播运营、OTA优化等全部线上营销工作。酒店现场团队由甲方自管。", "线上线下统一管理，线下管理配店长 1 名 + OTA 运营 1 名 + 前厅好评员 1 名。其他人员甲方自配。", "根据甲方现有团队配置与管理需求，可灵活选择。"]], ["专项设计", "酒店运营", ["账号矩阵、主理人 IP、短视频排期、笔记选题达人探店计划、达人内容审核机制参考一点爆酒店代运营标准服务体系，线上线下一体化管理，显著提升运营效率与整体收益。", "店铺基础：标题、房型、图文、卖点、标签、评价维护库存 & 房态：实时房态管控、锁房规则、超售预案价格体系：价格上下限、动态调价节奏、底价审批机制、规避价格倒挂订单&咨询：消息响应、订单跟进、差评响应 SOP2.内容 & 种草运营（抖音 / 小红书 / 视频号）：货盘结构：引流款 / 利润款 / 形象款、库存上限、核销规则门店自播 + 达人直播、投流计划、复盘指标（核销率优先)策划开业促销、节假日套餐、平台大促等营销活动，引流获客。", "线下代运营服务内容（全案托管模式）", "参考一点爆酒店代运营标准服务体系，线上线下一体化管理，显著提升运营效率与整体收益。", "店长 1 名 + OTA 运营 1 名 + 前厅好评员 1 名店长：门店总负责人，客房巡检、物资成本管控、客诉兜底、SOP 落地、跨方对接OTA 运营（门店端）：订单核对、团购核销对账、房态同步、台账每日汇总，配合线上端执行价格 / 库存指令前厅好评专员：入住礼遇交付、客情关怀、前置安抚负面体验、引导自愿分享、好评。"]], ["投资模型", "投资模型", ["INVESTMENT MODEL   投资模型"]], ["投资模型", "投资模型", ["“一期先做一间能住进老汉口的人文民宿，两期合体后，再把临江、入巷与庭院停留串成完整的旅居体验。”先以小体量独立开业，在首层用老船票、航线图与船舶档案讲述汉口的航运故事。", "住客从沿江大道147号出发，步行走进江滩和老街，让一次短住成为认识老汉口的起点。", "二期＋一期 · 江滩与老汉口之间的滨江精品酒店两期合体后，串联沿江入口、内院客房与具备江景条件的观景空间。", "住客可以出门走江滩、入巷访老街，回来在庭院歇脚，或在窗边坐下看江。"]], ["投资模型", "投资模型·一期", ["107 栋 · 28 间客房 · 5 年静态回收目标"]], ["投资模型", "投资模型·一期", ["七项投资明细加总为 1,135 万元，含硬装、消防设备、软装和开业备用金。", "工程与配置 1,000 万占总投资 88.1%"]], ["投资模型", "投资模型·一期", ["按最新房量与分房型挂牌价加权，得到 487.86 元／晚的测算 ADR。"]], ["投资模型", "投资模型·一期", ["水电、员工餐、维保、住宿、网络及其他", "招商租金在总支出后单列抵扣，月、日成本以 85% 入住率的营业月为基准。", "招商租金 59,300 元/月 │ 一楼咖啡 24,300 · 7 楼酒廊 30,000 · 后院餐厅 0 · 物业收入 5,000"]], ["投资模型", "投资模型·一期", ["1,135 万元初始投资对应年净经营现金 227 万元。", "年客房收入 428.4万 − 抵扣后净支出 209.7 万"]], ["投资模型", "投资模型·一期", ["28 间房、既定费用口径下，5 年回收由成交房价和入住率共同决定。", "85% 对应 509 元  /  90% 对应 488 元  /  95% 对应 469 元5 年累计净经营现金约 1,093.6万元。"]], ["投资模型", "投资模型·二期", ["INVESTMENT MODEL   投资模型 · 二期"]], ["投资模型", "投资模型·二期", ["107＋101 两栋 · 52 间客房 · 5 年静态回收目标"]], ["投资模型", "投资模型·二期", ["七项投资明细加总为 2,180 万元，含硬装、消防设备、软装和开业备用金。", "工程与配置 1,980 万占总投资 90.8%"]], ["投资模型", "投资模型·二期", ["按最新房量与分房型挂牌价加权，得到 428.85 元／晚的测算 ADR。"]], ["投资模型", "投资模型·二期", ["水电、员工餐、维保、住宿、网络及其他", "招商租金在总支出后单列抵扣，月、日成本以 85% 入住率的营业月为基准。", "招商租金 92,300 元/月 │ 一楼咖啡 24,300 · 7 楼酒廊 30,000 · 后院餐厅 30,000 · 物业收入 8,000"]], ["投资模型", "投资模型·二期", ["2,180 万元初始投资对应年净经营现金 436 万元。", "年客房收入 795.6 万 − 抵扣后净支出 307.87万第 5 年末正向盈利258.5 万"]], ["投资模型", "投资模型·二期", ["52 间房、既定费用口径下，5 年回收由成交房价和入住率共同决定。", "85% 对应 478 元  /  90% 对应 458 元  /  95% 对应 441 元5 年累计净经营现金约 2438.6 万元。"]], ["投资模型", "投资模型", ["设计与运营一体化，让设计决策直接服务开业与经营同一团队统筹空间落地、开业获客与住客体验，减少设计与运营交接时的返工。", "一期经营数据 → 调整房型与定价 → 确定二期投入顺序颂夏酒店、龄舍1927的项目与营销成果见让空间可落地、服务可执行、房价有支撑，回收进度有数据可跟踪。"]], ["投资模型", "投资模型", []], ["投资模型", "武汉长航酒店", []]];
+  // Plain vanilla navigation: arrows, space, home/end, swipe.
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let current = 0;
+  function show(i) {
+    if (i < 0) i = 0;
+    if (i > slides.length - 1) i = slides.length - 1;
+    slides[current].classList.remove('active');
+    slides[i].classList.add('active');
+    current = i;paint();
+  }
+  document.addEventListener('keydown', (e) => {
+    if(e.target.matches('select'))return;if(!full.hidden){if(e.key==='Escape')full.hidden=true;return}if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(current + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp')               { e.preventDefault(); show(current - 1); }
+    else if (e.key === 'Home')                                            { e.preventDefault(); show(0); }
+    else if (e.key === 'End')                                             { e.preventDefault(); show(slides.length - 1); }
+  });
+
+const $=q=>document.querySelector(q),stage=$('.stage'),jump=$('#jump'),st=$('#status'),full=$('#full')
+const chapters={1:'封面',2:'目录',3:'前期调研',40:'概念设计',85:'专项设计',104:'投资模型'}
+for(let n=1;n<=121;n++){
+ jump.add(new Option(String(n).padStart(2,'0')+' / 121'+(chapters[n]?' · '+chapters[n]:''),n))
+ if(n===1)continue
+ const sec=document.createElement('section')
+ sec.className='slide hairlines plate'
+ sec.innerHTML='<div class=frame></div>'
+ stage.append(sec);slides.push(sec)
+}
+
+const pending={}
+function render(el,i){
+ if(!pages[i]){
+ if(i===current){st.hidden=false;st.textContent='正在加载第 '+(i+1)+' 页…'}
+ if(!pending[i]) pending[i]=fetch('sheets/'+i+'.txt').then(r=>{if(!r.ok)throw Error();return r.text()}).then(v=>{if(!v.startsWith('<svg'))throw Error();pages[i]=v}).finally(()=>delete pending[i])
+ pending[i].then(()=>{if(i===current)st.hidden=true;if(Math.abs(i-current)<=1)render(el,i)}).catch(()=>{if(i===current){st.hidden=false;st.textContent='点此重新加载'}})
+ return
+ }
+ if(i===current)st.hidden=true
+
+ el.innerHTML=(el===full.firstChild?pages[i].replaceAll('p'+i+'_','full'+i+'_'):pages[i]).replace(/art\/[a-f0-9]+\.webp/g,key=>assets[key]||key)
+ const svg=el.firstElementChild
+ if(el!==full.firstChild&&i===6){
+ const photo=svg.querySelector('image[width="3798"]')
+ const hero=document.createElement('img');hero.className='hero';hero.src=photo.getAttribute('xlink:href');hero.alt='长航酒店建筑航拍'
+ photo.parentNode.remove();el.append(hero);el.classList.add('aerial')
+ svg.setAttribute('viewBox','22 16 964 62')
+ }
+
+
+ if(el!==full.firstChild){
+ const [ch,h,paras]=meta[i],head=document.createElement('div'),read=document.createElement('div')
+ head.className='intro';read.className='reading'
+ head.innerHTML='<small class="mono"></small><h2></h2>'
+ head.firstChild.textContent='CHANG HANG  /  '+String(i+1).padStart(3,'0')+'    ·    '+ch
+ head.lastChild.textContent=h
+ el.prepend(head);el.append(read)
+ function link(n,s){const b=document.createElement('button');b.textContent=s+'   →';b.onclick=()=>show(n-1);read.append(b)}
+ if(i===1){for(const n of [3,40,85,104])link(n,String(n).padStart(3,'0')+'　'+chapters[n])}
+ else {for(const txt of paras){let p=document.createElement('p');p.textContent=txt;read.append(p)}
+ if(!paras.length&&i<120)link(i+2,'下一页　'+meta[i+1][1])}
+ }
+}
+function load(i){
+ if(i<1||i>=slides.length)return
+ const el=slides[i].firstChild
+ if(!el.firstChild)render(el,i)
+}
+function paint(){
+ const n=current+1
+ stage.classList.toggle('first',!current)
+ $('#back').disabled=!current;$('#next').disabled=n===121
+ $('#original').hidden=!!current;$('#zoom').hidden=!current
+ jump.value=n;jump.style.width=chapters[n]?'148px':'88px'
+ $('#label').textContent=current?'CHANG HANG   /   '+String(n).padStart(3,'0'):''
+ st.hidden=true;full.hidden=true
+ load(current)
+ load(current+1);if(current)slides[current].firstChild.scrollTo(0,0)
+ if(current>1)load(current-1)
+ for(let i=1;i<slides.length;i++)if(Math.abs(current-i)>2)slides[i].firstChild.replaceChildren()
+}
+st.onclick=paint
+jump.onchange=()=>{show(+jump.value-1);jump.blur()}
+$('#back').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1)
+$('#original').onclick=$('#zoom').onclick=()=>{render(full.firstChild,current);full.hidden=false}
+full.querySelector('button').onclick=()=>{full.hidden=true;full.firstChild.replaceChildren()}
+stage.onclick=e=>{if(!getSelection().isCollapsed||e.target.closest('nav,#full,button,tspan,text,.reading,.intro')||window.visualViewport?.scale>1.02)return;show(current+(e.clientX<innerWidth*.32?-1:1))}
+let t
+document.addEventListener('touchstart',e=>{t=e.touches.length===1&&full.hidden&&!e.target.closest('nav')?e.touches[0]:null},{passive:true})
+document.addEventListener('touchend',e=>{if(!getSelection().isCollapsed||!t||window.visualViewport?.scale>1.02)return
+ const x=t.clientX-e.changedTouches[0].clientX,y=t.clientY-e.changedTouches[0].clientY,d=Math.abs(x)>Math.abs(y)?x:y;t=null
+ const box=slides[current].firstChild
+ if(false&&((Math.abs(x)>Math.abs(y)&&box.scrollWidth>box.clientWidth+1)||(Math.abs(y)>=Math.abs(x)&&box.scrollHeight>box.clientHeight+1)))return
+ if(current&&Math.abs(y)>=Math.abs(x))return;if(Math.abs(d)>35){e.preventDefault();show(current+Math.sign(d))}},{passive:false})
+paint()
+</script></body>
+</html>
