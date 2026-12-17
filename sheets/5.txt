@@ -1,0 +1,117 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p5_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p5_clip_2">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p5_clip_3">
+<path d="M341.76 372.78C341.76 219.919 465.141 96 617.34 96 769.539 96 892.92 219.919 892.92 372.78 892.92 525.641 769.539 649.56 617.34 649.56 465.141 649.56 341.76 525.641 341.76 372.78" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p5_clip_5">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p5_mask_6">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p5_image_7" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p5_clip_1)">
+
+</g>
+<g clip-path="url(#p5_clip_2)">
+<g clip-path="url(#p5_clip_3)">
+<g transform="matrix(.3945311,0,0,.3917622,341.76,96)">
+<image id="p5_image_4" width="1397" height="1413" xlink:href="art/bc929da5ea6653be.webp"/>
+</g>
+</g>
+</g>
+<g clip-path="url(#p5_clip_5)">
+<path d="M525.36 405.84H584.76L620.52 380.16 610.2 405.84H627.24V411.72 420.6 441.24H610.2 584.76 525.36V420.6 411.72 405.84" fill="#c00000" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="427.767" x="547.244">项</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="427.767" x="559.244"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="427.767" x="562.594">目</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="427.767" x="574.594"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="427.767" x="577.944">地</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="427.767" x="589.944"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="427.767" x="593.294">点</tspan></text>
+<path d="M617.52 377.52C617.472 373.613 620.646 370.438 624.562 370.438 628.477 370.438 631.652 373.613 631.652 377.53 631.652 381.447 628.477 384.622 624.562 384.622 620.646 384.622 617.472 381.447 617.52 377.52" fill="#c00000" fill-rule="evenodd"/>
+<path d="M858.36 370.44H874.2 897.96 953.28V391.08 399.96 405.84H897.96L860.16 437.16 874.2 405.84H858.36V399.96 391.08 370.44" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="392.288" x="893.799 905.799">东湖</tspan></text>
+<path d="M652.92 398.76H720.24 749.16 768.36V419.52 428.28 434.28H749.16L797.16 447.36 720.24 434.28H652.92V428.28 419.52 398.76" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="420.657" x="686.641 698.641 710.641 722.641">湖北省博</tspan></text>
+<path d="M770.64 526.32H792.12L792.24 503.88 824.28 526.32H899.28V532.2 541.08 561.72H824.28 792.12 770.64V541.08 532.2 526.32" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="548.19" x="810.943 822.943 834.943 846.943">武汉大学</tspan></text>
+<path d="M638.76 476.76H706.08L730.2 456.84 735 476.76H754.2V482.64 491.52 512.16H735 706.08 638.76V491.52 482.64 476.76" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="498.576" x="672.461 684.461 696.461 708.461">楚河汉街</tspan></text>
+<path d="M461.64 335.04H535.44 567.12 588.24V355.68 364.56 370.44H567.12L588.84 389.4 535.44 370.44H461.64V364.56 355.68 335.04" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="356.858" x="488.914 500.914 512.914 524.914 536.914 548.914">江汉路步行街</tspan></text>
+<path d="M815.76 462.6H835.08L795.48 442.92 863.88 462.6H931.32V468.48 477.36 498H863.88 835.08 815.76V477.36 468.48 462.6" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="484.392" x="843.558 855.558 867.558 879.558 891.558">湖北美术馆</tspan></text>
+<path d="M489.96 490.92H557.28 586.2 605.4V496.8L625.44 488.28 605.4 505.68V526.32H586.2 557.28 489.96V505.68 496.8 490.92" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="512.761" x="529.662 541.662 553.662">黄鹤楼</tspan></text>
+<path d="M411.96 228.72H479.4 508.32 527.52V249.36 258.24 264.12H508.32L509.04 278.28 479.4 264.12H411.96V258.24 249.36 228.72" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="250.57" x="451.764 463.764 475.764">汉口站</tspan></text>
+<path d="M732.96 299.52H800.4 829.2 848.52V320.28 329.16 335.04H829.2L818.16 362.28 800.4 335.04H732.96V329.16 320.28 299.52" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="321.429" x="772.725 784.725 796.725">武汉站</tspan></text>
+<path d="M617.52 567.84H636.72L631.8 541.44 665.64 567.84H732.96V573.84 582.6 603.36H665.64 636.72 617.52V582.6 573.84 567.84" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="589.743" x="657.222 669.222 681.222">武昌站</tspan></text>
+<path d="M582.48 200.4H649.92 678.72 698.04V221.04 229.92 235.8H678.72L687.96 267.6 649.92 235.8H582.48V229.92 221.04 200.4" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="222.264" x="616.239 628.239 640.239 652.239">汉口江滩</tspan></text>
+<path d="M489.96 281.88H573.84 609.84 633.72V302.52 311.4 317.28H609.84L620.04 360.24 573.84 317.28H489.96V311.4 302.52 281.88" fill="#808080" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="303.683" x="519.812 531.812 543.812 555.812 567.812 579.812 591.812">黎黄陂路步行街</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="229.227" x="45.857 62.656999 79.457 96.257 113.05701 129.85701">汉口滨江区位</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="246.927" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696 269.85697 281.05699 292.257 303.457">邻近汉口江滩。江岸步道与沿江街景为住客提供了步行</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="263.027" x="45.857 57.057 68.256999 79.45699 90.65699">休闲空间。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="301.677" x="45.857 62.656999">街区</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="301.677" x="79.457 96.257 113.05701 129.85701">配套成熟</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="319.377" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696 269.85697 281.05699 292.257 303.457">周边有黎黄陂路步行街与江汉路步行街，餐饮、咖啡和</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="335.477" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696">零售集中，便于住客就餐、购物与街区漫游</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="335.477" x="258.657">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="374.127" x="45.857 62.656999 79.457 96.257 113.05701">黄金文旅带</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="391.827" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696 269.85697 281.05699 292.257 303.457">项目串联汉口江滩与老汉口街巷，跨江可衔接黄鹤楼、</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="407.927" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696">湖北省博物馆与东湖，适合武汉周末短途商旅</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="407.927" x="269.857">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="446.577" x="45.857 62.656999 79.457 96.257 113.05701 129.85701">铁路枢纽覆盖</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="446.577" x="146.657"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="464.277" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696 269.85697 281.05699 292.257 303.457 314.657">汉口站、武昌站与武汉站分别服务不同方向的来汉旅客，</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="480.377" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696 247.45696 258.65696">为酒店承接异地商旅与周末游客提供交通条件</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="480.377" x="269.857">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="519.027" x="45.857 62.656999 79.457 96.257 113.05701 129.85701">商圈天然客流</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.800002" font-family="SimSun"><tspan y="519.027" x="146.657"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="536.727" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698 135.45699 146.65699 157.85698 169.05698 180.25698 191.45697 202.65697 213.85697 225.05696 236.25696">江汉路步行街与黎黄陂路步行街年客流超</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="536.727" x="247.457 253.057 258.657 264.25703">9000</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="536.727" x="269.857 281.057 292.25703 303.45704">万，为项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.150001" font-family="SimSun"><tspan y="552.827" x="45.857 57.057 68.256999 79.45699 90.65699 101.85699 113.056987 124.25698">目带来天然客流。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999">ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="327.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 42.4 44.7 50.4 56.65 58.95 65.2 72 78.25 83.35 89.6 95.85 98.15">SITE ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="104.4"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="106.6 117 127.4 137.8 148.2 158.59999">基地区域研究</tspan></text>
+<g mask="url(#p5_mask_6)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p5_image_8" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

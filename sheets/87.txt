@@ -1,0 +1,51 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p87_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p87_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p87_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p87_clip_1)">
+
+<g transform="matrix(.34347383,0,0,.37547515,31.68,254.04001)">
+<image id="p87_image_2" width="2752" height="884" xlink:href="art/a633910a80de529a.webp"/>
+</g>
+<path d="M153.36 388.8H255.84V419.15998H153.36Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="402.45" x="160.5 165 169.5 174 178.5 183 187.5 192 196.5 201 205.5 210 214.5 219 223.5 228 232.5 237">Atmosphere control</tspan></text>
+<path d="M34.8 555.48H137.28V585.95999H34.8Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="569.2" x="42 46.5 51 55.5 60 64.5 69 73.5 78 82.5 87 91.5">Drape Effect</tspan></text>
+<path d="M872.4 555.36H974.88V585.95999H872.4Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="573.65" x="879.6 884.1 888.6 893.1 897.6 902.1 906.6 911.1 915.6 920.1 924.6 929.1 933.6 938.1 942.6 947.1 951.6 956.1 960.6">Indoor green plants</tspan></text>
+<path d="M559.44 555.36H661.92V585.83999H559.44Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="569.1" x="566.6 571.1 575.6 580.1 584.6 589.1 593.6 598.1 602.6 607.1 611.6 616.1 620.6 625.1">Craftsmanship </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="579.9" x="566.6 571.1 575.6 580.1 584.6 589.1 593.6 598.1">creation</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="222.15" x="33.05 51.05 69.05 87.05 105.05 123.05 141.05 159.05 177.05">软装氛围的质感营造</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.35" x="34 48 62 76 90 104 118 132 146 160 174 188 202 216 230 244 258 272 286 300 314 328 342 356 370 384 398 412 426 440 454 468 482 496 510 524 538 552 566">家具基调、织物肌理、手工器物、艺术挂画与庭院绿植，层层烘托温润内敛的空间气质。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="62.45" x="36.15 42.75 50.5 56.55 62.6 65.25 71.3 78.450008 85.600009 92.75001 95.40001 102.00001 109.15001 111.80001 118.95001 126.70001 133.30002 135.95001 142.55002 149.15003 155.75003 162.90003 165.55002 172.15003 177.60002 180.25002 186.85002 193.45003 200.60002 206.65003 209.30002 217.05002 224.20001 226.85 229.5">SOFT FURNISHINGS SPECIAL SECTION   </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="232.15 242.15 252.15 262.15">软装专项</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="272.15 282.15">设计</tspan></text>
+<g mask="url(#p87_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p87_image_5" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+</g>
+</g>
+</svg>

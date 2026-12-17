@@ -1,0 +1,52 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p76_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p76_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p76_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p76_clip_1)">
+
+<path d="M1008 756H0V0H1008V756" fill="#ececec" fill-rule="evenodd"/>
+<g transform="matrix(1.05122,0,0,.8751389,-.12,-.11999512)">
+<image id="p76_image_2" width="959" height="864" xlink:href="art/64d900bd24dce367.webp"/>
+</g>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="400.45" x="27.4 42.4 57.4 72.4 87.4 102.4 117.4 132.4 147.4 162.4 177.4 192.4 207.4 222.4 237.4 252.4 267.4 282.4 297.4 312.4 327.4 342.4 357.4 372.4 387.4 402.4 417.4 432.4 447.4 462.4 477.4">色调清爽，材质简洁，以利落的线条和有序的布局营造现代商旅氛围。</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="415.55" x="27.4 42.4 57.4 72.4 87.4 102.4 117.4 132.4 147.4 162.4 177.4 192.4 207.4 222.4 237.4 252.4 267.4 282.4 297.4 312.4 327.4 342.4 357.4 372.4 387.4 402.4 417.4 432.4 447.4 462.4 477.4 492.4 507.4 522.4 537.4 552.4 567.4 582.4 597.4">通过温润的材质和柔和的灯光，在满足办公与会客需求的同时，保留休息空间的舒适感。</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="21.427 66.427 111.427 156.427 201.427">意向风格三</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="21.427 66.427 111.427 156.427 201.427">意向风格三</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="246.427 269.027 291.627">   </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="246.427 269.027 291.627">   </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="314.227 359.227 404.227 449.227">现代雅致</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="44.75" font-family="SimSun"><tspan y="346.14" x="314.227 359.227 404.227 449.227">现代雅致</tspan></text>
+<path d="M26.04 619.56H186.95999V627.96H26.04Z" fill="#ffffff" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="36.15"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="39.25 45.85 53 60.75 65.65 72.25 79.4 85.450008 88.100009 94.700008 102.450008 109.05 111.700008 117.75001 120.40001 128.15001 135.3 137.95 145.09999">PROJECT POSITIONING</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="152.85"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="155.05"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="157.25 166.8 176.35 185.90001">概念意向</tspan></text>
+<g mask="url(#p76_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p76_image_5" width="964" height="94" xlink:href="art/28f2e7b3dd5714e2.webp"/>
+</g>
+</g>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

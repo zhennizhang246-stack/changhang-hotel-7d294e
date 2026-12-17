@@ -1,0 +1,62 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p82_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p82_mask_3">
+<g transform="matrix(.1981243,0,0,.19820467,322.2,102)">
+<image id="p82_image_4" width="1834" height="2785" xlink:href="art/8d0d2e409df993e5.webp"/>
+</g>
+</mask>
+<mask id="p82_mask_6">
+<g transform="matrix(.27518488,0,0,.27517448,690,102)">
+<image id="p82_image_7" width="1163" height="2006" xlink:href="art/f85a25211fc903ea.webp"/>
+</g>
+</mask>
+<mask id="p82_mask_9">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p82_image_10" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p82_clip_1)">
+
+<g transform="matrix(.266947,0,0,.26679556,0,102)">
+<image id="p82_image_2" width="1189" height="2069" xlink:href="art/b501edd214410e8d.webp"/>
+</g>
+<g mask="url(#p82_mask_3)">
+<g transform="matrix(.1981243,0,0,.19820467,322.2,102)">
+<image id="p82_image_5" width="1834" height="2785" xlink:href="art/e7f1fff1b11a6623.webp"/>
+</g>
+</g>
+<g mask="url(#p82_mask_6)">
+<g transform="matrix(.27518488,0,0,.27517448,690,102)">
+<image id="p82_image_8" width="1163" height="2006" xlink:href="art/c573d9fae34eaa46.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="36.15"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="39.25 45.85 53 60.75 65.65 72.25 79.4 85.450008 88.100009 94.700008 102.450008 109.05 111.700008 117.75001 120.40001 128.15001 135.3 137.95 145.09999">PROJECT POSITIONING</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="152.85"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="155.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="157.25 166.8 176.35 185.90001 195.45001 205.00002 214.55002 224.10002">屋顶轻餐酒廊意向</tspan></text>
+<g mask="url(#p82_mask_9)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p82_image_11" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

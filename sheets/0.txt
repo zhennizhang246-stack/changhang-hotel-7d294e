@@ -1,0 +1,52 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p0_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p0_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,721.32)">
+<image id="p0_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p0_clip_1)">
+
+<g transform="matrix(.34600608,0,0,.34626193,273.6,102)">
+<image id="p0_image_2" width="1312" height="1153" xlink:href="art/104b8d0f9ba806e1.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial-BoldMT" font-weight="bold"><tspan y="611.741" x="286.575 290.42503 294.27503 298.12504 301.97505 305.82505 309.67506 313.52507 317.37507 321.22508 325.07508">           </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="328.925">武</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="350.125 353.975">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="357.825">汉</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="379.025 382.875">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="386.725">长</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="407.925 411.775">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="415.625">航</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="436.825 440.67503">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="444.525">酒</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="465.725 469.575 473.42503">   </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="477.275">店</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="498.475 502.325 506.17503">   </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="510.025">概</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="531.225 535.07498">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="538.925">念</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="560.125 563.975">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="567.825">设</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="589.025 592.875">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="596.725">计</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="617.925 621.77499">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="625.625">汇</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial"><tspan y="611.741" x="646.825 650.675">  </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="611.741" x="654.525">报</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="Arial-BoldMT" font-weight="bold"><tspan y="641.491" x="286.575 290.42503 294.27503 298.12504 301.97505 305.82505 309.67506 313.52507 317.37507 321.22508 325.07508 328.92509 332.7751 336.6251 340.4751 344.3251 348.1751 352.02513 355.87513 359.72514 363.57514 367.42515 371.27516 375.12516 378.97517 382.82518 386.67518 390.52519 394.37519 398.2252 402.0752 405.9252 409.7752 413.6252 417.47523 421.32524 425.17524 429.02525 432.87525 436.72526 440.57527 444.42527 448.27528 452.12528 455.97529">                                             </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="641.491" x="459.825 465.92503 467.575 469.225 475.325 476.975 478.625 484.725 486.375 488.025 494.125 495.775 497.425 499.07499 500.72499 502.37498 508.47499 510.12498 516.225 517.875 519.525 521.17507 522.8251 528.92507 530.5751 532.2251">2  0  2  6   . 1 1 .  2  5</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="72.5" font-family="Cambria"><tspan y="571.192" x="286.075 326.875 376.625 421.775 471.125 515.425 531.375 581.125 626.275 675.625">CHANG HANG</tspan></text>
+<g mask="url(#p0_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,721.32)">
+<image id="p0_image_5" width="964" height="94" xlink:href="art/b6d7cb40af08d83b.webp"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

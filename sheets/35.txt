@@ -1,0 +1,113 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p35_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p35_mask_2">
+<g transform="matrix(.20228218,0,0,.20170212,603.96,696)">
+<image id="p35_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p35_clip_1)">
+
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.6" font-family="Arial-BoldMT" font-weight="bold"><tspan y="363.1" x="600.6 609.64999 620.39999 630.3 634.14999 637.99996 648.74996 658.64999 668.55 672.39999 684.05">THE  DESIGN</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.25" font-family="Arial-BoldMT" font-weight="bold"><tspan y="363.2" x="694.8"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.25" font-family="SimSun"><tspan y="363.2" x="701.6 721.64999 741.69998 761.74996">概念设计</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.25" font-family="SimSun"><tspan y="363.2" x="701.6 721.64999 741.69998 761.74996">概念设计</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.25" font-family="Arial-BoldMT" font-weight="bold"><tspan y="363.2" x="781.8"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="398.35" x="605.55 608.35 616.44998 619.24996 626.0499 628.8499 636.2999 641.94998 644.74996 652.19998 654.99996 662.44998">INITIAL PIAN</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="398.35" x="670.55"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="398.35" x="673.35"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="398.35" x="676.15 686.75 697.35 707.94998">项目定位</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="414.9" x="605.55 612.35 618.44998 627.24996 638.0499 640.8499 648.2999 654.3999 661.8499 669.9499 678.04989 680.84988 688.9498 697.7498">FLOW PLANNING </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="414.9" x="700.55"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="414.9" x="705.95 716.55 727.14999 737.74996">初步规划</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="435.85" x="605.55 613 620.45 627.9 636 638.8 646.25 651.9 654.7 662.15 670.25 673.05 679.85">SPECIAL SUITE</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="435.85" x="687.3"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="435.85" x="692.05 702.64999 713.24996 723.8499">动线规划</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="453.5" x="605.55 611.64999 617.74996 623.8499 626.6499 634.0999 642.1999 644.9999 651.09988 659.1998 661.9998 670.0998 678.8998 681.69979 689.79977 697.8997 707.34976 714.79977 722.24978">107 BUILDING NUMBER</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="453.5" x="730.35"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="453.5" x="733.15"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="453.5" x="735.95 741.35006 746.75009">107</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="453.5" x="752.15 762.75">号楼</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="453.5" x="773.35 783.94998 794.5499 805.1499">客房数量</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="470.05" x="605.55 611.64999 617.74996 623.8499 626.6499 634.0999 642.1999 644.9999 651.09988 659.1998 661.9998 670.0998 678.8998 681.69979 689.79977 697.8997 707.34976 714.79977 722.24978">101 BUILDING NUMBER</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="470.05" x="730.35"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="470.05" x="733.15"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="470.05" x="735.95 741.35006 746.75009">101</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="470.05" x="752.15 762.75">号楼</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="470.05" x="773.35 783.94998 794.5499 805.1499">客房数量</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="491" x="605.55 614.35 622.44998 629.89999 637.35 644.14999 652.24996 661.0499 669.8499">GUESTROOM</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="491" x="679.3"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="491" x="683.7"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="491" x="688.1 698.69998 709.2999 719.8999">客房总数</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="508.65" x="605.55 611.64999 617.74996 623.8499 626.6499 632.7499 638.84988 644.9498 647.7498 653.8498 660.3998 667.8498 676.6498 684.74978">107/101 LAYOUT</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="508.65" x="691.3"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="508.65" x="694.1"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="508.65" x="696.9 702.30007 707.7001">107</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="508.65" x="713.1">号</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="508.65" x="723.7 729.10006 734.50009 739.9001">/101</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="508.65" x="745.3 755.89999 766.49996 777.0999">号楼平面</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="529.6" x="605.55 613.35 621.14999 628.94998 632.1 640.55 643.7 651.5 654.65 663.10006 672.25009 675.4001 683.8501 693.0001 702.15017 711.95016 715.10018 722.2502 728.7002 737.8502 747.00027 755.45028 758.6003 765.0503 771.9503 779.7503 788.9003 797.35037">BASIC KING ROOM FLOOR LAYOUT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="529.6" x="804.5"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="529.6" x="808.75"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="529.6" x="813 823.6 834.19998 844.7999 855.3999">基础大床房</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="551.65" x="605.55 612 618.9 626.7 635.85006 644.30007 651.2001 654.3501 663.5001 670.65017 673.5502 680.7002 689.1502 696.9502 700.1002 707.9002 711.05026 720.20028 728.65029 735.5503 742.7003 751.1503 759.60037 767.4003 770.55038 778.35037 786.80038 789.9504 797.1004">LAYOUT OF THE SIGNATURE SUITE</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="551.65" x="804.9"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="551.65" x="807.7"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="551.65" x="813.1 823.69998 834.2999 844.8999">特色套房</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="569.3" x="605.55 613.35 621.14999 628.94998 632.1 640.55 643.7 651.5 654.65 663.10006 672.25009 675.4001 683.8501 693.0001 702.15017 711.95016 715.10018 721.5502 729.35018 737.8002 740.9502 747.4002 750.55026 757.70028 760.8503 768.65029">BASIC KING ROOM FACILITIES</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="569.3" x="776.45"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="569.3" x="779.25"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="569.3" x="783.55 794.14999 804.74996 815.3499 825.9499 836.54989 847.14987">基础大床房设施</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="590.25" x="605.55 613.35 621.14999 628.94998 637.39999 640.55 648.35 654.35 657.5 665.3 673.75 676.9 684.05007 691.85006 694.30007 702.10006 711.9 719.7 728.15 731.30007 738.4501 741.6001 749.4001">SPECIAL SUITE AMENITIES</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="590.25" x="757.2"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="590.25" x="761.1"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="590.25" x="766.5 777.1 787.69998 798.2999">特色套房</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="590.25" x="808.9 819.5">设施</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="607.9" x="605.55 612.35 620.44998 627.89999 630.69998 638.7999 646.24996 654.0999 661.5499 668.99996 677.0999 679.8999 689.3499 696.7999 704.24996">THE CARVED MASS</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="607.9" x="711.7"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="607.9" x="714.85 725.44998">湖石</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="628.85" x="605.55 612.35 615.14999 623.24996 630.69998 636.7999 640.24996 647.0499 653.1499 661.9499 670.7499 678.84988 680.9498 688.39987 696.4998 704.5998 707.3998 715.49978 724.29977 733.09976 739.8997 746.4497 755.2497 762.4497 765.2497 774.0497 781.4997 789.5997 797.69967 805.14968 813.24966 816.0496 822.1496 829.5996 837.6996 840.4996 846.59957 849.39956 856.1995 858.9995 866.4495">FIRST-FLOOR AND ROOFTOP GARDEN FACILITIES</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="628.85" x="873.9"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="628.85" x="876.7"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="628.85" x="882.1 892.69998 903.2999 913.8999 924.4999 935.09988 945.6998 956.2998 966.8998">一层及屋顶花园设施</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="650.9" x="605.55 613 621.1 629.89999 635.35 642.8 650.89999 657.44998 660.24996 667.69998 676.49996 683.94998 686.74996 693.5499 696.3499 705.1499 713.2499 716.04989 724.14987">PROJECT POSITIONING</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="650.9" x="732.95"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="650.9" x="736.85"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.45" font-family="SimSun"><tspan y="650.9" x="742.25 752.85 763.44998 774.0499">概念意向</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<g mask="url(#p35_mask_2)">
+<g transform="matrix(.20228218,0,0,.20170212,603.96,696)">
+<image id="p35_image_4" width="964" height="94" xlink:href="art/b6d7cb40af08d83b.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="814.5">艺</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="826.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="832.5">格</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="844.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="850.5">智</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="862.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="868.5">造</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="880.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="886.5">设</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="898.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="904.5">计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="916.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="922.5">事</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="934.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="940.5">务</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="952.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="958.5">所</tspan></text>
+</g>
+</g>
+</svg>

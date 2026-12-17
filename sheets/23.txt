@@ -1,0 +1,90 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p23_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p23_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p23_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p23_clip_1)">
+
+<g transform="matrix(.42316444,0,0,.42350338,599.76,66.96002)">
+<image id="p23_image_2" width="967" height="1627" xlink:href="art/da29b72eadd3c776.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="36.15 42.550004 49.500005 56.450006 63.400007 65.850009 71.700008 78.100009 85.05 90.9 97.85 104.799999 111.2">ARCHITECTURAL</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="116.45 122.799999 127.99999 134.34999 142.4 148.75 155.65 161.45">ELEMENTS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="167.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="170.1 179.75">长航</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="189.4">/</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="194.7 205.09999">招商</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="215.5">/</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="220.8 231.2">武汉</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="241.6 252 262.4 272.8 283.19999 293.59999">的文化与精髓</tspan></text>
+<g mask="url(#p23_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p23_image_5" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<path d="M118.95 173.35H238.5V175.35H118.95Z" fill="#948a54"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="200.5" x="119.4 131.4 143.4 155.4 167.4 179.4 191.4 203.4 215.4 227.4 239.4 251.4 263.4 275.4 287.4 299.4 311.4 323.4 335.4 347.4">长航酒店｜一处滨江物业与武汉航运史的渊源</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="124.15" x="119.4 135.4 151.4 167.4 183.4">城市与记忆</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="153.9" x="119.4 125.4 131.4 137.4 143.4 149.4 155.4 161.4 167.4 173.4 179.4 185.4 191.4 197.4 203.4 209.4 215.4 221.4 227.4">The City and Memory</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="229" x="119.4 131.4 143.4 155.4 167.4 179.4 191.4 203.4 215.4 227.4 239.4 251.4 263.4 275.4 287.4 299.4 311.4 323.4 335.4 347.4 359.4 371.4 383.4 395.4 407.4 419.4 431.4 443.4 455.4 467.4 479.4">招商局在汉口设立分局，长航集团由此追溯自己的航运源流。沿江大道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="229" x="491.4 497.4 503.4">147</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="252" x="119.4 131.4 143.4 155.4 167.4 179.4 191.4 203.4 215.4 227.4 239.4 251.4 263.4 275.4 287.4 299.4 311.4 323.4 335.4 347.4 359.4 371.4 383.4 395.4 407.4 419.4 431.4">号的项目，则有机会让住客从今天的汉口江岸走进这段历史。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="294.6" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1">长航集团｜从汉口走向长江</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="323.1" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1">长航集团的历史源流可追溯至</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="323.1" x="276.1 282.1 288.1 294.1">1873</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="323.1" x="300.1 312.1 324.1 336.1 348.1 360.1 372.1 384.1 396.1 408.1 420.1 432.1 444.1 456.1 468.1 480.1 492.1 504.1">年设立的招商局汉口分局。集团总部设在</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="346.1" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1 276.1 288.1 300.1 312.1 324.1 336.1 348.1 360.1 372.1 384.1 396.1 408.1 420.1 432.1 444.1 456.1 468.1 480.1 492.1">武汉，今天的业务延续了长江干线运输，并拓展至江海联运与游轮旅游。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="385.4" x="121.2 133.2 145.2 157.2 169.2 181.2 193.2 205.2 217.2 229.2 241.2 253.2 265.2 277.2 289.2">招商局集团｜在汉口布局近代轮运</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="413.9" x="121.2 127.2 133.2 139.2">1873</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="413.9" x="145.2 157.2 169.2 181.2 193.2 205.2 217.2 229.2 241.2 253.2 265.2 277.2 289.2 301.2 313.2 325.2 337.2 349.2 361.2 373.2 385.2 397.2 409.2 421.2 433.2 445.2 457.2 469.2 481.2 493.2 505.2">年，轮船招商公局设立汉口分局，汉口成为其联系长江上下游的航运枢</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="436.9" x="121.2 133.2">纽。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="436.9" x="145.2 151.2 157.2 163.2">2015</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="436.9" x="169.2 181.2 193.2 205.2 217.2 229.2 241.2 253.2 265.2 277.2 289.2 301.2 313.2 325.2 337.2 349.2 361.2 373.2 385.2 397.2 409.2 421.2 433.2 445.2 457.2 469.2 481.2 493.2 505.2">年，经国务院批准，中国外运长航集团整体并入招商局集团，两段</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="459.9" x="121.2 133.2 145.2 157.2 169.2 181.2 193.2 205.2 217.2 229.2 241.2 253.2 265.2 277.2 289.2 301.2 313.2 325.2 337.2 349.2">企业历史由此在今天的组织体系中再次交汇。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="503.4" x="120.1 132.1 144.1 156.1">沿江大道</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="503.4" x="168.1 174.1 180.1">147</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="503.4" x="186.1 198.1 210.1 222.1 234.1 246.1 258.1 270.1 282.1 294.1 306.1 318.1 330.1">号｜航运记忆在场地上的落点</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="120.1 132.1 144.1 156.1">沿江大道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="168.1 174.1 180.1">147</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="186.1 198.1">号与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="210.1 216.1 222.1">151</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="228.1 240.1 252.1 264.1 276.1 288.1 300.1 312.1 324.1 336.1 348.1 360.1 372.1">号原日清轮船公司保留建筑、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="384.1 390.1 396.1">165</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="531.9" x="402.1 414.1 426.1 438.1 450.1 462.1 474.1 486.1 498.1">号招商局长江历史文</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.9" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1">化中心同在一条滨江街道上。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.9" x="276.1 282.1 288.1">151</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.9" x="294.1 306.1 318.1 330.1 342.1 354.1 366.1 378.1 390.1 402.1 414.1 426.1 438.1 450.1 462.1 474.1">号留下了民国时期的航运仓储建筑，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.9" x="486.1 492.1 498.1">165</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.9" x="504.1">号</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="577.9" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1 276.1 288.1 300.1 312.1 324.1 336.1 348.1 360.1 372.1 384.1 396.1 408.1 420.1 432.1 444.1 456.1 468.1 480.1 492.1 504.1">通过异地复建和展陈讲述招商局汉口分局的历史。长航酒店可以把这段街道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="600.9" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1 276.1 288.1 300.1 312.1 324.1 336.1 348.1 360.1 372.1 384.1 396.1 408.1 420.1 432.1 444.1 456.1 468.1 480.1 492.1 504.1 516.1">本身纳入住客体验。首层用老船票、航线图和船舶档案呈现汉口的航运历史，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="623.9" x="120.1 132.1 144.1 156.1 168.1 180.1 192.1 204.1 216.1 228.1 240.1 252.1 264.1 276.1 288.1 300.1 312.1 324.1 336.1 348.1 360.1 372.1 384.1 396.1 408.1 420.1 432.1 444.1 456.1 468.1 480.1 492.1 504.1">再用一张步行地图把住客引向江滩和老街，让他们沿着今天的街道读懂过去</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="646.9" x="120.1 132.1 144.1 156.1">的港口。</tspan></text>
+</g>
+</g>
+</svg>

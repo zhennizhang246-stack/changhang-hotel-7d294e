@@ -1,0 +1,114 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p118_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p118_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p118_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p118_clip_1)">
+
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="46.55" font-family="FangSong"><tspan y="150.9" x="49.5 96.2 142.9 189.59999 236.29999 283 329.7">全案委托的理由</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="46.55" font-family="FangSong"><tspan y="150.9" x="49.5 96.2 142.9 189.59999 236.29999 283 329.7">全案委托的理由</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24.85" font-family="FangSong"><tspan y="198.65" x="51 75.8 100.600009 125.40001 150.20001 175.00002 199.80002 224.60002 249.40003 274.2 299 323.8 348.59999 373.39997 398.19996 422.99995 447.79994 472.5999 497.3999 522.1999 546.9999 571.79989 596.59988">设计与运营一体化，让设计决策直接服务开业与经营</tspan></text>
+<text fill="#524a43" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="17.300002" font-family="FangSong"><tspan y="234.7" x="51 68.3 85.600009 102.90001 120.20001 137.50002 154.80002 172.10002 189.40003 206.70003 224.00003 241.30004 258.60005 275.90003 293.2 310.5 327.8 345.09999 362.39997 379.69996 396.99995 414.29994 431.5999 448.8999 466.1999 483.49989 500.79988 518.09988 535.39987 552.6998 569.9998 587.2998 604.5998 621.8998 639.19979">同一团队统筹空间落地、开业获客与住客体验，减少设计与运营交接时的返工。</tspan></text>
+<path d="M51 266.28H957V267.72H51Z" fill="#b48b34" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="81 104.4 127.8 151.2">产品定位</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="81 104.4 127.8 151.2">产品定位</tspan></text>
+<path d="M51 335.28H212.28V336.72H51Z" fill="#d9cec1" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="51 59.25 67.5 75.75">    </tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="84 100.5 117 133.5 150 166.5">一期人文民宿</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.85" x="69 84 99 114">主力房型</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.85" x="129"> </tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="Arial"><tspan y="397.85" x="136.5">¥</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.85" x="144.85 152.35 159.85">500</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.85" x="167.35 182.35">／晚</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="51 63.85 76.7 89.549999 102.399997 115.24999 128.09999 140.95 153.8 166.65001 179.50002">房型与客群确定空间需求</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="51 63.85 76.7 89.549999 102.399997 115.24999 128.09999 140.95 153.8 166.65001 179.50002">房型与客群确定空间需求</tspan></text>
+<path d="M203.28 305.4H214.92V302.28L221.28 308.64 214.92 315V311.76H203.28V305.4" fill="#934535" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="252.75 276.15 299.55 322.94999 346.34999">分期与动线</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="252.75 276.15 299.55 322.94999 346.34999">分期与动线</tspan></text>
+<path d="M234.72 335.28H396V336.72H234.72Z" fill="#d9cec1" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="240.75 249 257.25">   </tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="265.5 282 298.5 315 331.5 348 364.5">一期独立营业图</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="240.75 255.75 270.75 285.75 300.75 315.75 330.75 345.75 360.75 375.75">住客／后勤／施工流线</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="234.75 247.6 260.45 273.30003 286.15003 299.00004 311.85005 324.70005 337.55006 350.40007 363.25007">入口与预留条件交给专项</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="234.75 247.6 260.45 273.30003 286.15003 299.00004 311.85005 324.70005 337.55006 350.40007 363.25007">入口与预留条件交给专项</tspan></text>
+<path d="M387 305.4H398.64V302.28L405 308.64 398.64 315V311.76H387V305.4" fill="#934535" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="442.5 465.9 489.3 512.7">专项设计</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="442.5 465.9 489.3 512.7">专项设计</tspan></text>
+<path d="M418.56 335.28H579.72V336.72H418.56Z" fill="#d9cec1" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="418.5 426.75 435 443.25">    </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="451.5 468 484.5 501 517.5 534">航运档案展陈</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="430.5 445.5 460.5 475.5 490.5 505.5 520.5 535.5 550.5">观江露台与客房样板</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="418.5 431.35 444.2 457.05003 469.90003 482.75004 495.60005 508.45005 521.30007 534.15">空间亮点成为预订卖点</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="418.5 431.35 444.2 457.05003 469.90003 482.75004 495.60005 508.45005 521.30007 534.15">空间亮点成为预订卖点</tspan></text>
+<path d="M570.72 305.4H582.36V302.28L588.72 308.64 582.36 315V311.76H570.72V305.4" fill="#934535" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="614.25 637.65 661.05007 684.4501 707.8501">营销与运营</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="FangSong"><tspan y="315.85" x="614.25 637.65 661.05007 684.4501 707.8501">营销与运营</tspan></text>
+<path d="M602.28 335.28H763.56008V336.72H602.28Z" fill="#d9cec1" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="602.25 618.75 635.25 651.75 668.25 684.75 701.25 717.75 734.25">平台首图与房型详情</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="602.25 617.25 632.25 647.25 662.25 677.25 692.25 707.25">接待／导览／客房</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="722.25 729.75 737.25 744.75"> SOP</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="602.25 615.1 627.94998 640.7999 653.6499 666.4999 679.34988 692.1998 705.0498 717.8998 730.74978">线上卖点由现场服务兑现</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="602.25 615.1 627.94998 640.7999 653.6499 666.4999 679.34988 692.1998 705.0498 717.8998 730.74978">线上卖点由现场服务兑现</tspan></text>
+<path d="M754.56 305.4H766.08V302.28L772.56 308.64 766.08 315V311.76H754.56V305.4" fill="#934535" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="SimSun"><tspan y="315.85" x="816 839.4 862.80007 886.2001">开业复盘</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="23.300002" font-family="SimSun"><tspan y="315.85" x="816 839.4 862.80007 886.2001">开业复盘</tspan></text>
+<path d="M786 335.28H947.28V336.72H786Z" fill="#d9cec1" fill-rule="evenodd"/>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="786 802.5 819 835.5 852">预订转化与</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.550002" font-family="FangSong"><tspan y="372.05" x="868.5 885 901.5 918">成交房价</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="786 801 816 831 846">住客评价与</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15" font-family="FangSong"><tspan y="397.8" x="861 876 891 906 921">经营现金流</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="786 798.85 811.69998 824.5499 837.3999 850.2499 863.09988 875.9498 888.7998 901.6498 914.49978">用实际经营数据评估投入</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="FangSong"><tspan y="438.3" x="786 798.85 811.69998 824.5499 837.3999 850.2499 863.09988 875.9498 888.7998 901.6498 914.49978">用实际经营数据评估投入</tspan></text>
+<path d="M63.72 472.56H942.72V478.56H63.72Z" fill="#934535" fill-rule="evenodd"/>
+<path d="M935.28 449.28H942.72006V477.72H935.28Z" fill="#934535" fill-rule="evenodd"/>
+<path d="M59.28 470.52 66.36 463.56 73.44 470.52H69.84V478.56H62.76V470.52H59.28" fill="#934535" fill-rule="evenodd"/>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="267.65 286.55 305.44999 324.34999 343.24998 362.14997">一期经营数据</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="267.65 286.55 305.44999 324.34999 343.24998 362.14997">一期经营数据</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="381.05 390.55 409.44999"> → </tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="381.05 390.55 409.44999"> → </tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="418.95 437.85 456.75 475.65 494.55 513.45 532.35006">调整房型与定价</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="418.95 437.85 456.75 475.65 494.55 513.45 532.35006">调整房型与定价</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="551.25 560.75 579.65"> → </tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="551.25 560.75 579.65"> → </tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="589.15 608.05007 626.9501 645.8501 664.7501 683.65017 702.5502 721.4502">确定二期投入顺序</tspan></text>
+<text fill="#934535" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18.85" font-family="FangSong"><tspan y="530.35" x="589.15 608.05007 626.9501 645.8501 664.7501 683.65017 702.5502 721.4502">确定二期投入顺序</tspan></text>
+<path d="M51 562.56H957V565.32H51Z" fill="#b48b34" fill-rule="evenodd"/>
+<text fill="#9c7041" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="598.7" x="51 69.1 87.2 105.299999">实战案例</tspan></text>
+<text fill="#9c7041" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="598.7" x="51 69.1 87.2 105.299999">实战案例</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="17.300002" font-family="FangSong"><tspan y="598.45" x="159.75 177.05 194.35 211.65001 228.95001 246.25002 263.55003">颂夏酒店、龄舍</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="17.300002" font-family="FangSong"><tspan y="598.45" x="280.85 289.5 298.15 306.8">1927</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="17.300002" font-family="FangSong"><tspan y="598.45" x="315.45 332.75 350.05 367.34999 384.64997 401.94996 419.24995 436.54994 453.8499">的项目与营销成果见</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="22.550002" font-family="FangSong"><tspan y="649" x="51 73.6 96.2 118.799999 141.4 164 186.6 209.20001 231.80002 254.40003 277.00004 299.60005 322.20005 344.80006 367.40007 390.00007 412.60008 435.20008 457.80009 480.4001 503.0001 525.6001 548.2001 570.80007 593.4 616 638.6 661.19998 683.7999 706.3999">让空间可落地、服务可执行、房价有支撑，回收进度有数据可跟踪。</tspan></text>
+<text fill="#25201d" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="22.550002" font-family="FangSong"><tspan y="649" x="51 73.6 96.2 118.799999 141.4 164 186.6 209.20001 231.80002 254.40003 277.00004 299.60005 322.20005 344.80006 367.40007 390.00007 412.60008 435.20008 457.80009 480.4001 503.0001 525.6001 548.2001 570.80007 593.4 616 638.6 661.19998 683.7999 706.3999">让空间可落地、服务可执行、房价有支撑，回收进度有数据可跟踪。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">投资模型</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="186.7"> </tspan></text>
+<g mask="url(#p118_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p118_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

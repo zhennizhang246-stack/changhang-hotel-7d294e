@@ -1,0 +1,44 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p94_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p94_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p94_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p94_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="574.95 582.05 589.14999 596.24996 603.3499 610.4499">THINK </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="574.95 582.05 589.14999 596.24996 603.3499 610.4499">THINK </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="617.55 631.64999 645.74996 659.8499 673.9499 688.04989 702.14987 716.2498 730.3498 744.44979 758.54977 772.6497 786.7497 800.8497 814.94967 829.0496 843.1496">两阶段分期实施与整体运营方案的思考</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="617.55 631.64999 645.74996 659.8499 673.9499 688.04989 702.14987 716.2498 730.3498 744.44979 758.54977 772.6497 786.7497 800.8497 814.94967 829.0496 843.1496">两阶段分期实施与整体运营方案的思考</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="857.25 871.35">……</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="374.6" x="857.25 871.35">……</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">品牌策略</tspan></text>
+<g mask="url(#p94_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p94_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,79 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p53_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p53_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p53_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p53_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri-Bold" font-weight="bold"><tspan y="472.3" x="389.15"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="472.3" x="391.85 405.95 420.05003 434.15003 448.25004 462.35005">设计与体验：</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="472.3" x="391.85 405.95 420.05003 434.15003 448.25004 462.35005">设计与体验：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="487.55" x="176.45 188.45 200.45 212.45 224.45 236.45 248.45 260.45 272.45 284.45 296.45 308.45 320.45 332.45 344.45 356.45 368.45 380.45 392.45 404.45 416.45 428.45 440.45 452.45 464.45">拥有大面积露台与极佳视野，引入复古皮具、航海地图、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="501.95" x="284.45 296.45 308.45 320.45 332.45 344.45 356.45">老汉口租界洋行</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="501.95" x="368.45 380.45 392.45 404.45 416.45 428.45">，老汉口里分</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="501.95" x="440.45 452.45 464.45">元素。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="532.65" x="405.95 420.05003 434.15003 448.25004 462.35005">专属赋能：</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="532.65" x="405.95 420.05003 434.15003 448.25004 462.35005">专属赋能：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="547.55" x="248.45 260.45">主打</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="547.55" x="272.45">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="547.55" x="284.45 296.45 308.45 320.45 332.45 344.45 356.45 368.45 380.45 392.45 404.45 416.45 428.45 440.45">高定私密社交与高品质商旅接待</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="547.55" x="452.45">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="547.55" x="464.45">，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="561.95" x="200.45 212.45 224.45 236.45 248.45 260.45 272.45 284.45 296.45 308.45 320.45 332.45 344.45 356.45 368.45 380.45 392.45 404.45 416.45">不仅是住宿，更是武汉百年水运历史的微型</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="561.95" x="428.45 440.45">展览</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="561.95" x="452.45 464.45">馆。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="38.8 45.399999 51.999998 58.599996 65.74999 68.399997 74.99999 80.44999 83.09999 89.69999 96.84999 99.49999 105.549999 112.149997 114.799999 121.399997 129.7 136.3 143.45 146.09999 152.15 154.79999 161.4">SPECIAL SUITE AMENITIES</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="168"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="170.2"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="172.4 181.95 191.5 201.05 210.6 220.15001">特色套房设施</tspan></text>
+<g mask="url(#p53_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p53_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g transform="matrix(.14486608,0,0,.14485607,516,341.16004)">
+<image id="p53_image_5" width="2688" height="1598" xlink:href="art/709214ad1f9a0e6c.webp"/>
+</g>
+<g transform="matrix(.33703704,0,0,.3368146,516,186)">
+<image id="p53_image_6" width="648" height="766" xlink:href="art/0094fdae169d8032.webp"/>
+</g>
+<path d="M516 186.72H636V206.16H516Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="199.95" x="523.1 527.6 532.1 536.6 541.1 545.6 550.1 554.6 559.1 563.6 568.1 572.6 577.1 581.6 586.1 590.6 595.1 599.6 604.1 608.6 613.1 617.6">Vintage Leather Goodse</tspan></text>
+<g transform="matrix(.16583459,0,0,.16565356,714,186)">
+<image id="p53_image_7" width="1330" height="941" xlink:href="art/0d13af02acd0c597.webp"/>
+</g>
+<path d="M828.96 319.2H935.4V342H828.96Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="332.4" x="836.05 840.55 845.05 849.55 854.05 858.55 863.05 867.55 872.05 876.55 881.05 885.55 890.05 894.55 899.05 903.55 908.05 912.55 917.05">River View Terraces</tspan></text>
+<g transform="matrix(.23103261,0,0,.230806,734.4,342)">
+<image id="p53_image_8" width="736" height="1005" xlink:href="art/248f07b9937f5a9f.webp"/>
+</g>
+<path d="M734.4 552H840.96V574.08H734.4Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="565.25" x="741.5 746 750.5 755 759.5 764 768.5 773 777.5 782 786.5 791 795.5">autical Chart</tspan></text>
+<g transform="matrix(.14971927,0,0,.14297031,494.4,444)">
+<image id="p53_image_9" width="1603" height="909" xlink:href="art/b3d7d5c123fb1230.webp"/>
+</g>
+<path d="M498 444H605.4V464.64H498Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="457.25" x="505.1 509.6 514.1 518.6 523.1 527.6 532.1 536.6 541.1 545.6 550.1 554.6 559.1 563.6 568.1 572.6 577.1 581.6 586.1">Old Hankou Elements</tspan></text>
+</g>
+</g>
+</svg>

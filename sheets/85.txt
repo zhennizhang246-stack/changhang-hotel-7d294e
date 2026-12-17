@@ -1,0 +1,53 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p85_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p85_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p85_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p85_clip_1)">
+
+<g transform="matrix(.34329943,0,0,.37559323,31.68,253.56003)">
+<image id="p85_image_2" width="2752" height="885" xlink:href="art/f03fe5c49a49341b.webp"/>
+</g>
+<path d="M152.64 387.96H249.12V418.44H152.64Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="401.7" x="159.85 164.35 168.85 173.35 177.85 182.35 186.85 191.35 195.85 200.35 204.85 209.35 213.85 218.35">Architectural </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="412.5" x="159.85 164.35 168.85 173.35 177.85 182.35 186.85 191.35 195.85">lighting </tspan></text>
+<path d="M269.64 555.96H366.12004V586.44H269.64Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="569.1" x="276.25 280.75 285.25 289.75 294.25 298.75 303.25 307.75 312.25 316.75 321.25 325.75 330.25 334.75 339.25">Skirting board </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="579.9" x="276.25 280.75 285.25 289.75 294.25 298.75 303.25 307.75">lighting</tspan></text>
+<path d="M744.6 389.04H841.19998V419.40003H744.6Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="402.7" x="751.85 756.35 760.85 765.35 769.85 774.35 778.85 783.35 787.85 792.35 796.85 801.35 805.85 810.35 814.85">Accent lighting</tspan></text>
+<path d="M743.64 555.48H840.12V585.95999H743.64Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="569.15" x="750.85 755.35 759.85 764.35 768.85 773.35 777.85 782.35 786.85 791.35 795.85 800.35 804.85 809.35 813.85 818.35 822.85 827.35">Landscape ambient </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="579.95" x="750.85 755.35 759.85 764.35 768.85 773.35 777.85 782.35">lighting</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="222.15" x="33.05 51.05 69.05 87.05 105.05 123.05 141.05 159.05 177.05">光影肌理的质感叙事</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.35" x="34 48 62 76 90 104 118 132 146 160 174 188 202 216 230 244 258 272 286 300 314 328 342 356 370 384 398 412 426 440 454 468 482 496 510 524 538 552 566 580 594 608 622 636 650 664 678 692">建筑照明、地脚灯带、重点射灯与景观环境光，以多层次灯光烘托石材与木作，唤醒老建筑温润厚重的肌理。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="62.45" x="36.15 41.600004 44.250005 52.000005 59.150007 65.200008 67.850009 75.00001 82.75001 85.40001 92.00001 98.600009 105.200008 112.350009 115.00001 121.600009 127.05 129.7 136.3 142.90001 150.05 156.1 158.75 166.5 173.65 176.29999 178.94998">LIGHTING SPECIAL SECTION   </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="181.6 191.8 202">照明专</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="212.2">篇</tspan></text>
+<g mask="url(#p85_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p85_image_5" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,65 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p33_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p33_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p33_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p33_clip_1)">
+
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="51.406 129.406">长航</tspan></text>
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="51.406 129.406">长航</tspan></text>
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="207.406">·</tspan></text>
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="207.406">·</tspan></text>
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="285.406 363.406 441.406">一元里</tspan></text>
+<text fill="#202522" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="84.700008" font-family="SimSun"><tspan y="362.611" x="285.406 363.406 441.406">一元里</tspan></text>
+<path d="M51.36 394.32H536.16V396.48H51.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.85" font-family="SimSun"><tspan y="421.825" x="51.406 57.556 63.706 69.856 76.006008 82.156009 88.30601 94.45601 100.60601 106.75601 112.90601 119.056018 125.20602 131.35602 137.50601 143.656 149.806 155.956 162.10599 168.25598 174.40598 180.55597 186.70597 192.85596 199.00595 205.15595 211.30594 217.45594 223.60593 229.75592 235.90592 242.05591 248.2059 254.3559">YIYUANLI HOTEL / YANJIANG AVE. 147</tspan></text>
+<path d="M51.36 446.16H399.84004V446.88H51.36Z" fill="#c4cad4" fill-rule="evenodd"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="468.239" x="51.406 66.105998 80.80599">在地性</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="468.239" x="51.406 66.105998 80.80599">在地性</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="490.837" x="51.406 64.006 76.605998 89.20599 101.80599 114.40599 127.00599 139.60599 152.206 164.806 177.406 190.00601 202.60602 215.20603 227.80603 240.40604 253.00605 265.60606 278.20606 290.80607 303.40608">「一元」取自项目所在的一元街道，与沿江大道</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="490.837" x="316.006 322.306 328.606">147</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="490.837" x="334.906 347.506 360.10603 372.70603">号形成可</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="511.087" x="51.406 64.006 76.605998 89.20599 101.80599 114.40599 127.00599 139.60599">识别的地点关联。</tspan></text>
+<path d="M427.08 446.16H775.56V446.88H427.08Z" fill="#c4cad4" fill-rule="evenodd"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="468.239" x="427.088 441.78804 456.48805">文化性</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="468.239" x="427.088 441.78804 456.48805">文化性</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="490.837" x="427.088 439.68803 452.28804 464.88804 477.48805 490.08805 502.68806 515.288 527.888 540.488 553.08798 565.6879 578.2879 590.8879 603.48788 616.0878 628.6878 641.2878 653.88778 666.48776 679.0877 691.6877 704.28768 716.88766 729.4876 742.0876 754.68759 767.28756">「长航」呼应长江航运，「里」借用老汉口里份与街巷的生活意</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.6" font-family="SimSun"><tspan y="511.087" x="427.088 439.68803 452.28804 464.88804 477.48805 490.08805 502.68806 515.288 527.888 540.488 553.08798 565.6879 578.2879 590.8879 603.48788">象，将江岸停留与街区旅居相连。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="22.45" font-family="SimSun"><tspan y="261.577" x="60.48 84.13 107.78 131.43 155.07999">项目推荐名</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 43.300004 49.9 56.5 59.15 66.9 74.05 76.700008 83.3 89.350009 96.50001 103.100009 109.15001 115.75001 123.50001">DESIGN STRATEGY</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="130.1"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="132.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="134.5 144.05 153.6 163.15001">设计策略</tspan></text>
+<g mask="url(#p33_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p33_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,116 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p105_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p105_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p105_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p105_clip_1)">
+
+<path d="M51.36 536.64H341.40003V538.08H51.36Z" fill="#808080" fill-rule="evenodd"/>
+<path d="M359.04 536.64H648.96V538.08H359.04Z" fill="#808080" fill-rule="evenodd"/>
+<path d="M666.6 536.64H956.64V538.08H666.6Z" fill="#808080" fill-rule="evenodd"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="51.4 127.55 203.70001 279.85">投资模型</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="51.4 127.55 203.70001 279.85">投资模型</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="356">·</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="356">·</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="432.15 508.3">一期</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="82.700008" font-family="SimSun"><tspan y="368.75" x="432.15 508.3">一期</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="51.406 59.856 68.306 76.756">107 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="51.406 59.856 68.306 76.756">107 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="85.206">栋</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="85.206">栋</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="102.006 110.45599 127.256 135.706 144.15599 152.60599"> · 28 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="102.006 110.45599 127.256 135.706 144.15599 152.60599"> · 28 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="161.056 177.856 194.656">间客房</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="161.056 177.856 194.656">间客房</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="211.456 219.90599 236.706 245.15599 253.60599"> · 5 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="211.456 219.90599 236.706 245.15599 253.60599"> · 5 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="262.056 278.856 295.65599 312.45597 329.25596 346.05595 362.85594">年静态回收目标</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="16.7" font-family="SimSun"><tspan y="417.572" x="262.056 278.856 295.65599 312.45597 329.25596 346.05595 362.85594">年静态回收目标</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="51.406 63.156 74.906 86.656">初始投资</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="51.406 63.156 74.906 86.656">初始投资</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="51.406 65.706 80.006008 94.30601 108.60601 122.90601">1,135 </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="51.406 65.706 80.006008 94.30601 108.60601 122.90601">1,135 </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="137.206">万</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="137.206">万</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="51.406 61.556 71.706 81.856 92.006008 102.156009">含开业备用金</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="51.406 61.556 71.706 81.856 92.006008 102.156009">含开业备用金</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="359.012 370.762 382.512">年现金</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="359.012 370.762 382.512">年现金</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="394.262 406.012">营收</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="394.262 406.012">营收</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="417.762 429.512">目标</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="417.762 429.512">目标</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="359.012 373.31199 387.61198">498</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="359.012 373.31199 387.61198">498</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="401.912">万</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="401.912">万</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="359.012">按</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="359.012">按</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="369.162 379.31199 389.46199 399.61198 409.76197 419.91197 430.06196 440.21195">模拟经营数据推测</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="369.162 379.31199 389.46199 399.61198 409.76197 419.91197 430.06196 440.21195">模拟经营数据推测</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="666.619 678.369 690.119 701.869 713.619 725.369 737.119 748.869">年净经营现金目标</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.75" font-family="SimSun"><tspan y="555.913" x="666.619 678.369 690.119 701.869 713.619 725.369 737.119 748.869">年净经营现金目标</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="666.619 680.919 695.219 709.519 723.819 738.11898">218.71</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="666.619 680.919 695.219 709.519 723.819 738.11898">218.71</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="752.419"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="752.419"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="766.719">万</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="766.719">万</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="795.169">/</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="795.169">/</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="809.469">月</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="809.469">月</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="837.919">（</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="837.919">（</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="866.369 880.669 894.969 909.269">5.19</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="866.369 880.669 894.969 909.269">5.19</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="923.569">年</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="923.569">年</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="952.019">）</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="28.300002" font-family="SimSun"><tspan y="586.936" x="952.019">）</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="666.619 676.76907 686.91909">按均价</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="666.619 676.76907 686.91909">按均价</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="697.069 702.16897 707.2689">500</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="697.069 702.16897 707.2689">500</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="712.369 722.51907 732.66909 742.8191">，入住率</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="712.369 722.51907 732.66909 742.8191">，入住率</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="752.969 758.069 763.16897">85%</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="752.969 758.069 763.16897">85%</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="768.269 778.419">测算</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.1" font-family="SimSun"><tspan y="606.729" x="768.269 778.419">测算</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">投资模型</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="186.7 188.9 191.65"> · </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="193.85 203.40001">一期</tspan></text>
+<g mask="url(#p105_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p105_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g transform="matrix(.31822617,0,0,.31832064,60,200.88)">
+<image id="p105_image_5" width="451" height="262" xlink:href="art/116854c1f46f40fa.webp"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,110 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p30_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p30_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p30_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p30_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="197.95" x="378.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="197.95" x="385.15 399.15 413.15 427.15">沿江大道</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="197.95" x="441.15 448.15 455.15">147</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="197.95" x="462.15 476.15 490.15 504.15 518.15 532.15 546.15 560.15 574.15 588.15 602.15 616.15">号不仅仅是一处商业物业，</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="297.25 311.25 325.25 339.25 353.25 367.25 381.25 395.25 409.25 423.25 437.25 451.25">它是带有长航（招商局系）</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="465.25 479.35 493.45 507.55003">红色基因</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="465.25 479.35 493.45 507.55003">红色基因</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="521.65 535.65 549.65 563.65 577.65">的近代工业</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="591.65"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="598.65">/</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="605.65"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="612.65 626.65">航运</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="640.65 654.75 668.85 682.94998">历史资产</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="640.65 654.75 668.85 682.94998">历史资产</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="232.05" x="697.05">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="213.35 227.35 241.35">在当前</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="255.35 269.45 283.55003 297.65003 311.75004 325.85005">国家大力支持</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="255.35 269.45 283.55003 297.65003 311.75004 325.85005">国家大力支持</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="339.95 353.95 367.95 381.95 395.95 409.95 423.95 437.95 451.95 465.95 479.95 493.95 507.95">基础设施及优质文旅资产发行</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="521.95 528.95 535.95 542.95 549.95 556.95"> REITs</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="563.95 577.95 591.95 605.95 619.95 633.95 647.95 661.95 675.95 689.95 703.95">（不动产投资信托基金）</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="717.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="266.15" x="724.95 738.95 752.95 766.95 780.95">的背景下，</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="300.25" x="440.85 454.85">具备</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="300.25" x="468.85 482.95 497.05003 511.15003 525.25 539.35">极强的故事性</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="300.25" x="468.85 482.95 497.05003 511.15003 525.25 539.35">极强的故事性</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="300.25" x="553.45">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="123">将</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="143">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="163 183">长航</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="203"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="213">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="233"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="243 263 283">一元里</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="303">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="323 343 363 383 403 423 443 463 483 503 523 543 563 583 603">打造成武汉乃至长江流域标杆级的</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="623">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="623">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="643.1 663.19998 683.2999 703.3999 723.4999 743.59988 763.6998 783.7998 803.8998 823.99978 844.09976">水陆联动度假美学综合体</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="643.1 663.19998 683.2999 703.3999 723.4999 743.59988 763.6998 783.7998 803.8998 823.99978 844.09976">水陆联动度假美学综合体</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="864.2">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="457.6" x="864.2">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="282.85 302.85 322.85 342.85 362.85 382.85">成为标准化的</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="402.85">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="402.85">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="422.95 443.05003 463.15003 483.25004 503.35005 523.45 543.55 563.64999 583.74996 603.8499 623.9499 644.04989 664.14987 684.2498">城市更新与文化度假微地标样板</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="422.95 443.05003 463.15003 483.25004 503.35005 523.45 543.55 563.64999 583.74996 603.8499 623.9499 644.04989 664.14987 684.2498">城市更新与文化度假微地标样板</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="704.35">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="491.2" x="704.35">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="524.8" x="243.45 263.45 283.45 303.45 323.45 343.45 363.45 383.45 403.45 423.45 443.45 463.45 483.45 503.45 523.45 543.45 563.45 583.45 603.45 623.45">未来向宜昌、重庆、南京等长江沿线重镇进行</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="524.8" x="643.45 663.55 683.64999 703.74996">品牌授权</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="524.8" x="643.45 663.55 683.64999 703.74996">品牌授权</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="524.8" x="723.85 743.85">与，</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="152.5 172.5 192.5">实现从</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="212.5">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="232.5 252.5 272.5 292.5">开一家店</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="312.5">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="332.5">到</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="352.5">“</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="352.5">“</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="380.65 408.8 436.94999 465.09999 493.24998 521.39999 549.55 577.7 605.85006 634.00009 662.1501 690.3001 718.45016">输出一整套长江流域度假标准</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="380.65 408.8 436.94999 465.09999 493.24998 521.39999 549.55 577.7 605.85006 634.00009 662.1501 690.3001 718.45016">输出一整套长江流域度假标准</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="746.6">”</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="FangSong"><tspan y="569.1" x="746.6">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="569.1" x="774.75 794.75 814.75 834.75">的跃升。</tspan></text>
+<path d="M498.625 336.05V411.8H497.375V336.05H498.625" fill="#b48b34"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 43.300004 49.9 56.5 59.15 66.9 74.05 76.700008 83.3 89.350009 96.50001 103.100009 109.15001 115.75001 123.50001">DESIGN STRATEGY</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="130.1"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="132.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="134.5 144.05 153.6 163.15001">设计策略</tspan></text>
+<g mask="url(#p30_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p30_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

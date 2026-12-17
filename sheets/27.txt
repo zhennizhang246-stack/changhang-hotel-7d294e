@@ -1,0 +1,53 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p27_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p27_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p27_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p27_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Calibri"><tspan y="415" x="65.925 69.375 72.825 76.274997 79.72499 83.17499">      </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="415" x="86.625 101.925 117.225009 132.52501">而在于将</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="415" x="147.825 163.125 178.425 193.725 209.02501 224.32501 239.62502 254.92502 270.225 285.525 300.82499 316.12498 331.42497 346.72496 362.02494 377.32493 392.6249 407.9249 423.22489 438.52488 453.82487 469.12486 484.42485 499.72483 515.02487 530.3248 545.6248 560.9248 576.2248 591.5248 606.82479 622.12478 637.42477 652.72476 668.0247 683.3247 698.6247 713.9247 729.2247 744.52468 759.82467 775.12466 790.4246 805.7246 821.0246 836.3246 851.6246 866.92459 882.22457 897.52456">长航独有的航运记忆融入住宿、展陈与休闲空间，再把江滩、老街和水上游览串成一段可体验、可付费的微度假旅</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="444.35" x="365.025 380.32499 395.62498 410.92497 426.22496 441.52494">程，形成长航</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Calibri"><tspan y="444.35" x="456.825">·</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="444.35" x="460.675 475.97499 491.27497 506.57496 521.87496 537.1749 552.4749 567.7749 583.0749 598.3749">一元里的商业护城河。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.900001" font-family="SimSun"><tspan y="313.1" x="55.425 63.125 70.825 78.524997 86.22499 93.92499 101.624988 109.32498 117.02498 124.724979 132.42498 140.12497 147.82497 155.52497 163.22496 170.92496 178.62496 186.32495 194.02495 201.72495 209.42494 217.12494 224.82494 232.52494 240.22493 247.92493 255.62493 263.32493 271.02494 278.72496 286.42497 294.12498 301.82499 309.525 317.225 324.92503 332.62504 340.32505 348.02507 355.72508 363.42509 371.1251 378.8251 386.52513 394.22514 401.92515 409.62516 417.32518 425.02519 432.7252 440.4252 448.1252 455.82524 463.52525 471.22526 478.92527 486.62528 494.3253 502.0253 509.7253 517.4253 525.1253 532.8253 540.5253 548.22537 555.92538 563.62539 571.3254 579.0254 586.7254 594.4254 602.1254 609.82546 617.52548 625.22549 632.9255 640.6255 648.3255 656.0255 663.7255 671.42556 679.12557 686.82559 694.5256 702.2256 709.9256 717.6256 725.3256 733.02566 740.72567 748.42568 756.1257 763.8257 771.5257 779.2257 786.9257 794.62576 802.32577 810.02578 817.72579 825.4258 833.1258 840.8258 848.5258 856.2258 863.92587 871.62588 879.32589 887.0259 894.7259 902.4259 910.1259 917.8259 925.52597 933.22598 940.92599 948.626 956.326">IT'S ALL ABOUT BLENDING CHANGHANG'S UNIQUE SHIPPING HISTORY INTO THE LODGING, EXHIBITS, AND LEISURE SPACES, AND THEN  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.900001" font-family="SimSun"><tspan y="337.55" x="91.425 99.125 106.825 114.524997 122.22499 129.92499 137.62499 145.32498 153.02498 160.72498 168.42498 176.12497 183.82497 191.52497 199.22496 206.92496 214.62496 222.32495 230.02495 237.72495 245.42494 253.12494 260.82496 268.52497 276.22499 283.925 291.625 299.325 307.02503 314.72505 322.42506 330.12507 337.82508 345.5251 353.2251 360.9251 368.62513 376.32514 384.02516 391.72517 399.42518 407.12519 414.8252 422.5252 430.22523 437.92524 445.62525 453.32527 461.02528 468.72529 476.4253 484.1253 491.82533 499.52534 507.22535 514.92538 522.62539 530.3254 538.0254 545.7254 553.4254 561.1254 568.82546 576.52548 584.22549 591.9255 599.6255 607.3255 615.0255 622.7255 630.42556 638.12557 645.82559 653.5256 661.2256 668.9256 676.6256 684.3256 692.02566 699.72567 707.42568 715.1257 722.8257 730.5257 738.2257 745.9257 753.62576 761.32577 769.02578 776.72579 784.4258 792.1258 799.8258 807.5258 815.2258 822.92587 830.62588 838.32589 846.0259 853.7259 861.4259 869.1259 876.8259 884.52597 892.22598 899.92599 907.626 915.326"> LINKING THE RIVERBANK, OLD STREETS, AND WATER TOURS INTO A MICRO-VACATION EXPERIENCE PEOPLE CAN ENJOY AND  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.900001" font-family="SimSun"><tspan y="362.15" x="259.425 267.125 274.825 282.52503 290.22505 297.92506 305.62507 313.32508 321.0251 328.7251 336.4251 344.12513 351.82514 359.52516 367.22517 374.92518 382.62519 390.3252 398.0252 405.72523 413.42524 421.12525 428.82527 436.52528 444.22529 451.9253 459.6253 467.32533 475.02534 482.72535 490.42536 498.12538 505.82539 513.5254 521.2254 528.9254 536.6254 544.32546 552.02548 559.72549 567.4255 575.1255 582.8255 590.5255 598.2255 605.92556 613.62557 621.32559 629.0256 636.7256 644.4256 658.0756 665.77566 673.47567 681.17568 688.8757 696.5757 704.2757 711.9757 719.6757"> PAY FOR, CREATING A COMMERCIAL MOAT FOR CHANGHANG·YIYUANLI.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 43.300004 49.9 56.5 59.15 66.9 74.05 76.700008 83.3 89.350009 96.50001 103.100009 109.15001 115.75001 123.50001">DESIGN STRATEGY</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="130.1"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="132.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="134.5 144.05 153.6 163.15001">设计策略</tspan></text>
+<g mask="url(#p27_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p27_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

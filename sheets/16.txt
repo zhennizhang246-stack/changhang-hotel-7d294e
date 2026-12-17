@@ -1,0 +1,71 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p16_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p16_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p16_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p16_clip_1)">
+
+<path d="M214.5 222.85H94.95V221.85H214.5V222.85" fill-rule="evenodd"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="24" font-family="SimSun"><tspan y="185.05" x="95.4 119.4">结论</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="212.25" x="95.4 101.4 107.4">The</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="212.25" x="113.4"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="212.25" x="119.05 124.700008 130.35 136 141.65 147.29999 152.94998 158.59998 164.24997 169.89997">Conclusion</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="270.8" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4 223.4 239.4 255.4 271.4 287.4 303.4 319.4 335.4 351.4 367.4 383.4 399.4 415.4 431.4 447.4 463.4">武汉酒店市场（尤其是汉口沿江大道、江汉路商圈及历</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="290" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4 223.4 239.4 255.4 271.4 287.4 303.4 319.4 335.4 351.4 367.4 383.4 399.4 415.4 431.4 447.4 463.4">史风貌区一带）早已是巨头林立、高中低端档位贴身肉</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="309.2" x="95.4 111.4 127.4 143.4 159.4">搏的红海。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="349.6" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4 223.4 239.4 255.4 271.4 287.4">市场呈现出明显的两极分化：</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="368.8" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4 223.4 239.4 255.4 271.4 287.4 303.4 319.4 335.4 351.4 367.4 383.4 399.4">高端国际品牌溢价极高但缺乏在地文化温度；</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="388" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4 223.4 239.4 255.4 271.4 287.4 303.4 319.4 335.4 351.4 367.4 383.4 399.4 415.4 431.4 447.4 463.4">中端连锁品牌效率至上，但千店一面、毫无精神共鸣，</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="407.2" x="95.4 111.4 127.4 143.4 159.4 175.4 191.4 207.4">只能卷服务卷低价</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="407.2" x="223.4">。</tspan></text>
+<path d="M214.5 499.45H94.95V498.45H214.5V499.45" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="450.35" x="95.4 107.4 119.4 131.4 143.4 155.4">痛点与机遇：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="474.45" x="95.4 101.4 107.4">The</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="474.45" x="113.4"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="474.45" x="119.05 124.700008 130.35 136 141.65 147.29999 152.94998 158.59998 164.24997 169.89997 175.54996 181.19995 186.84995 192.49994 198.14994 203.79993">Pain Points and </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="488.85" x="95.4 101.05 106.700008 112.350009 118.00001 123.65001 129.3 134.95 140.59999 146.24999 151.89998 157.54998 163.19997">Opportunities</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="557.55" x="95.4 109.4 123.4 137.4 151.4 165.4 179.4 193.4 207.4 221.4 235.4 249.4 263.4 277.4 291.4 305.4 319.4 333.4 347.4 361.4 375.4 389.4 403.4 417.4 431.4">处于武汉酒店业充分内卷的红海，单纯拼硬件或盲目跟风</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="557.55" x="445.4">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="557.55" x="459.4 473.4">侘寂</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="574.35" x="95.4">风</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="574.35" x="109.4">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="574.35" x="123.4 137.4 151.4 165.4 179.4 193.4 207.4 221.4">毫无出路，必须将</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="574.35" x="235.4">“</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="574.35" x="249.4 263.4 277.4 291.4">长航特色</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="574.35" x="305.4">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="574.35" x="319.4 333.4 347.4 361.4 375.4 389.4 403.4 417.4 431.4 445.4 459.4 473.4 487.4">转化为独特的产品溢价符号。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75 244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999 327.59999"> ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 42.65 49.7 57.350004 64.4 71.450008 78.50001 84.450008 87.00001 93.50001 100.55001 107.05001 112.40001 118.90001 125.40001 127.95001 134.45001">PRODUCT ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="137"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="139.2">产</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="148.75 158.65 168.54999">品分析</tspan></text>
+<g mask="url(#p16_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p16_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

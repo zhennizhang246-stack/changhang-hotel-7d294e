@@ -1,0 +1,64 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p101_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p101_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p101_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p101_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 43.5 51.45 57.7 64.5 70.15 73 80.95 87.75 94.55 101.9 108.700008 114.950008 117.8 125.75 133.1">HOTEL OPERATIONS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="139.9">Y</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.7 149.2 151.7">   </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="154.2 164.05 173.90001 183.75002">酒店运营</tspan></text>
+<g mask="url(#p101_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p101_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="230.15" x="349.1 363.25">A.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="230.15" x="349.1 363.25">A.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="230.15" x="377.4 405.55 433.69999 461.84999 489.99998 518.14999 546.3 574.45 602.60006 630.75009">线上全案营销代运营：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="230.15" x="377.4 405.55 433.69999 461.84999 489.99998 518.14999 546.3 574.45 602.60006 630.75009">线上全案营销代运营：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="261.45" x="157.5 171.5 185.5 199.5 213.5 227.5 241.5 255.5 269.5 283.5">专注流量与转化，包含</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="261.45" x="297.5 304.5">IP</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="261.45" x="311.5 325.5 339.5 353.5 367.5 381.5 395.5 409.5 423.5 437.5 451.5 465.5 479.5">孵化、达人探店、直播运营、</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="261.45" x="493.5 500.5 507.5">OTA</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="261.45" x="514.5 528.5 542.5 556.5 570.5 584.5 598.5 612.5 626.5 640.5 654.5 668.5 682.5 696.5 710.5 724.5 738.5 752.5 766.5 780.5 794.5 808.5 822.5 836.5">优化等全部线上营销工作。酒店现场团队由甲方自管。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="334.1" x="391.3 405.44999">B.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="334.1" x="391.3 405.44999">B.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="334.1" x="419.6 447.75 475.9 504.05 532.2 560.35006 588.50009">整体全案托管：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="27.95" font-family="SimSun"><tspan y="334.1" x="419.6 447.75 475.9 504.05 532.2 560.35006 588.50009">整体全案托管：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="185.5 199.5 213.5 227.5 241.5 255.5 269.5 283.5 297.5 311.5 325.5 339.5 353.5 367.5 381.5 395.5">线上线下统一管理，线下管理配店长</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="409.5 416.5 423.5"> 1 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="430.5">名</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="444.5 451.5 458.5"> + </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="465.5 472.5 479.5 486.5">OTA </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="493.5 507.5">运营</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="521.5 528.5 535.5"> 1 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="542.5">名</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="556.5 563.5 570.5"> + </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="577.5 591.5 605.5 619.5 633.5">前厅好评员</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="647.5 654.5 661.5"> 1 </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="365.4" x="668.5 682.5 696.5 710.5 724.5 738.5 752.5 766.5 780.5 794.5 808.5">名。其他人员甲方自配。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="519.3" x="350 364 378 392 406 420 434 448 462 476 490 504 518 532 546 560 574 588 602 616 630 644">根据甲方现有团队配置与管理需求，可灵活选择。</tspan></text>
+</g>
+</g>
+</svg>

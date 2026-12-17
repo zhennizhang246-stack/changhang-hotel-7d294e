@@ -1,0 +1,116 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p3_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p3_mask_2">
+<g transform="matrix(-.37451644,0,-0,.3744428,1008,0)">
+<image id="p3_image_3" width="1065" height="2019" xlink:href="art/b70c32da6ce136cf.webp"/>
+</g>
+</mask>
+<mask id="p3_mask_5">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p3_image_6" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+<mask id="p3_mask_8">
+<g transform="matrix(.328,0,0,.328,84.12,468.96)">
+<image id="p3_image_9" width="180" height="180" xlink:href="art/5cab0c91829c65af.webp"/>
+</g>
+</mask>
+<mask id="p3_mask_11">
+<g transform="matrix(.328,0,0,.328,230.28,468.96)">
+<image id="p3_image_12" width="180" height="180" xlink:href="art/ec0e72bb76b26a15.webp"/>
+</g>
+</mask>
+<mask id="p3_mask_14">
+<g transform="matrix(.328,0,0,.328,392.16,468.96)">
+<image id="p3_image_15" width="180" height="180" xlink:href="art/ba552fdfb239944d.webp"/>
+</g>
+</mask>
+<mask id="p3_mask_17">
+<g transform="matrix(.328,0,0,.328,540,468.96)">
+<image id="p3_image_18" width="180" height="180" xlink:href="art/c8b66a3deda10290.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p3_clip_1)">
+
+<g mask="url(#p3_mask_2)">
+<g transform="matrix(-.37451644,0,-0,.3744428,1008,0)">
+<image id="p3_image_4" width="1065" height="2019" xlink:href="art/3a02f1864da24bf2.webp"/>
+</g>
+</g>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="269.85" x="90.05 104.05 118.05 132.05 146.05 160.05">武汉沿江大道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="269.85" x="174.05 181.05 188.05">147</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="269.85" x="195.05 209.05 223.05 237.05 251.05 265.05 279.05 293.05 307.05 321.05 335.05 349.05 363.05 377.05 391.05 405.05 419.05 433.05 447.05 461.05 475.05 489.05 503.05 517.05 531.05 545.05 559.05 573.05 587.05">号，一面临江，一面接入老汉口街巷。长航酒店的设计可以从这两</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="295.05" x="86.55 100.55 114.55 128.55 142.55 156.55 170.55 184.55 198.55 212.55 226.55 240.55 254.55 268.55 282.55 296.55 310.55 324.55 338.55 352.55 366.55 380.55 394.55 408.55 422.55 436.55 450.55 464.55 478.55 492.55 506.55 520.55 534.55 548.55 562.55 576.55 590.55">种尺度出发：长江的开阔，适合在窗边坐下来慢慢看；老汉口街巷的尺度，适合从酒</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="320.25" x="254.55 268.55 282.55 296.55 310.55 324.55 338.55 352.55 366.55 380.55 394.55 408.55 422.55">店门口出发，走进街区日常。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="345.45" x="86.55 100.55 114.55 128.55 142.55 156.55 170.55 184.55 198.55 212.55 226.55 240.55 254.55 268.55 282.55 296.55 310.55 324.55 338.55 352.55 366.55 380.55 394.55 408.55 422.55 436.55 450.55 464.55 478.55 492.55 506.55 520.55 534.55 548.55 562.55 576.55 590.55">更新以既有建筑的窗洞、阳台与临街尺度为基础。首层入口和大堂为住客提供清晰的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="370.65" x="86.55 100.55 114.55 128.55 142.55 156.55 170.55 184.55 198.55 212.55 226.55 240.55 254.55 268.55 282.55 296.55 310.55 324.55 338.55 352.55 366.55 380.55 394.55 408.55 422.55 436.55 450.55 464.55 478.55 492.55 506.55 520.55 534.55 548.55 562.55 576.55 590.55">步行指引，串联汉口江滩、黎黄陂路与巴公房子；公共空间和具备江景条件的客房，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="395.85" x="86.55 100.55 114.55 128.55 142.55 156.55 170.55 184.55 198.55 212.55 226.55 240.55 254.55 268.55 282.55 296.55 310.55 324.55 338.55 352.55 366.55 380.55 394.55 408.55 422.55 436.55 450.55 464.55 478.55 492.55 506.55 520.55 534.55 548.55 562.55 576.55 590.55">则把窗边留给真正可以坐下来的位置。住客可以清晨沿江散步，午后走进老街，傍晚</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="421.05" x="93.55 107.55 121.55 135.55 149.55 163.55 177.55 191.55 205.55 219.55 233.55 247.55 261.55 275.55 289.55 303.55 317.55 331.55 345.55 359.55 373.55 387.55 401.55 415.55 429.55 443.55 457.55 471.55 485.55 499.55 513.55 527.55 541.55 555.55 569.55 583.55">回到窗边看江。在一次短住里，武汉的江岸与街巷都成为可亲身经历的城市记忆。</tspan></text>
+<text fill="#171717" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="Georgia"><tspan y="203.9" x="85.2">“</tspan></text>
+<text fill="#171717" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="203.9" x="90.95 104.95 118.95 132.95 146.95 160.95 174.95 188.95 202.95 216.95 230.95 244.95 258.95 272.95 286.95 300.95 314.95 328.95 342.95 356.95 370.95 384.95 398.95 412.95 426.95 440.95 454.95 468.95 482.95 496.95 510.95 524.95 538.95 552.95 566.95 580.95">一座以长江为窗、以老汉口为邻的滨江精品酒店，也是住客步行体验武汉的起点。</tspan></text>
+<text fill="#171717" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="Georgia"><tspan y="203.9" x="594.95">”</tspan></text>
+<text fill="#171717" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="Georgia"><tspan y="220.7" x="85.2"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999">ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="327.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="59.4" x="36.15 42.15 48.15 54.15 60.15 66.15 72.15 78.15 84.15 90.15 96.15 102.15 108.15 114.15 120.15 126.15 132.15 138.15">PROJECT REFLECTION</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="59.4" x="144.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="59.4" x="146.45 156.09999">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="59.4" x="165.75 176.15">思考</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g mask="url(#p3_mask_5)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p3_image_7" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<g mask="url(#p3_mask_8)">
+<g transform="matrix(.328,0,0,.328,84.12,468.96)">
+<image id="p3_image_10" width="180" height="180" xlink:href="art/76e0bae6d9d4e205.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="558.04" x="89.629 101.629 113.629 125.629">滨江观景</tspan></text>
+<text fill="#4a4a4a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="7.55" font-family="Arial"><tspan y="582.935" x="89.04 94.44 96.54 101.54 106.54 111.94 114.04 119.04 121.14 126.14 133.24">RIVER VIEWS</tspan></text>
+<g mask="url(#p3_mask_11)">
+<g transform="matrix(.328,0,0,.328,230.28,468.96)">
+<image id="p3_image_13" width="180" height="180" xlink:href="art/23ef9bc169d92e6b.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="558.34" x="235.407 247.407 259.40699 271.40699">街巷漫游</tspan></text>
+<text fill="#171717" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.85" font-family="Konshin"><tspan y="558.34" x="283.407">游</tspan></text>
+<text fill="#4a4a4a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="7.55" font-family="Arial"><tspan y="582.935" x="214.391 219.791 224.791 226.891 232.74102 238.141 243.141 248.99102 254.391 259.79103 265.64103 271.49104 276.89103 278.99104 286.09104 291.09104 295.24104 300.24104">NEIGHBORHOOD WALKS</tspan></text>
+<g mask="url(#p3_mask_14)">
+<g transform="matrix(.328,0,0,.328,392.16,468.96)">
+<image id="p3_image_16" width="180" height="180" xlink:href="art/201288f37d446aeb.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="558.04" x="397.712 409.712 421.712 433.712">建筑更新</tspan></text>
+<text fill="#4a4a4a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="7.55" font-family="Arial"><tspan y="582.935" x="384.424 389.424 394.824 396.924 401.074 406.474 408.574 413.974 419.824 421.924 427.324 432.324 437.724 442.724 449.824 454.824">BUILDING RENEWAL</tspan></text>
+<g mask="url(#p3_mask_17)">
+<g transform="matrix(.328,0,0,.328,540,468.96)">
+<image id="p3_image_19" width="180" height="180" xlink:href="art/a8a260fe5b5a86af.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="558.04" x="545.46 557.46 569.46 581.46">短住体验</tspan></text>
+<text fill="#4a4a4a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="7.55" font-family="Arial"><tspan y="582.935" x="542.971 547.971 553.37106 559.221 564.62106 569.221 571.321 576.321 580.92098 585.92098 590.92098">SHORT STAYS</tspan></text>
+</g>
+</g>
+</svg>

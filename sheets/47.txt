@@ -1,0 +1,211 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p47_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_2">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_3">
+<path d="M148.85 0H220V756H148.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_4">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_5">
+<path d="M220 0H291.8V756H220Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_6">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_7">
+<path d="M55.75 0H148.85V756H55.75Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_8">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_9">
+<path d="M148.85 0H220V756H148.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_10">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_11">
+<path d="M220 0H291.8V756H220Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_12">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_13">
+<path d="M55.75 0H148.85V756H55.75Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_14">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_15">
+<path d="M148.85 0H220V756H148.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_16">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_17">
+<path d="M220 0H291.8V756H220Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_18">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_19">
+<path d="M55.75 0H148.85V756H55.75Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_20">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_21">
+<path d="M148.85 0H220V756H148.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_22">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_23">
+<path d="M220 0H291.8V756H220Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p47_clip_24">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p47_mask_25">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p47_image_26" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p47_clip_1)">
+
+<path d="M55.8 337.8H148.8V422.15998H55.8Z" fill="#f2e1d1" fill-rule="evenodd"/>
+<path d="M55.8 422.16H148.8V506.16H55.8Z" fill="#f2e1d1" fill-rule="evenodd"/>
+<path d="M55.8 506.16H148.8V590.4H55.8Z" fill="#bfbfbf" fill-rule="evenodd"/>
+<path d="M55.75 269.45H291.8V270.45H55.75Z" fill="#bfbfbf"/>
+<path d="M55.75 337.35H291.8V338.35H55.75Z" fill="#bfbfbf"/>
+<path d="M56.25 269.95V590.4H55.25V269.95H56.25" fill="#bfbfbf"/>
+<path d="M149.35 269.95V590.4H148.35V269.95H149.35" fill="#bfbfbf"/>
+<path d="M220.5 269.95V590.4H219.5V269.95H220.5" fill="#bfbfbf"/>
+<path d="M292.3 269.95V590.4H291.3V269.95H292.3" fill="#bfbfbf"/>
+<path d="M55.75 421.65H291.8V422.65H55.75Z" fill="#bfbfbf"/>
+<path d="M55.75 505.7H291.8V506.7H55.75Z" fill="#bfbfbf"/>
+<path d="M55.75 589.9H291.8V590.9H55.75Z" fill="#bfbfbf"/>
+</g>
+<g clip-path="url(#p47_clip_2)">
+<g clip-path="url(#p47_clip_3)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="320.15" x="170.3 184.40001">数量</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="320.15" x="170.3 184.40001">数量</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_4)">
+<g clip-path="url(#p47_clip_5)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="320.15" x="241.8 255.90001">面积</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="320.15" x="241.8 255.90001">面积</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_6)">
+<g clip-path="url(#p47_clip_7)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="388.05" x="74.1 88.2 102.299999 116.399997">轻餐酒廊</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="388.05" x="74.1 88.2 102.299999 116.399997">轻餐酒廊</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_8)">
+<g clip-path="url(#p47_clip_9)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="388.05" x="180.9">1</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_10)">
+<g clip-path="url(#p47_clip_11)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="388.05" x="238.4 245.4 252.4">114</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="388.05" x="259.4">㎡</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_12)">
+<g clip-path="url(#p47_clip_13)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="472.35" x="74.1 88.2 102.299999 116.399997">屋顶外摆</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="472.35" x="74.1 88.2 102.299999 116.399997">屋顶外摆</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_14)">
+<g clip-path="url(#p47_clip_15)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="472.35" x="177.4 184.4">33</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_16)">
+<g clip-path="url(#p47_clip_17)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="472.35" x="241.9 248.9">60</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="472.35" x="255.9">㎡</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_18)">
+<g clip-path="url(#p47_clip_19)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="556.4" x="81.15 95.25 109.35">配电间</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="556.4" x="81.15 95.25 109.35">配电间</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_20)">
+<g clip-path="url(#p47_clip_21)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="556.4" x="180.9">1</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_22)">
+<g clip-path="url(#p47_clip_23)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="556.4" x="245.4">6</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="556.4" x="252.4">㎡</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p47_clip_24)">
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="48.05 62.75 77.45">107</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="48.05 62.75 77.45">107</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="92.15 123.3">号楼</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="92.15 123.3">号楼</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="154.45 169.15 183.84999 198.54999 213.24999">  8 F</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="154.45 169.15 183.84999 198.54999 213.24999">  8 F</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="227.95 259.1">平面</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="235" x="227.95 259.1">平面</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 38.800004 44.250005 49.700006 55.150007 60.600008 67.200008 73.8 81.55 88.700008"> 107LAYOUT</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="94.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="96.95 99.149997 104.149997 109.149997"> 107</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="114.15 123.700008 133.25 142.8 152.35 161.90001">号楼平面布局</tspan></text>
+<g mask="url(#p47_mask_25)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p47_image_27" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g transform="matrix(.23733925,0,0,.23725191,54,141.84)">
+<image id="p47_image_28" width="451" height="262" xlink:href="art/116854c1f46f40fa.webp"/>
+</g>
+<g transform="matrix(.12002265,0,0,.120000008,342,144)">
+<image id="p47_image_29" width="5299" height="4135" xlink:href="art/b8559a468742cb45.webp"/>
+</g>
+<path d="M708.72 536.76H826.8V610.8H708.72Z" fill="#ffffff" fill-rule="evenodd"/>
+<path d="M464.45 284.6H444.6L416.85 391.6H464.85L464.45 284.6" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M416.88 391.56H464.88V480.12H416.88Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M464.88 399.6H579.48V480.36003H464.88Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M388.56 480.12H472.68V508.8H388.56Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M388.56 465.72H416.88V480.12H388.56Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M579.48 284.52H628.07998V480.36H579.48Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M628.08 345.72H790.92007V398.76H628.08Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M471.36 284.52H518.64V320.63999H471.36Z" fill="#808080" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M471.36 324H525V360.36H471.36Z" fill="#a9bed1" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M524.76 284.64H573.12V392.64H524.76Z" fill="#a9bed1" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M797.4 349.2H909.48007V398.76H797.4Z" fill="#a9bed1" fill-opacity=".502" fill-rule="evenodd"/>
+<path d="M464.88 366.84H518.64V399.6H464.88Z" fill="#e6c4a3" fill-opacity=".502" fill-rule="evenodd"/>
+</g>
+</g>
+</svg>

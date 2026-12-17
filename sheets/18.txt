@@ -1,0 +1,81 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p18_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p18_mask_2">
+<g transform="matrix(.304808,0,0,.30479694,0,21.600037)">
+<image id="p18_image_3" width="3307" height="2339" xlink:href="art/64e95f8b93122220.webp"/>
+</g>
+</mask>
+<mask id="p18_mask_11">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p18_image_12" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p18_clip_1)">
+
+<g mask="url(#p18_mask_2)">
+<g transform="matrix(.304808,0,0,.30479694,0,21.600037)">
+<image id="p18_image_4" width="3307" height="2339" xlink:href="art/2e31050432ca4716.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="624.55" x="153.95 167.95 181.95 195.95 209.95 223.95 237.95 251.95">基础房型走量引流</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="624.55" x="265.95 272.95 279.95 286.95 293.95"> + 57</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="624.55" x="300.95 314.95 328.95 342.95 356.95 370.95 384.95 398.95 412.95 426.95 440.95 454.95 468.95 482.95 496.95 510.95 524.95 538.95 552.95">㎡特色套房×观江露台与双床房拉高均价×</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="624.55" x="566.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="624.55" x="573.95 587.95 601.95 615.95 629.95 643.95 657.95 671.95 685.95 699.95 713.95 727.95 741.95 755.95 769.95 783.95 797.95 811.95">一楼咖啡×七楼酒廊×水上联动增值体验</tspan></text>
+<path d="M390.6 126.6H617.4V157.68H390.6Z" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="147.6" x="411.964 427.964 435.964 443.964">“500</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="147.6" x="451.964 467.964 483.964 499.964 515.964 531.964 547.964 563.964">元均价底气拆解卡</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="147.6" x="579.964">”</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="114.2" x="346.475 351.475 356.475 361.475 366.475 371.475 376.475 381.475 386.475 391.475 396.475 401.475 406.475 411.475 416.475 421.475 426.475 431.475 436.475 441.475 446.475 451.475 456.475 461.475 466.475 471.475 476.475 481.475 486.475 491.475 496.475 501.475 506.475 511.475 516.475 521.475 526.475 531.475 536.475 541.475 546.475 551.475 556.475 561.475 566.475 571.475 576.475 581.475 586.475 591.475 596.475 601.475 606.475 611.475 616.475 621.475 626.475 631.475 636.475 641.475 646.475 651.475 656.475">"Breaking down the confidence of a 500 yuan average price card"</tspan></text>
+<g transform="matrix(.12,0,0,.120000008,616.08,216)">
+<image id="p18_image_5" width="2968" height="1800" xlink:href="art/cf6d199b8c9ff70c.webp"/>
+</g>
+<g transform="matrix(.29451258,0,0,.3032381,323.16,216.00003)">
+<image id="p18_image_6" width="995" height="1260" xlink:href="art/277c7a0d5196bee4.webp"/>
+</g>
+<g transform="matrix(.23930002,0,0,.24165,36,216)">
+<image id="p18_image_7" width="1200" height="800" xlink:href="art/1a9fa6b07733105e.webp"/>
+</g>
+<g transform="matrix(.23930002,0,0,.23924999,36,406.08)">
+<image id="p18_image_8" width="1200" height="800" xlink:href="art/2036868d6e6aa16e.webp"/>
+</g>
+<g transform="matrix(.19703549,0,0,.13402353,783.6,427.2)">
+<image id="p18_image_9" width="958" height="1275" xlink:href="art/bb8780b304621782.webp"/>
+</g>
+<g transform="matrix(.18389763,0,0,.18360515,616.2,426.96003)">
+<image id="p18_image_10" width="1016" height="932" xlink:href="art/dff7d245dd189f12.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75 244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999 327.59999"> ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 42.65 49.7 57.350004 64.4 71.450008 78.50001 84.450008 87.00001 93.50001 100.55001 107.05001 112.40001 118.90001 125.40001 127.95001">PRODUCT ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="134.45"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="136.65"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="138.85">产</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="148.4 158.29999 168.19998">品分析</tspan></text>
+<g mask="url(#p18_mask_11)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p18_image_13" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

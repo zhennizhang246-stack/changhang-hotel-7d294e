@@ -1,0 +1,118 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p21_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p21_mask_12">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p21_image_13" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+<mask id="p21_mask_15">
+<g transform="matrix(.65434429,0,0,.6538843,648,128.87999)">
+<image id="p21_image_16" width="488" height="363" xlink:href="art/1883479953c453b3.webp"/>
+</g>
+</mask>
+<mask id="p21_mask_19">
+<g transform="matrix(.6936416,0,0,.6924418,288,128.15999)">
+<image id="p21_image_20" width="519" height="344" xlink:href="art/8793edade6e7adf6.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p21_clip_1)">
+
+<path d="M501.949 283.255H393.401V129.216H36.95V594.805H393.401V457.446H501.949V283.255" fill="#a0a0a3" fill-rule="evenodd"/>
+<g transform="matrix(.5074825,0,0,.5064474,341.76,129.11998)">
+<image id="p21_image_2" width="572" height="304" xlink:href="art/1a623e4e51a41f01.webp"/>
+</g>
+<g transform="matrix(.1461666,0,0,.14626715,632.04,129.12)">
+<image id="p21_image_3" width="2293" height="1969" xlink:href="art/7be0f53314793120.webp"/>
+</g>
+<g transform="matrix(.22864865,0,0,.22910162,36.84,129.23999)">
+<image id="p21_image_4" width="1332" height="2037" xlink:href="art/fe0a00095c92f9f9.webp"/>
+</g>
+<g transform="matrix(.38871796,0,0,.3991131,655.08,417.12)">
+<image id="p21_image_5" width="351" height="451" xlink:href="art/9a8bd6c5554858a0.webp"/>
+</g>
+<g transform="matrix(.47527272,0,0,.4757377,341.76,283.32)">
+<image id="p21_image_6" width="330" height="366" xlink:href="art/39e3a7c6556a31ba.webp"/>
+</g>
+<g transform="matrix(.42121745,0,0,.42110429,341.04,457.56004)">
+<image id="p21_image_7" width="690" height="326" xlink:href="art/71fe28b4857f106b.webp"/>
+</g>
+<g transform="matrix(.13458066,0,0,.13459297,506.88,283.32)">
+<image id="p21_image_8" width="930" height="995" xlink:href="art/f7a97b14097a1074.webp"/>
+</g>
+<g transform="matrix(.40859375,0,0,.4100228,341.76,417.24)">
+<image id="p21_image_9" width="768" height="439" xlink:href="art/9ba57948ad90e6fa.webp"/>
+</g>
+<g transform="matrix(.30767075,0,0,.30931155,791.52,332.16)">
+<image id="p21_image_10" width="571" height="857" xlink:href="art/a12e26b8e4b52f6a.webp"/>
+</g>
+<g transform="matrix(.399521,0,0,.40131737,498.6,283.2)">
+<image id="p21_image_11" width="334" height="334" xlink:href="art/d9f593a6308288a5.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="616.225" x="37 44.05 52.4 61.45 71.15 74.200008 82.55 90.25 98.6 106.299999 115.35 123.7 126.049999 133.75 136.8 144.5 151.55 159.25 166.95 176.65 184.34999 192.7 195.75 203.2 206.25 214.6 223.65001 232.00002 239.05002 246.75002 254.45001 257.25 264.05 273.09999 276.14997 284.49998 287.54997 295.24998 302.94999 311.3 317.65 325.35 333.05003 340.05003 343.1 350.80003 359.15003 362.2 369.90003 377.60005 380.65003 389.00004 398.05003 400.40003 408.10005 416.45005 424.80006 427.85005 436.20005 444.55006 452.90007 455.95005 463.65007 471.35008 474.15007 480.95005 490.00004 498.35005 506.70005 509.75004 517.45 527.15">FROM HANKOU’S STEAMSHIP ROUTES TO RIVER–SEA SHIPPING AND CRUISE TOURISM.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="616.225" x="530.2"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="616.225" x="533.25 544.95 556.65 568.35006 580.05007 591.75009 603.4501 615.1501 626.8501 638.5501 650.2501">长航的航运源流可追溯至</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Arial"><tspan y="616.225" x="661.95 668.3 674.64999 680.99996">1873</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="616.225" x="687.35 699.05 710.75 722.45 734.15 745.85006 757.55007 769.25009 780.9501 792.6501 804.3501 816.0501 827.7501 839.45016 851.15017 862.85018 874.5502 886.2502 897.9502 909.6502 921.3502 933.05026 944.75027 956.45028">年设立的轮船招商公局汉口分局。从连接沿江城镇的客</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="630.575" x="37 48.7 60.4 72.1 83.799999 95.49999 107.19999 118.89999 130.59999 142.29999 153.99999 165.69998 177.39998 189.09998 200.79998 212.49997 224.19997 235.89997 247.59996 259.29997 270.99998 282.69999 294.4 306.1 317.80003 329.50004 341.20005 352.90007 364.60008 376.30009 388.0001 399.7001 411.40013 423.10014 434.80015 446.50016 458.20018 469.90019 481.6002 493.3002 505.0002 516.7002 528.4002 540.1002">货班轮，到今天的江海联运与游轮旅游，船舶和航线的变化，记录了汉口与长江一百多年来的联系。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="36.15 43.100004 50.050004 56.450006 63.400007 70.950008 77.9 84.3 91.25">CHANGHANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="98.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="101.2 103.549999">IM</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="111.55 117.8 124.600009 130.85 137.1">PRESS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="143.35 145.70001">IO</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="153.15">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.25" x="160.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="162.8 172.45">长航</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.25" x="182.1 192.5">映像</tspan></text>
+<g mask="url(#p21_mask_12)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p21_image_14" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g mask="url(#p21_mask_15)">
+<g transform="matrix(.65434429,0,0,.6538843,648,128.87999)">
+<image id="p21_image_17" width="488" height="363" xlink:href="art/64e880cf883fc396.webp"/>
+</g>
+</g>
+<g transform="matrix(.28463684,0,0,.29262359,579.24,366)">
+<image id="p21_image_18" width="1363" height="789" xlink:href="art/dace7c5a5aad6962.webp"/>
+</g>
+<g mask="url(#p21_mask_19)">
+<g transform="matrix(.6936416,0,0,.6924418,288,128.15999)">
+<image id="p21_image_21" width="519" height="344" xlink:href="art/e54ca07a23a3d001.webp"/>
+</g>
+</g>
+<g transform="matrix(.6197448,0,0,.62573727,245.939,363.6)">
+<image id="p21_image_22" width="623" height="373" xlink:href="art/4f630d67c4aba1de.webp"/>
+</g>
+<g transform="matrix(.47359119,0,0,.47926379,36.84,129.24)">
+<image id="p21_image_23" width="543" height="489" xlink:href="art/b571b5fa2401bb6b.webp"/>
+</g>
+<g transform="matrix(.96894738,0,0,1.0153043,36.36,363.59999)">
+<image id="p21_image_24" width="228" height="230" xlink:href="art/4ba346c69b92f527.webp"/>
+</g>
+</g>
+</g>
+</svg>

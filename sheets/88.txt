@@ -1,0 +1,53 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p88_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p88_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p88_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p88_clip_1)">
+
+<g transform="matrix(.34347383,0,0,.3756054,31.68,252.48001)">
+<image id="p88_image_2" width="2752" height="892" xlink:href="art/bb7e45ee0a0698de.webp"/>
+</g>
+<path d="M507 556.92H609.48V587.39999H507Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="570.65" x="514.2 518.7 523.2 527.7 532.2 536.7 541.2 545.7 550.2 554.7">Partition </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="581.45" x="514.2 518.7 523.2 527.7 532.2 536.7 541.2 545.7 550.2 554.7 559.2 563.7 568.2 572.7 577.2 581.7 586.2 590.7 595.2">Construction Method</tspan></text>
+<path d="M270.96 556.92H373.56V587.39999H270.96Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="570.65" x="278.2 282.7 287.2 291.7 296.2 300.7 305.2 309.7 314.2 318.7 323.2 327.7 332.2 336.7 341.2 345.7">Perforated board</tspan></text>
+<path d="M858 387.96H960.48V418.44H858Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="401.65" x="865.2 869.7 874.2 878.7 883.2 887.7 892.2 896.7 901.2 905.7 910.2 914.7 919.2">Aromatherapy </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="412.45" x="865.2 869.7 874.2 878.7 883.2 887.7 892.2 896.7">diffuser</tspan></text>
+<path d="M32.64 387H129.12V417.36H32.64Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="400.65" x="39.85 44.35 48.85 53.35 57.85 62.35 66.85 71.35 75.85 80.35 84.85 89.35 93.85 98.35 102.85 107.35 111.85 116.35">Fragrance crafting</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="222.15" x="33.05 51.05 69.05 87.05 105.05 123.05 141.05 159.05 177.05">温润材质的叙事铺陈</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.35" x="34 48 62 76 90 104 118 132 146 160 174 188 202 216 230 244 258 272 286 300 314 328 342 356 370 384 398 412 426 440 454 468 482 496 510 524 538 552 566 580 594">木饰面、格栅、肌理墙布与香氛器物，通过触感、光影与嗅觉，构建层次丰富的沉浸式体验。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="62.45" x="36.15 42.75 49.35 55.949998 63.1 65.75 72.35 77.799999 80.45 87.049999 93.649997 100.799999 106.85 109.5 117.25 124.4 127.05 134.8 141.95 144.59999 150.65 157.79999 164.4 172.15 179.29999 185.9 193.04999 200.19998 206.79999 209.44998 216.04999 223.19998 230.34998 232.99997 239.59998 246.74997 254.49997 261.64997 268.24998 274.29997 276.94996 284.09996 290.69996 293.34996">SPECIAL SECTION ON FRAGRANCE AND ACOUSTICS  </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="296 306 316 326 336">香薰与声学</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="346">专</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="356.2">篇</tspan></text>
+<g mask="url(#p88_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p88_image_5" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+</g>
+</g>
+</svg>

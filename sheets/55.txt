@@ -1,0 +1,153 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p55_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p55_mask_3">
+<g transform="matrix(.3212903,0,0,.3288889,229.08,398.4)">
+<image id="p55_image_4" width="31" height="27" xlink:href="art/a684000a9fde493b.webp"/>
+</g>
+</mask>
+<mask id="p55_mask_6">
+<g transform="matrix(.31384618,0,0,.31448276,216.12,371.04)">
+<image id="p55_image_7" width="26" height="29" xlink:href="art/5c15a585d0d25d70.webp"/>
+</g>
+</mask>
+<mask id="p55_mask_9">
+<g transform="matrix(.20305231,0,0,.20301146,343.32,202.44)">
+<image id="p55_image_10" width="3001" height="1833" xlink:href="art/d32241a3ddde6d55.webp"/>
+</g>
+</mask>
+<mask id="p55_mask_12">
+<g transform="matrix(.20228218,0,0,.20170212,603.96,696)">
+<image id="p55_image_13" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p55_clip_1)">
+
+<g transform="matrix(.39018635,0,0,.39088238,65.16,203.28003)">
+<image id="p55_image_2" width="644" height="952" xlink:href="art/0f631fa0c1a4bc53.webp"/>
+</g>
+<path d="M279.015 468.818 275.566 463.489 277.343 462.339 280.791 467.669 279.015 468.818" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M274.417 461.712 270.969 456.383 272.746 455.233 276.194 460.563 274.417 461.712" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M269.82 454.606 266.371 449.278 268.147 448.128 271.595 453.457 269.82 454.606" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M265.222 447.501 261.774 442.172 263.55 441.022 266.998 446.352 265.222 447.501" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M260.624 440.395 257.175 435.066 258.952 433.916 262.4 439.246 260.624 440.395" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M256.026 433.289 252.578 427.961 254.354 426.81 257.802 432.14 256.026 433.289" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M251.429 426.184 247.98 420.855 249.756 419.705 253.204 425.035 251.429 426.184" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M246.83 419.078 243.382 413.749 245.159 412.599 248.607 417.929 246.83 419.078" fill="#ec1c23" fill-rule="evenodd"/>
+<g mask="url(#p55_mask_3)">
+<g transform="matrix(.3212903,0,0,.3288889,229.08,398.4)">
+<image id="p55_image_5" width="31" height="27" xlink:href="art/a2b22391f3d455b8.webp"/>
+</g>
+</g>
+<path d="M193.296 395.354 193.019 394.965 193.04 394.515 192.687 394.499 192.642 394.434 192.071 393.629 190.663 394.629 190.217 395.491 190.236 395.691 192.941 396.629 192.954 396.354 192.99 395.571 193.296 395.354" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M197.769 394.736 194.334 394.576 194.234 396.689 197.67 396.851 197.769 394.736" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M200.6 390.173 199.376 388.447 194.199 392.12 195.422 393.845 200.6 390.173" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M206.224 395.133 199.884 394.835 199.784 396.95 206.125 397.247 206.224 395.133" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M207.503 385.276 206.279 383.55 201.101 387.223 202.325 388.949 207.503 385.276" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M214.406 380.379 213.181 378.653 208.004 382.326 209.229 384.052 214.406 380.379" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M214.678 395.529 208.338 395.232 208.239 397.346 214.579 397.643 214.678 395.529" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M219.083 377.061 217.859 375.335 214.907 377.429 216.132 379.155 219.083 377.061" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M223.132 395.926 216.791 395.628 216.693 397.742 223.033 398.039 223.132 395.926" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M229.428 397.523 225.719 396.047 225.62 398.161 226.977 398.225 228.064 399.141 228.822 398.241 229.031 397.993 229.428 397.523" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M243.553 410.117 243.404 409.889 242.661 408.74 242.567 408.615 242.455 408.506 241.095 407.359 239.731 408.977 240.971 410.024 241.776 411.266 243.542 410.124 243.553 410.117" fill="#ec1c23" fill-rule="evenodd"/>
+<path d="M283.004 471.088 282.114 469.711 280.337 470.86 281.228 472.237 283.004 471.088" fill="#ec1c23" fill-rule="evenodd"/>
+<g mask="url(#p55_mask_6)">
+<g transform="matrix(.31384618,0,0,.31448276,216.12,371.04)">
+<image id="p55_image_8" width="26" height="29" xlink:href="art/5b1984766ccb661e.webp"/>
+</g>
+</g>
+<g mask="url(#p55_mask_9)">
+<g transform="matrix(.20305231,0,0,.20301146,343.32,202.44)">
+<image id="p55_image_11" width="3001" height="1833" xlink:href="art/338b4e26d2565d01.webp"/>
+</g>
+</g>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="Arial"><tspan y="593.05" x="65.3 75.75 79.2 88.85 99.299999 108.95 118.6 128.25 137.15 146.79999 157.24999">QINGCHUANGE</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="609.65" x="65.3 77.3">晴川</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="609.65" x="89.3">阁</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="589.4" x="343.2 346.75">--</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="605.75" x="343.2 355.2 367.2 379.2 391.2 403.2 415.2">轴线错位与转折</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Microsoft YaHei"><tspan y="605.75" x="427.2">/</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="605.75" x="432.3 444.3 456.3 468.3">移步换景</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Microsoft YaHei"><tspan y="605.75" x="480.3">/</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="605.75" x="485.4">框</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="605.75" x="497.4">景</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="588.385" x="593.5">2</tspan></text>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="472.879" x="319.111">1</tspan></text>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="404.66" x="206.245">4</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="588.385" x="723.225">3</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="588.385" x="940.14">4</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="196.753" x="940.14">5</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="196.753" x="629.118">1</tspan></text>
+<path d="M318.184 471.823H282.116V470.131H318.184V471.823" fill="#ffffff" fill-rule="evenodd"/>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="422.218" x="318.038">2</tspan></text>
+<path d="M317.883 419.471H249.165V421.164H317.883V419.471" fill="#ffffff" fill-rule="evenodd"/>
+<path d="M317.884 391.372H235.582V393.065H317.884V391.372" fill="#ffffff" fill-rule="evenodd"/>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="366.021" x="318.038">5</tspan></text>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="395.521" x="318.038">3</tspan></text>
+<path d="M200.247 401.909H62.63V403.602H200.247V401.909" fill="#ffffff" fill-rule="evenodd"/>
+<path d="M317.884 363.273H228.345V364.966H317.884V363.273" fill="#ffffff" fill-rule="evenodd"/>
+<text fill="#ec1c23" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="404.445" x="56.889">4</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="145.55 162.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="178.65 195.2">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="211.75"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="217.25">|</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="221.2"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="226.55 235.90001 246.95001">THE</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="257.15"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="263.2">C</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="274.25">A</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="284.4">R</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="295.1 305.25">VE</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="315.4">D</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="326.45"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="332.55">M</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="345.8 356.44999">AS</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="367.1">S</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="377.3"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="383.8">湖</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="399.85">石</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15">S</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="42.2">P</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="47.35 53.399999">AC</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="60">E</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="66.8"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="68.9 79.3">空间</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g mask="url(#p55_mask_12)">
+<g transform="matrix(.20228218,0,0,.20170212,603.96,696)">
+<image id="p55_image_14" width="964" height="94" xlink:href="art/b6d7cb40af08d83b.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="814.5">艺</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="826.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="832.5">格</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="844.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="850.5">智</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="862.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="868.5">造</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="880.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="886.5">设</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="898.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="904.5">计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="916.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="922.5">事</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="934.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="940.5">务</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="709" x="952.5"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="709" x="958.5">所</tspan></text>
+</g>
+</g>
+</svg>

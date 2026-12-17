@@ -1,0 +1,63 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p100_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p100_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p100_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p100_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 44.65 51.45 58.8 65.6 72.4 78.65 81.5 88.85 96.799999 99.649997 106.45 112.7 120.049999 126.85 133.1 139.90001 147.85">MARKETING STRATEGY</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="154.65 157.15 159.65">   </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="162.15 171.7 181.25 190.8">营销策略</tspan></text>
+<g mask="url(#p100_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p100_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<g transform="matrix(.3407092,0,0,.3409704,499.92,282.96003)">
+<image id="p100_image_5" width="1269" height="845" xlink:href="art/aff7d94b318adc5f.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="199.3" x="64.925 72.925">5.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="199.3" x="80.925 96.925">线下</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="199.3" x="112.925 128.925 144.925 160.925">营销事件</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="216.65" x="66.875 80.875 94.875 108.875 122.875 136.875 150.875 164.875 178.875 192.875 206.875 220.875 234.875 248.875 262.875 276.875 290.875 304.875 318.875 332.875 346.875 360.875 374.875 388.875 402.875 416.875 430.875 444.875 458.875 472.875 486.875 500.875 514.875 528.875 542.875 556.875 570.875 584.875 598.875 612.875 626.875 640.875 654.875 668.875 682.875 696.875 710.875">依托汉口江滩核心区位与城市级活动节点，以较低投入获取城市级曝光，同时联动周边商户实现交叉引流。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="298.85" x="71.675 85.675">开业</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="298.85" x="99.675 113.675 127.675 141.675">主题活动</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="326.55" x="68.075 82.075 96.075 110.075 124.075 138.075 152.075 166.075 180.075 194.075 208.075">以业态开业为契机，举办</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="326.55" x="222.075 229.075"> "</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="326.55" x="236.075 250.075 264.075 278.075 292.075 306.075 320.075">一元路靠岸之夜</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="326.55" x="334.075 341.075">" </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="326.55" x="348.075 362.075 376.075 390.075 404.075 418.075 432.075 446.075">主题活动，邀请本</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="343.35" x="68.075 82.075 96.075 110.075 124.075 138.075 152.075 166.075 180.075 194.075 208.075 222.075 236.075 250.075 264.075 278.075 292.075 306.075 320.075 334.075 348.075 362.075 376.075 390.075">地达人、媒体与街区商户参与，形成开业期新闻事件。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="406.15" x="70.075 84.075 98.075 112.075 126.075 140.075">城市活动借势</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="430.55" x="68.875 82.875 96.875 110.875 124.875 138.875 152.875 166.875 180.875 194.875 208.875 222.875 236.875 250.875 264.875 278.875 292.875 306.875 320.875 334.875 348.875 362.875 376.875 390.875 404.875 418.875 432.875 446.875">在樱花季、汉马、渡江节、江滩音乐节、黎黄陂路街头艺术节、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="447.85" x="68.875 82.875 96.875 110.875 124.875 138.875 152.875 166.875 180.875 194.875 208.875 222.875 236.875 250.875 264.875 278.875 292.875 306.875 320.875 334.875 348.875 362.875 376.875 390.875 404.875 418.875 432.875 446.875">跨年等城市节点，组织账号矩阵集中内容输出，借势获取城市级</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="465.15" x="68.875 82.875 96.875 110.875 124.875">免费曝光。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="526.85" x="72.825 86.825 100.825 114.825">异业联动</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="552.95" x="68.875 82.875 96.875 110.875 124.875 138.875 152.875 166.875 180.875 194.875 208.875 222.875 236.875 250.875 264.875 278.875 292.875 306.875 320.875 334.875 348.875 362.875 376.875">与黎黄陂路沿线咖啡馆、酒吧、画廊、餐饮商户推出</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="552.95" x="390.875 397.875"> "</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="552.95" x="404.875 418.875 432.875">靠岸联</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="570.25" x="68.875">票</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="570.25" x="82.875">"</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="570.25" x="89.875 103.875 117.875 131.875 145.875 159.875 173.875 187.875 201.875 215.875 229.875 243.875 257.875 271.875 285.875 299.875 313.875 327.875 341.875 355.875 369.875 383.875 397.875 411.875 425.875 439.875 453.875">，实现客流互导；承接周边高端酒店周末满房后的溢出需求。</tspan></text>
+</g>
+</g>
+</svg>

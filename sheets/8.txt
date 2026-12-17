@@ -1,0 +1,99 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p8_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p8_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p8_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p8_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="244.25" x="79.225">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.25" x="91.225 105.225 119.225 133.225 147.225 161.225 175.225 189.225 203.225">临江而居的城市封面</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="268" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225">立足武汉沿江大道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="268" x="175.225 181.225 187.225">147</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="268" x="193.225 205.225 217.225 229.225 241.225 253.225 265.225 277.225 289.225 301.225 313.225 325.225 337.225 349.225 361.225 373.225 385.225 397.225 409.225 421.225 433.225 445.225">号，以长江的开阔气象承接城市的繁华脉动。现场</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="291" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">照片中，江面、桥梁与对岸天际线共同构成鲜明的武汉意象，为长航酒</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314" x="79.225 91.225 103.225">店塑造</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314" x="115.225">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314" x="127.225 139.225 151.225 163.225 175.225 187.225">住进江城风景</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314" x="199.225">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314" x="211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">的体验提供了基础。具备实际观江条件的客房</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="337" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225">与公共空间，可进一步成为酒店的核心吸引点。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="386.1" x="79.225">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="386.1" x="91.225 105.225 119.225 133.225 147.225 161.225 175.225 189.225 203.225 217.225">老汉口文脉的人文底蕴</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="409.85" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">沿江大道是汉口历史风貌的重要组成部分，周边街区承载着近代商业、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="432.85" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">航运与城市生活的记忆。长航酒店可将这份地域文化融入空间设计、艺</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="455.85" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225">术陈设与服务体验，让入住成为一次认识武汉、感受老汉口的旅程。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="520.35" x="79.225">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="520.35" x="91.225 105.225 119.225 133.225 147.225 161.225 175.225 189.225 203.225">经典立面的独特辨识</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="544.1" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">连续有序的窗列、层次清晰的横向线脚、铁艺阳台与高低错落的建筑轮</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="567.1" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225 415.225 427.225 439.225">廓，呈现出端正而舒展的立面气质。通过立面修缮、入口梳理与夜景照</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="590.1" x="79.225 91.225 103.225 115.225 127.225 139.225 151.225 163.225 175.225 187.225 199.225 211.225 223.225 235.225 247.225 259.225 271.225 283.225 295.225 307.225 319.225 331.225 343.225 355.225 367.225 379.225 391.225 403.225">明，可进一步强化建筑辨识度，让酒店拥有令人记住的抵达形象</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="590.1" x="415.225">。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="244.6" x="557.15">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.6" x="569.15 583.15 597.15 611.15 625.15 639.15 653.15 667.15 681.15">滨江漫游的度假体验</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="268.35" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">汉口江滩与沿江大道相邻，滨水休闲与城市街区共同构成了这一带的生</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="291.35" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">活场景。酒店可围绕晨间散步、江畔慢跑、街区漫游与夜间观景组织入</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="314.35" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">住体验，让宾客获得超越客房本身的旅行价值，也为城市微度假定位提</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="337.35" x="557.15 569.15 581.15 593.15">供支撑。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="386.45" x="557.15">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="386.45" x="569.15 583.15 597.15 611.15 625.15 639.15 653.15 667.15 681.15">阳台露台的空间潜力</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="410.2" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">照片可见建筑设有多处阳台及屋顶平台，具备营造特色停留场景的设计</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="433.2" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">潜力。在核实使用权、结构承载、消防及防水条件后，可研究将适宜空</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="456.2" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">间转化为阅读、茶饮、早餐或观景休憩场所，以更丰富的空间体验建立</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="479.2" x="557.15 569.15 581.15 593.15 605.15">产品差异。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="524.5" x="557.15">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="524.5" x="569.15 583.15 597.15 611.15">长航主题</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="524.5" x="625.15 639.15 653.15 667.15 681.15">的品牌记忆</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="548.25" x="557.15">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="548.25" x="569.15 581.15">长航</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="548.25" x="593.15">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="548.25" x="605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15">之名与眼前江面、舟船和滨江环境形成自然呼应，可提炼出</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="571.25" x="557.15">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="571.25" x="569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15">江流、远行、停泊、归来</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="571.25" x="701.15">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="571.25" x="713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15 929.15">的品牌线索。从入口、大堂到客房与导视，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="594.25" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15 653.15 665.15 677.15 689.15 701.15 713.15 725.15 737.15 749.15 761.15 773.15 785.15 797.15 809.15 821.15 833.15 845.15 857.15 869.15 881.15 893.15 905.15 917.15">建立统一而克制的航旅叙事，让酒店既有地方特色，也有容易被记住和</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="617.25" x="557.15 569.15 581.15 593.15 605.15 617.15 629.15 641.15">传播的情感主题。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="72" font-family="FangSong"><tspan y="176.8" x="653.45">S</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="39.95" font-family="FangSong"><tspan y="163.95" x="689.8 709.8 729.8 749.8 769.8 789.8 809.8 829.8">teinkern</tspan></text>
+<path d="M695.1 174.4H947.39999V175H695.1Z"/>
+<text fill="#1a2e1f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="199.55" x="694.7 708.7 722.7 736.7 750.7 764.7 778.7">得天独厚的六大</tspan></text>
+<text fill="#1a2e1f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="199.55" x="792.7 806.7 820.7 834.7 848.7 862.7 876.7 890.7 904.7 918.7 932.7">核心优势做酒店一定成功</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999">ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="327.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 41.25 48.05 56 58.3 65.1 72.5 79.3 85.55">LUMINOUS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="87.85"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="90.15 96.4 103.8 106.100009 112.90001">POINT</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="118.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="120.9 130.55">核心</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="140.2 149.84999">亮点</tspan></text>
+<g mask="url(#p8_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p8_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,129 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p99_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p99_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p99_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p99_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 44.65 51.45 58.8 65.6 72.4 78.65 81.5 88.85 96.799999 99.649997 106.45 112.7 120.049999 126.85 133.1 139.90001 147.85">MARKETING STRATEGY</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="154.65 157.15 159.65">   </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="162.15 171.7 181.25 190.8">营销策略</tspan></text>
+<g mask="url(#p99_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p99_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="97.3" x="45.05 53.05">3.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="97.3" x="61.05 77.05 93.05 109.05 125.05 141.05 157.05 173.05 189.05">抖音直播与团购运营</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="114.65" x="47 61 75 89 103 117 131 145 159 173 187 201 215 229 243 257 271 285 299 313 327 341 355 369 383 397 411 425 439 453 467 481 495 509 523 537 551 565 579 593 607 621">拥有丰富达人资源库，精准匹配垂类主播、全案操盘直播，短期快速提升产品曝光与套餐销量。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="400.8" x="45.05 53.05">4.</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="400.8" x="61.05 77.05 93.05 109.05 125.05 141.05">达人探店营销</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="49.1 56.1 63.1 70.1 77.1">"100 </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="84.1 98.1 112.1 126.1 140.1">位达人探店</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="154.1 161.1">" </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="168.1 182.1 196.1 210.1 224.1 238.1 252.1 266.1 280.1 294.1 308.1 322.1 336.1 350.1 364.1 378.1">成熟打法，精选本地垂直达人，覆盖</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="392.1 399.1 406.1"> 5 </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="419.5" x="413.1 427.1 441.1 455.1 469.1 483.1 497.1 511.1 525.1 539.1 553.1 567.1 581.1 595.1 609.1 623.1 637.1 651.1 665.1 679.1 693.1 707.1 721.1 735.1 749.1">大平台一站式内容产出，快速提升品牌声量与真实口碑。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="470.15" x="69.6 83.6 97.6 111.6 125.6 139.6 153.6">达人规模与分层</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="505.25" x="51.4 65.4 79.4">精选约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="505.25" x="93.4 100.4 107.4 114.4 121.4"> 100 </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="505.25" x="128.4 142.4 156.4 170.4 184.4">位本地垂直</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="532.1" x="47.9 61.9 75.9 89.9 103.9 117.9 131.9 145.9 159.9 173.9 187.9">达人，头部达人负责开业</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="558.95" x="47.9 61.9 75.9 89.9 103.9 117.9 131.9 145.9 159.9 173.9 187.9">声量，腰部达人负责深度</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="585.8" x="51.4 65.4 79.4 93.4 107.4">种草，素人</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="585.8" x="121.4 128.4 135.4 142.4 149.4"> KOC </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="585.8" x="156.4 170.4 184.4">负责真</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="612.65" x="47.9 61.9 75.9 89.9 103.9 117.9 131.9 145.9 159.9 173.9 187.9">实好评，覆盖小红书、抖</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="639.5" x="47.9 61.9 75.9 89.9 103.9 117.9 131.9 145.9 159.9 173.9 187.9">音、携程、大众点评、视</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="666.35" x="72.4 86.4">频号</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="666.35" x="100.4 107.4 114.4"> 5 </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="666.35" x="121.4 135.4 149.4 163.4">大平台。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="471" x="553.45 567.45 581.45 595.45 609.45 623.45 637.45">一站式内容产出</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="507.65" x="548.35 562.35 576.35 590.35 604.35 618.35 632.35 646.35">统一安排达人到店</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="524.45" x="548.35 562.35 576.35 590.35 604.35 618.35 632.35 646.35">体验，产出高质量</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="541.25" x="548.35 562.35 576.35 590.35 604.35 618.35 632.35 646.35">图文与短视频内容</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="558.05" x="548.35 562.35 576.35 590.35 604.35 618.35 632.35 646.35">同步发布，点亮门</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="574.85" x="548.35 562.35 576.35 590.35 604.35 618.35 632.35 646.35">店、引导订单直接</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="591.65" x="618.35 632.35 646.35">转化。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="469.65" x="878.55 892.55 906.55 920.55">核心优势</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="508.65" x="855.8 869.8 883.8 897.8 911.8 925.8 939.8 953.8">快速提升品牌曝光</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="533.85" x="855.8 869.8 883.8 897.8 911.8 925.8 939.8 953.8">度，获得真实用户</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="559.05" x="855.8 869.8 883.8 897.8 911.8 925.8 939.8 953.8">口碑背书，精准引</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="584.25" x="855.8 869.8 883.8 897.8 911.8 925.8">流到店消费。</tspan></text>
+<g transform="matrix(.4018935,0,0,.3944027,225.96,434.88)">
+<image id="p99_image_5" width="338" height="586" xlink:href="art/8cf8ee778a8e00ac.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="201.45" x="458.9 472.9 486.9 500.9 514.9">货盘与定价</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.9" x="430.5 444.5 458.5 472.5 486.5 500.5 514.5 528.5 542.5">视频号依托微信社交</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="250" x="430.5 444.5 458.5 472.5 486.5 500.5 514.5 528.5 542.5 556.5">关系链实现内容裂变，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="265.1" x="430.5 444.5 458.5 472.5 486.5 500.5 514.5 528.5 542.5">是复购与口碑传播的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="280.2" x="430.5 444.5 458.5 472.5 486.5">长期阵地。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="202.3" x="103.4 117.4 131.4 145.4">门店自播</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="237.75" x="74.2 88.2 102.2 116.2">抖音采用</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="237.75" x="130.2 137.2"> "</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="237.75" x="144.2 158.2 172.2 186.2">短视频种</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="262.95" x="74.2">草</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="262.95" x="88.2"> </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="262.95" x="95.2 109.2 123.2 137.2">直播收口</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="262.95" x="151.2"> </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="262.95" x="158.2 172.2 186.2">本地推</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="288.15" x="74.2 88.2">放大</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="288.15" x="102.2 109.2">" </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="288.15" x="116.2 130.2 144.2 158.2 172.2 186.2">的组合策略，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="313.35" x="74.2 88.2 102.2 116.2 130.2 144.2 158.2 172.2 186.2">直接带动到店核销。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="201.45" x="830.2 844.2 858.2 872.2 886.2 900.2">达人直播合作</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="233.5" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">小红书是高客单价休</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="248.6" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">闲客群出行决策的核</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="263.7" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">心入口，通过官方账</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="278.8" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">号内容、达人笔记与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="293.9" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">搜索词布局，长期获</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="309" x="807.1 821.1 835.1 849.1 863.1 877.1 891.1 905.1 919.1">取高意向搜索流量。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="277.15">门</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="291.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="298.15">店</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="312.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="319.15">自</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="333.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="340.15">播</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="643.9"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="650.9">达</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="664.9"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="671.9">人</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="685.9"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="692.9">带</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="706.9"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="371.6" x="713.9">货</tspan></text>
+<g transform="matrix(.47844158,0,0,.45857147,239.28,131.88)">
+<image id="p99_image_6" width="308" height="476" xlink:href="art/8ea6ccc7255ccd1d.webp"/>
+</g>
+<g transform="matrix(.315,0,0,.31549786,603.96,132.12001)">
+<image id="p99_image_7" width="520" height="693" xlink:href="art/9b9280b844e58345.webp"/>
+</g>
+<g transform="matrix(.3832088,0,0,.38415975,364.92,434.64)">
+<image id="p99_image_8" width="455" height="601" xlink:href="art/0e1a75704c196e6e.webp"/>
+</g>
+<g transform="matrix(.4371859,0,0,.4375,666,434.15998)">
+<image id="p99_image_9" width="398" height="528" xlink:href="art/14989c2e660da433.webp"/>
+</g>
+</g>
+</g>
+</svg>

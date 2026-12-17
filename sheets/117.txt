@@ -1,0 +1,561 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p117_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_2">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_3">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_4">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_5">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_6">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_7">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_8">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_9">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_10">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_11">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_12">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_13">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_14">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_15">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_16">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_17">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_18">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_19">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_20">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_21">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_22">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_23">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_24">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_25">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_26">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_27">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_28">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_29">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_30">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_31">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_32">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_33">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_34">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_35">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_36">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_37">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_38">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_39">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_40">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_41">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_42">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_43">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_44">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_45">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_46">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_47">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_48">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_49">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_50">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_51">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_52">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_53">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_54">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_55">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_56">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_57">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_58">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_59">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_60">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_61">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_62">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_63">
+<path d="M51.4 0H182.45001V756H51.4Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_64">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_65">
+<path d="M182.45 0H348.3V756H182.45Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_66">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_67">
+<path d="M348.3 0H440.84999V756H348.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_68">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_69">
+<path d="M440.85 0H663.2V756H440.85Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_70">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_71">
+<path d="M663.2 0H842.30007V756H663.2Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_72">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_73">
+<path d="M842.3 0H956.55V756H842.3Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="p117_clip_74">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p117_mask_75">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p117_image_76" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p117_clip_1)">
+
+<path d="M51.36 487.08H956.64V512.76H51.36Z" fill="#f2f2f2" fill-rule="evenodd"/>
+<path d="M51.36 520.68H956.64V546.24H51.36Z" fill="#f2f2f2" fill-rule="evenodd"/>
+<path d="M51.36 487.08H53.52V512.76H51.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M51.36 520.68H53.52V546.24H51.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M51.36 249.36H182.4V287.28H51.36Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M182.4 249.36H348.36V287.28H182.4Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M348.36 249.36H440.87998V287.28H348.36Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M440.88 249.36H663.24V287.28H440.88Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M663.24 249.36H842.27999V287.28H663.24Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M842.28 249.36H956.52V287.28H842.28Z" fill="#e9e9e2" fill-rule="evenodd"/>
+<path d="M51.36 287.28H182.4V325.56H51.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M182.4 287.28H348.36V325.56H182.4Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M348.36 287.28H440.87998V325.56H348.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M440.88 287.28H663.24V325.56H440.88Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M663.24 287.28H842.27999V325.56H663.24Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M842.28 287.28H956.52V325.56H842.28Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M51.36 363.96H182.4V402.36H51.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M182.4 363.96H348.36V402.36H182.4Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M348.36 363.96H440.87998V402.36H348.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M440.88 363.96H663.24V402.36H440.88Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M663.24 363.96H842.27999V402.36H663.24Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M842.28 363.96H956.52V402.36H842.28Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M51.36 402.36H182.4V440.75999H51.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M182.4 402.36H348.36V440.75999H182.4Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M348.36 402.36H440.87998V440.75999H348.36Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M440.88 402.36H663.24V440.75999H440.88Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M663.24 402.36H842.27999V440.75999H663.24Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M842.28 402.36H956.52V440.75999H842.28Z" fill="#fafaf8" fill-rule="evenodd"/>
+<path d="M51.36 325.56H182.4V363.96H51.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M182.4 325.56H348.36V363.96H182.4Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M348.36 325.56H440.87998V363.96H348.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M440.88 325.56H663.24V363.96H440.88Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M663.24 325.56H842.27999V363.96H663.24Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M842.28 325.56H956.52V363.96H842.28Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M51.36 440.76H182.4V479.16H51.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M182.4 440.76H348.36V479.16H182.4Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M348.36 440.76H440.87998V479.16H348.36Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M440.88 440.76H663.24V479.16H440.88Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M663.24 440.76H842.27999V479.16H663.24Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M842.28 440.76H956.52V479.16H842.28Z" fill="#b48b34" fill-rule="evenodd"/>
+<path d="M51.4 286.95H956.55007V287.55003H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+<path d="M51.4 325.3H956.55007V325.9H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+<path d="M51.4 363.65H956.55007V364.25H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+<path d="M51.4 402.05H956.55007V402.65H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+<path d="M51.4 440.4H956.55007V441H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+<path d="M51.4 478.8H956.55007V479.4H51.4Z" fill="#d8d8d0" fill-opacity=".6"/>
+</g>
+<g clip-path="url(#p117_clip_2)">
+<g clip-path="url(#p117_clip_3)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="59.45 71.8 84.15 96.5">经营情景</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="59.45 71.8 84.15 96.5">经营情景</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_4)">
+<g clip-path="url(#p117_clip_5)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="190.5 196.7 202.9">ADR</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="190.5 196.7 202.9">ADR</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="209.1 221.45001">（元</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="209.1 221.45001">（元</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="233.8">/</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="233.8">/</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="240 252.35">晚）</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="240 252.35">晚）</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_6)">
+<g clip-path="url(#p117_clip_7)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="356.35 368.7 381.05003">入住率</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="356.35 368.7 381.05003">入住率</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_8)">
+<g clip-path="url(#p117_clip_9)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="448.9 461.25 473.6 485.95 498.30003 510.65003 523 535.35 547.69998">年客房收入（万元）</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="448.9 461.25 473.6 485.95 498.30003 510.65003 523 535.35 547.69998">年客房收入（万元）</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_10)">
+<g clip-path="url(#p117_clip_11)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="671.25 683.6 695.94998 708.2999 720.6499 732.9999 745.34988">年现金（万元）</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="671.25 683.6 695.94998 708.2999 720.6499 732.9999 745.34988">年现金（万元）</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_12)">
+<g clip-path="url(#p117_clip_13)">
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="850.35 862.69998 875.0499 887.3999">静态回收</tspan></text>
+<text fill="#10100e" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="272.55" x="850.35 862.69998 875.0499 887.3999">静态回收</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_14)">
+<g clip-path="url(#p117_clip_15)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="59.45 71.8">谨慎</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="59.45 71.8">谨慎</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_16)">
+<g clip-path="url(#p117_clip_17)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="190.5 196.65 202.79999 208.94998 215.09998 221.24997">428.85</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_18)">
+<g clip-path="url(#p117_clip_19)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="356.35 362.5 368.65">75%</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_20)">
+<g clip-path="url(#p117_clip_21)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="448.9 455.05 461.19999 467.34999 473.49998">602.1</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_22)">
+<g clip-path="url(#p117_clip_23)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="671.25 677.4 683.55007 689.7001 695.8501">309.4</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_24)">
+<g clip-path="url(#p117_clip_25)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="850.35 856.5 862.65 868.80007 874.9501">7.05 </tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="310.65" x="881.1">年</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_26)">
+<g clip-path="url(#p117_clip_27)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="59.45 71.8">基准</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="59.45 71.8">基准</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_28)">
+<g clip-path="url(#p117_clip_29)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="190.5 196.65 202.79999 208.94998 215.09998 221.24997">428.85</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_30)">
+<g clip-path="url(#p117_clip_31)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="356.35 362.5 368.65">85%</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_32)">
+<g clip-path="url(#p117_clip_33)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="448.9 455.05 461.19999 467.34999 473.49998">682.4</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_34)">
+<g clip-path="url(#p117_clip_35)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="671.25 677.4 683.55007 689.7001 695.8501">363.2</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_36)">
+<g clip-path="url(#p117_clip_37)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="850.35 856.5 862.65 868.80007 874.9501">6.00 </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="349" x="881.1">年</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_38)">
+<g clip-path="url(#p117_clip_39)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="59.45 71.8 84.15 96.5">入住改善</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="59.45 71.8 84.15 96.5">入住改善</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_40)">
+<g clip-path="url(#p117_clip_41)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="190.5 196.65 202.79999 208.94998 215.09998 221.24997">428.85</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_42)">
+<g clip-path="url(#p117_clip_43)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="356.35 362.5 368.65">95%</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_44)">
+<g clip-path="url(#p117_clip_45)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="448.9 455.05 461.19999 467.34999 473.49998">762.7</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_46)">
+<g clip-path="url(#p117_clip_47)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="671.25 677.4 683.55007 689.7001 695.8501">417.0</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_48)">
+<g clip-path="url(#p117_clip_49)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="850.35 856.5 862.65 868.80007 874.9501">5.23 </tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="387.35" x="881.1">年</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_50)">
+<g clip-path="url(#p117_clip_51)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="59.45 71.8 84.15 96.5">提价情景</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="59.45 71.8 84.15 96.5">提价情景</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_52)">
+<g clip-path="url(#p117_clip_53)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="190.5 196.65 202.79999 208.94998 215.09998 221.24997">500.00</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_54)">
+<g clip-path="url(#p117_clip_55)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="356.35 362.5 368.65">85%</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_56)">
+<g clip-path="url(#p117_clip_57)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="448.9 455.05 461.19999 467.34999 473.49998">795.6</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_58)">
+<g clip-path="url(#p117_clip_59)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="671.25">4</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="677.4 683.55007">87</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="689.7 695.85006">.7</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="702">3</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_60)">
+<g clip-path="url(#p117_clip_61)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="850.35 856.5">4.</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="862.65 868.80007">47</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="874.95"> </tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="425.75" x="881.1">年</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_62)">
+<g clip-path="url(#p117_clip_63)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="59.45 65.65">5 </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="59.45 65.65">5 </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="71.85 84.2 96.549999 108.899997">年达标线</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="71.85 84.2 96.549999 108.899997">年达标线</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_64)">
+<g clip-path="url(#p117_clip_65)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="190.5 196.65 202.79999 208.94998 215.09998 221.24997">477.01</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_66)">
+<g clip-path="url(#p117_clip_67)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="356.35 362.5 368.65">85%</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_68)">
+<g clip-path="url(#p117_clip_69)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="448.9 455.05 461.19999 467.34999 473.49998">759.0</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_70)">
+<g clip-path="url(#p117_clip_71)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="671.25 677.4 683.55007 689.7001 695.8501">436.0</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_72)">
+<g clip-path="url(#p117_clip_73)">
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="850.35 856.5 862.65 868.80007 874.9501">5.00 </tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12.35" font-family="SimSun"><tspan y="464.1" x="881.1">年</tspan></text>
+</g>
+</g>
+<g clip-path="url(#p117_clip_74)">
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="39.7" font-family="SimSun"><tspan y="199.813" x="51.406 89.006 126.606 164.20601 201.80602 239.40602 277.006 314.60603 352.20603">五年回收的经营门槛</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="39.7" font-family="SimSun"><tspan y="199.813" x="51.406 89.006 126.606 164.20601 201.80602 239.40602 277.006 314.60603 352.20603">五年回收的经营门槛</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="234.072" x="51.406 58.705999 66.006">52 </tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="234.072" x="73.306 87.906 102.506 117.105998 131.706 146.306 160.906 175.50601 190.10602 204.70603 219.30603">间房、既定费用口径下，</tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="234.072" x="233.906 241.20601">5 </tspan></text>
+<text fill="#50504b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.650001" font-family="SimSun"><tspan y="234.072" x="248.506 263.106 277.706 292.306 306.906 321.506 336.10603 350.70603 365.30604 379.90605 394.50605 409.10606 423.70606 438.30607 452.90608 467.50608 482.10609">年回收由成交房价和入住率共同决定。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="62.573 73.923007 85.273 96.623 107.973 119.323 130.673 142.02301 153.37302 164.72303">按入住率反推最低整数</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="62.573 73.923007 85.273 96.623 107.973 119.323 130.673 142.02301 153.37302 164.72303">按入住率反推最低整数</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="176.073 181.773 187.47299 193.17299"> ADR</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="176.073 181.773 187.47299 193.17299"> ADR</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="249.047 254.69699 260.347 265.99699">85% </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="271.647 282.947">对应</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="294.247 299.897 305.547 311.197 316.847"> 478 </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="322.497 333.797">元　</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="345.097 350.74699"> /</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="356.397">　</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="367.697 373.347 378.99699 384.64698 390.29698"> 90% </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="395.947 407.24699">对应</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="418.547 424.197 429.847 435.49699 441.14698"> 458 </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="446.797 458.097">元　</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="469.397 475.047"> /</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="480.697">　</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="491.997 497.647 503.297 508.947 514.597"> 95% </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="520.247 531.547">对应</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="542.847 548.497 554.14706 559.79708 565.4471"> 441 </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="503.804" x="571.097">元</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="62.573">若</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="62.573">若</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="73.923 85.272998 96.62299 107.97299">按照预期</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="73.923 85.272998 96.62299 107.97299">按照预期</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="119.323 125.022998 130.72299">500</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="119.323 125.022998 130.72299">500</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="136.423 147.77301">均价</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="136.423 147.77301">均价</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="159.123 170.473 181.82302 193.17302">经营水平</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="537.382" x="159.123 170.473 181.82302 193.17302">经营水平</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="538.032" x="249.047 254.69699">5 </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="538.032" x="260.347 271.64698 282.94697 294.24696 305.54695 316.84693 328.1469 339.4469 350.7469">年累计净经营现金约</tspan></text>
+<text fill="#ff0000" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="538.032" x="362.047"> </tspan></text>
+<text fill="#ff0000" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="538.032" x="362.047"> </tspan></text>
+<text fill="#ff0000" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="538.032" x="368.097 374.14698 380.19697 386.24696 392.29695 398.34693">2438.6</tspan></text>
+<text fill="#ff0000" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="538.032" x="368.097 374.14698 380.19697 386.24696 392.29695 398.34693">2438.6</tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="538.032" x="404.397"> </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="538.032" x="404.397"> </tspan></text>
+<text fill="#172744" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="11.3" font-family="SimSun"><tspan y="538.032" x="410.097 421.39698 432.69697">万元。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">投资模型</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="186.7 188.9 191.65"> · </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="193.85 203.40001">二期</tspan></text>
+<g mask="url(#p117_mask_75)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p117_image_77" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

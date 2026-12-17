@@ -1,0 +1,85 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p50_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p50_mask_2">
+<g transform="matrix(.2696594,0,0,.2689286,352.08,148.55997)">
+<image id="p50_image_3" width="2290" height="1792" xlink:href="art/235ef219d4129c9e.webp"/>
+</g>
+</mask>
+<mask id="p50_mask_5">
+<g transform="matrix(.031164527,0,0,.031152649,59.88,480)">
+<image id="p50_image_6" width="7239" height="3852" xlink:href="art/8e95999dc292d1af.webp"/>
+</g>
+</mask>
+<mask id="p50_mask_10">
+<g transform="matrix(.1114108,0,0,.11106382,457.2,702)">
+<image id="p50_image_11" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p50_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="241.007" x="53.995 85.145 116.295 147.44499 178.59499">基础大床房</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.9" font-family="SimSun"><tspan y="241.007" x="53.995 85.145 116.295 147.44499 178.59499">基础大床房</tspan></text>
+<g mask="url(#p50_mask_2)">
+<g transform="matrix(.2696594,0,0,.2689286,352.08,148.55997)">
+<image id="p50_image_4" width="2290" height="1792" xlink:href="art/9213570d59da3edc.webp"/>
+</g>
+</g>
+<path d="M970.6 146.56 970.795 146.579 970.983 146.636 971.156 146.729 971.307 146.853 971.431 147.004 971.524 147.177 971.581 147.365 971.6 147.56V631.48L971.581 631.675 971.524 631.863 971.431 632.036 971.307 632.187 971.156 632.311 970.983 632.404 970.795 632.461 970.6 632.48H351.08L350.885 632.461 350.697 632.404 350.524 632.311 350.373 632.187 350.249 632.036 350.156 631.863 350.099 631.675 350.08 631.48V147.56L350.099 147.365 350.156 147.177 350.249 147.004 350.373 146.853 350.524 146.729 350.697 146.636 350.885 146.579 351.08 146.56H970.6ZM351.08 148.56 352.08 147.56V631.48L351.08 630.48H970.6L969.6 631.48V147.56L970.6 148.56H351.08" fill="#808080"/>
+<g mask="url(#p50_mask_5)">
+<g transform="matrix(.031164527,0,0,.031152649,59.88,480)">
+<image id="p50_image_7" width="7239" height="3852" xlink:href="art/fb4bad4662dc7609.webp"/>
+</g>
+</g>
+<path d="M233.981 538.764 234.135 538.788 234.275 538.859 234.385 538.97 234.456 539.109 234.481 539.264V597.252L234.456 597.406 234.385 597.546 234.275 597.656 234.135 597.727 233.981 597.752H164.635L164.48 597.727 164.341 597.656 164.23 597.546 164.159 597.406 164.135 597.252V539.264L164.159 539.109 164.23 538.97 164.341 538.859 164.48 538.788 164.635 538.764H233.981ZM164.635 539.764 165.135 539.264V597.252L164.635 596.752H233.981L233.481 597.252V539.264L233.981 539.764H164.635" fill="#808080"/>
+<path d="M165.644 539.53 352.529 147.465 351.626 147.035 164.741 539.099 165.644 539.53" fill="#808080"/>
+<path d="M164.313 597.824 352.162 630.04 351.993 631.025 164.144 598.81 164.313 597.824" fill="#808080"/>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="266.478" x="53.995 62.095">34</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="266.478" x="53.995 62.095">34</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="266.478" x="70.195">㎡</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="266.478" x="70.195">㎡</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="292.215" x="53.995 60.545 67.095 73.645008 80.19501 86.74501 93.29501 99.84502 106.39502 112.94502 119.495029">2000x2000mm</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="292.215" x="126.045 139.145 152.24501">大床，</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="292.215" x="165.345 178.445 191.54502 204.64502 217.74503 230.84503">三分离卫浴，</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="307.915" x="53.995 60.545 67.095 73.645008 80.19501 86.74501 93.29501 99.84502 106.39502 112.94502">1500x700mm</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="307.915" x="119.495 132.595 145.695 158.79502 171.89502 184.99503">书桌满足办公</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="307.915" x="198.095 211.195 224.29502">需求。</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="339.315" x="53.995 67.095 80.195 93.295 106.395 119.494998 132.595 145.695 158.79502">适合商旅出行、商务</tspan></text>
+<text fill="#0a0a0a" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="13.1" font-family="SimSun"><tspan y="339.315" x="171.895 184.99501 198.09502">协作。</tspan></text>
+<g transform="matrix(.3026698,0,0,.30125956,493.56,239.99997)">
+<image id="p50_image_8" width="1281" height="1048" xlink:href="art/4fe2f3503777c50a.webp"/>
+</g>
+<path d="M881.905 238.75 882.067 238.771 882.217 238.834 882.347 238.933 882.446 239.062 882.509 239.213 882.53 239.375V556.345L882.509 556.507 882.446 556.657 882.347 556.787 882.217 556.886 882.067 556.949 881.905 556.97H492.935L492.773 556.949 492.622 556.886 492.493 556.787 492.394 556.657 492.331 556.507 492.31 556.345V239.375L492.331 239.213 492.394 239.062 492.493 238.933 492.622 238.834 492.773 238.771 492.935 238.75H881.905ZM492.935 240 493.56 239.375V556.345L492.935 555.72H881.905L881.28 556.345V239.375L881.905 240H492.935"/>
+<g transform="matrix(.23733925,0,0,.23725191,54,141.84)">
+<image id="p50_image_9" width="451" height="262" xlink:href="art/116854c1f46f40fa.webp"/>
+</g>
+<g mask="url(#p50_mask_10)">
+<g transform="matrix(.1114108,0,0,.11106382,457.2,702)">
+<image id="p50_image_12" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="145.55 162.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="178.65 195.2">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="38.8 45.399999 51.999998 58.599996 61.249998 68.399997 71.049999 77.649997 80.299999 87.45 95.2 97.85 105 112.75 120.5 128.8 131.45 137.5 142.95 150.7 158.45 165.59999 168.24999 173.69998 180.29999 186.9 194.65 201.79999">BASIC KING ROOM FLOOR LAYOUT</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="207.85"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="210.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="212.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="214.9 224.45 234 243.55 253.1 262.65 272.19999 281.74998 291.29997">基础大床房平面布局</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

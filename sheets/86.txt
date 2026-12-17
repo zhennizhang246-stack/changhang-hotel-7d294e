@@ -1,0 +1,64 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p86_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p86_mask_6">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p86_image_7" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p86_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="18" font-family="FangSong"><tspan y="222.15" x="33.05 51.05 69.05 87.05 105.05 123.05 141.05 159.05 177.05">精工标识的语言塑造</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.35" x="34 48 62 76 90 104 118 132 146 160 174 188 202 216 230 244 258 272 286 300 314 328 342 356 370 384 398 412 426 440 454 468 482 496 510 524 538 552 566 580 594 608 622 636 650 664">品牌标识、地面刻字、空间导视与墙面定制铭牌，以金属精工细节呼应建筑肌理，建立统一的视觉语言。</tspan></text>
+<g transform="matrix(.26213334,0,0,.2769,31.68,253.56003)">
+<image id="p86_image_2" width="900" height="1200" xlink:href="art/01096bb4810a6245.webp"/>
+</g>
+<path d="M267.975 252.81 268.091 252.828 268.195 252.882 268.278 252.965 268.332 253.069 268.35 253.185V586.215L268.332 586.331 268.278 586.435 268.195 586.518 268.091 586.572 267.975 586.59H31.305L31.189 586.572 31.085 586.518 31.002 586.435 30.948 586.331 30.93 586.215V253.185L30.948 253.069 31.002 252.965 31.085 252.882 31.189 252.828 31.305 252.81H267.975ZM31.305 253.56 31.68 253.185V586.215L31.305 585.84H267.975L267.6 586.215V253.185L267.975 253.56H31.305" fill="#ffffff"/>
+<g transform="matrix(.5254667,0,0,.5547245,267.6,253.68003)">
+<image id="p86_image_3" width="900" height="599" xlink:href="art/4e49187d0c1952c2.webp"/>
+</g>
+<path d="M740.895 252.93 741.011 252.948 741.115 253.002 741.198 253.085 741.252 253.189 741.27 253.305V586.335L741.252 586.451 741.198 586.555 741.115 586.638 741.011 586.692 740.895 586.71H267.225L267.109 586.692 267.005 586.638 266.922 586.555 266.868 586.451 266.85 586.335V253.305L266.868 253.189 266.922 253.085 267.005 253.002 267.109 252.948 267.225 252.93H740.895ZM267.225 253.68 267.6 253.305V586.335L267.225 585.96H740.895L740.52 586.335V253.305L740.895 253.68H267.225" fill="#ffffff"/>
+<g transform="matrix(.26213334,0,0,.277,740.4,253.56003)">
+<image id="p86_image_4" width="900" height="1200" xlink:href="art/a29571e2a0dc8a4b.webp"/>
+</g>
+<path d="M976.695 252.81 976.811 252.828 976.915 252.882 976.998 252.965 977.052 253.069 977.07 253.185V586.335L977.052 586.451 976.998 586.555 976.915 586.638 976.811 586.692 976.695 586.71H740.025L739.909 586.692 739.805 586.638 739.722 586.555 739.668 586.451 739.65 586.335V253.185L739.668 253.069 739.722 252.965 739.805 252.882 739.909 252.828 740.025 252.81H976.695ZM740.025 253.56 740.4 253.185V586.335L740.025 585.96H976.695L976.32 586.335V253.185L976.695 253.56H740.025" fill="#ffffff"/>
+<g transform="matrix(.1324,0,0,.1375,31.68,253.56)">
+<image id="p86_image_5" width="900" height="1200" xlink:href="art/f4674dac323529b8.webp"/>
+</g>
+<path d="M151.215 252.81 151.331 252.828 151.435 252.882 151.518 252.965 151.572 253.069 151.59 253.185V418.935L151.572 419.051 151.518 419.155 151.435 419.238 151.331 419.292 151.215 419.31H31.305L31.189 419.292 31.085 419.238 31.002 419.155 30.948 419.051 30.93 418.935V253.185L30.948 253.069 31.002 252.965 31.085 252.882 31.189 252.828 31.305 252.81H151.215ZM31.305 253.56 31.68 253.185V418.935L31.305 418.56H151.215L150.84 418.935V253.185L151.215 253.56H31.305" fill="#ffffff"/>
+<path d="M31.68 386.4H134.16V418.56H31.68Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="400.157" x="38.85 43.35 47.85 52.35 56.85 61.35 65.85 70.35 74.85 79.35 83.85 88.35 92.85 97.35">Brand Identity</tspan></text>
+<path d="M267.6 552.6H370.08003V584.75997H267.6Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="566.357" x="274.75 279.25 283.75 288.25 292.75 297.25 301.75 306.25 310.75 315.25 319.75 324.25 328.75 333.25 337.75 342.25">Ground engraving</tspan></text>
+<path d="M588.48 550.92H690.95999V583.07998H588.48Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="564.72" x="595.65 600.15 604.65 609.15 613.65 618.15 622.65 627.15 631.65 636.15 640.65 645.15 649.65 654.15 658.65 663.15">Spatial Guidance</tspan></text>
+<path d="M873.84 552.72H976.32V584.87997H873.84Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="566.463" x="888.15 892.65 897.15 901.65 906.15 910.65 915.15 919.65 924.15 928.65 933.15 937.65 942.15 946.65 951.15 955.65 960.15 964.65">Wall customization</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="62.45" x="36.15 38.800004 45.950006 52.550004 59.700006 65.75001 68.40001 74.45001 77.10001 84.250019 90.85001 96.90002 99.55002 107.30002 114.45002 117.10002 123.70002 130.30002 136.90003 144.05002 146.70001 153.30002 158.75002 161.40001 168.00002 174.60002 181.75002 187.80002 190.45001 198.20001 205.35 208 210.65">IDENTIFICATION SPECIAL SECTION   </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="213.3 223.3">标识</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="233.3">专</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="62.45" x="243.5">篇</tspan></text>
+<g mask="url(#p86_mask_6)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p86_image_8" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+</g>
+</g>
+</svg>

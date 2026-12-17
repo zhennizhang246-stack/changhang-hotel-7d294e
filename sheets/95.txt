@@ -1,0 +1,111 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p95_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p95_mask_2">
+<g transform="matrix(.38906057,0,0,.3892847,728.04,283.44)">
+<image id="p95_image_3" width="479" height="713" xlink:href="art/d422660b09352f7e.webp"/>
+</g>
+</mask>
+<mask id="p95_mask_5">
+<g transform="matrix(.38925619,0,0,.38898877,420,283.44004)">
+<image id="p95_image_6" width="484" height="712" xlink:href="art/9990cdfb4cd43545.webp"/>
+</g>
+</mask>
+<mask id="p95_mask_8">
+<g transform="matrix(.39069183,0,0,.3905485,114,283.32)">
+<image id="p95_image_9" width="477" height="711" xlink:href="art/09fd97407a2a3b60.webp"/>
+</g>
+</mask>
+<mask id="p95_mask_11">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p95_image_12" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p95_clip_1)">
+
+<path d="M411.6 126.6H604.44V151.8H411.6Z" fill-rule="evenodd"/>
+<g mask="url(#p95_mask_2)">
+<g transform="matrix(.38906057,0,0,.3892847,728.04,283.44)">
+<image id="p95_image_4" width="479" height="713" xlink:href="art/93be4435ab845802.webp"/>
+</g>
+</g>
+<g mask="url(#p95_mask_5)">
+<g transform="matrix(.38925619,0,0,.38898877,420,283.44004)">
+<image id="p95_image_7" width="484" height="712" xlink:href="art/a46e4419523515f7.webp"/>
+</g>
+</g>
+<g mask="url(#p95_mask_8)">
+<g transform="matrix(.39069183,0,0,.3905485,114,283.32)">
+<image id="p95_image_10" width="477" height="711" xlink:href="art/49f2d142898c4514.webp"/>
+</g>
+</g>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="144.35" x="418.1 432.1 446.1 460.1 474.1 488.1 502.1 516.1 530.1">高端精品酒店口碑的</tspan></text>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="144.35" x="544.1 558.1 572.1 586.1">三个关键</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="181.25" x="235.7 249.7 263.7 277.7 291.7 305.7 319.7 333.7 347.7 361.7 375.7 389.7 403.7 417.7 431.7 445.7 459.7 473.7 487.7 501.7 515.7 529.7 543.7 557.7 571.7 585.7 599.7 613.7 627.7 641.7 655.7 669.7 683.7 697.7 711.7 725.7 739.7 753.7 767.7 781.7">一期营业与二期施工并行时，住客从抵达、穿行到入睡，都需要连贯、安静且安全的体验。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="208.1" x="228.7 242.7 256.7 270.7 284.7 298.7 312.7 326.7 340.7 354.7 368.7 382.7 396.7 410.7 424.7 438.7 452.7 466.7 480.7 494.7 508.7 522.7 536.7 550.7 564.7 578.7 592.7 606.7 620.7 634.7 648.7 662.7 676.7 690.7 704.7 718.7 732.7 746.7 760.7 774.7 788.7">通过动线隔离、视觉隐藏、声环境管控与安全边界，将施工对住客的干扰控制在运营区之外。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.95" x="375.7 389.7 403.7 417.7">重点处理</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.95" x="431.7 438.7 445.7">107</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.95" x="452.7 466.7 480.7">号楼与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.95" x="494.7 501.7 508.7">101</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="234.95" x="515.7 529.7 543.7 557.7 571.7 585.7 599.7 613.7 627.7 641.7">号楼之间的过渡空间。</tspan></text>
+<path d="M72.8 255.45H74.8V253.45H72.8V255.45ZM80.8 255.45H82.8V253.45H80.8V255.45ZM88.8 255.45H90.8V253.45H88.8V255.45ZM96.8 255.45H98.8V253.45H96.8V255.45ZM104.8 255.45H106.8V253.45H104.8V255.45ZM112.8 255.45H114.8V253.45H112.8V255.45ZM120.8 255.45H122.8V253.45H120.8V255.45ZM128.8 255.45H130.8V253.45H128.8V255.45ZM136.8 255.45H138.8V253.45H136.8V255.45ZM144.8 255.45H146.8V253.45H144.8V255.45ZM152.8 255.45H154.8V253.45H152.8V255.45ZM160.8 255.45H162.8V253.45H160.8V255.45ZM168.8 255.45H170.8V253.45H168.8V255.45ZM176.8 255.45H178.8V253.45H176.8V255.45ZM184.8 255.45H186.8V253.45H184.8V255.45ZM192.8 255.45H194.8V253.45H192.8V255.45ZM200.8 255.45H202.8V253.45H200.8V255.45ZM208.8 255.45H210.8V253.45H208.8V255.45ZM216.8 255.45H218.8V253.45H216.8V255.45ZM224.8 255.45H226.8V253.45H224.8V255.45ZM232.8 255.45H234.8V253.45H232.8V255.45ZM240.8 255.45H242.8V253.45H240.8V255.45ZM248.8 255.45H250.8V253.45H248.8V255.45ZM256.8 255.45H258.8V253.45H256.8V255.45ZM264.8 255.45H266.8V253.45H264.8V255.45ZM272.8 255.45H274.8V253.45H272.8V255.45ZM280.8 255.45H282.8V253.45H280.8V255.45ZM288.8 255.45H290.8V253.45H288.8V255.45ZM296.8 255.45H298.8V253.45H296.8V255.45ZM304.8 255.45H306.8V253.45H304.8V255.45ZM312.8 255.45H314.8V253.45H312.8V255.45ZM320.8 255.45H322.8V253.45H320.8V255.45ZM328.8 255.45H330.8V253.45H328.8V255.45ZM336.8 255.45H338.8V253.45H336.8V255.45ZM344.8 255.45H346.8V253.45H344.8V255.45ZM352.8 255.45H354.8V253.45H352.8V255.45ZM360.8 255.45H362.8V253.45H360.8V255.45ZM368.8 255.45H370.8V253.45H368.8V255.45ZM376.8 255.45H378.8V253.45H376.8V255.45ZM384.8 255.45H386.8V253.45H384.8V255.45ZM392.8 255.45H394.8V253.45H392.8V255.45ZM400.8 255.45H402.8V253.45H400.8V255.45ZM408.8 255.45H410.8V253.45H408.8V255.45ZM416.8 255.45H418.8V253.45H416.8V255.45ZM424.8 255.45H426.8V253.45H424.8V255.45ZM432.8 255.45H434.8V253.45H432.8V255.45ZM440.8 255.45H442.8V253.45H440.8V255.45ZM448.8 255.45H450.8V253.45H448.8V255.45ZM456.8 255.45H458.8V253.45H456.8V255.45ZM464.8 255.45H466.8V253.45H464.8V255.45ZM472.8 255.45H474.8V253.45H472.8V255.45ZM480.8 255.45H482.8V253.45H480.8V255.45ZM488.8 255.45H490.8V253.45H488.8V255.45ZM496.8 255.45H498.8V253.45H496.8V255.45ZM504.8 255.45H506.8V253.45H504.8V255.45ZM512.8 255.45H514.8V253.45H512.8V255.45ZM520.8 255.45H522.8V253.45H520.8V255.45ZM528.8 255.45H530.8V253.45H528.8V255.45ZM536.8 255.45H538.8V253.45H536.8V255.45ZM544.8 255.45H546.8V253.45H544.8V255.45ZM552.8 255.45H554.8V253.45H552.8V255.45ZM560.8 255.45H562.8V253.45H560.8V255.45ZM568.8 255.45H570.8V253.45H568.8V255.45ZM576.8 255.45H578.8V253.45H576.8V255.45ZM584.8 255.45H586.8V253.45H584.8V255.45ZM592.8 255.45H594.8V253.45H592.8V255.45ZM600.8 255.45H602.8V253.45H600.8V255.45ZM608.8 255.45H610.8V253.45H608.8V255.45ZM616.8 255.45H618.8V253.45H616.8V255.45ZM624.8 255.45H626.8V253.45H624.8V255.45ZM632.8 255.45H634.8V253.45H632.8V255.45ZM640.8 255.45H642.8V253.45H640.8V255.45ZM648.8 255.45H650.8V253.45H648.8V255.45ZM656.8 255.45H658.8V253.45H656.8V255.45ZM664.8 255.45H666.8V253.45H664.8V255.45ZM672.8 255.45H674.8V253.45H672.8V255.45ZM680.8 255.45H682.8V253.45H680.8V255.45ZM688.8 255.45H690.8V253.45H688.8V255.45ZM696.8 255.45H698.8V253.45H696.8V255.45ZM704.8 255.45H706.8V253.45H704.8V255.45ZM712.8 255.45H714.8V253.45H712.8V255.45ZM720.8 255.45H722.8V253.45H720.8V255.45ZM728.8 255.45H730.8V253.45H728.8V255.45ZM736.8 255.45H738.8V253.45H736.8V255.45ZM744.8 255.45H746.8V253.45H744.8V255.45ZM752.8 255.45H754.8V253.45H752.8V255.45ZM760.8 255.45H762.8V253.45H760.8V255.45ZM768.8 255.45H770.8V253.45H768.8V255.45ZM776.8 255.45H778.8V253.45H776.8V255.45ZM784.8 255.45H786.8V253.45H784.8V255.45ZM792.8 255.45H794.8V253.45H792.8V255.45ZM800.8 255.45H802.8V253.45H800.8V255.45ZM808.8 255.45H810.8V253.45H808.8V255.45ZM816.8 255.45H818.8V253.45H816.8V255.45ZM824.8 255.45H826.8V253.45H824.8V255.45ZM832.8 255.45H834.8V253.45H832.8V255.45ZM840.8 255.45H842.8V253.45H840.8V255.45ZM848.8 255.45H850.8V253.45H848.8V255.45ZM856.8 255.45H858.8V253.45H856.8V255.45ZM864.8 255.45H866.8V253.45H864.8V255.45ZM872.8 255.45H874.8V253.45H872.8V255.45ZM880.8 255.45H882.8V253.45H880.8V255.45ZM888.8 255.45H890.8V253.45H888.8V255.45ZM896.8 255.45H898.8V253.45H896.8V255.45ZM904.8 255.45H906.8V253.45H904.8V255.45ZM912.8 255.45H914.8V253.45H912.8V255.45ZM920.8 255.45H922.8V253.45H920.8V255.45ZM928.8 255.45H930.8V253.45H928.8V255.45ZM936.8 255.45H938.8V253.45H936.8V255.45ZM944.8 255.45H946.8V253.45H944.8V255.45ZM952.8 255.45H954.8V253.45H952.8V255.45"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="582.35" x="128.2 140.2 152.2 164.2 176.2 188.2 200.2 212.2 224.2 236.2 248.2 260.2 272.2">看得见的边界与听不见的施工</tspan></text>
+<path d="M668.175 415.946V428.869H645.4V415.946H668.175" fill-rule="evenodd"/>
+<path d="M690.95 422.427 668.175 435.35V409.503L690.95 422.427" fill-rule="evenodd"/>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="604.65" x="115.2 125.2 135.2 145.2 155.2 165.2 175.2 185.2 195.2 205.2 215.2 225.2 235.2 245.2 255.2 265.2">侧巷物理硬隔断，动线与视觉切断在</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="604.65" x="275.2 280.2 285.2">107</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="604.65" x="290.2">号</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="620.4" x="115.2 125.2">楼与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="620.4" x="135.2 140.2 145.2">101</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="620.4" x="150.2 160.2 170.2 180.2 190.2 200.2 210.2 220.2 230.2 240.2 250.2 260.2 270.2 280.2 290.2">号楼之间的过渡侧巷，搭建美观、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="636.15" x="115.2 125.2 135.2 145.2 155.2 165.2 175.2 185.2 195.2 205.2 215.2 225.2 235.2 245.2 255.2 265.2 275.2 285.2">符合项目美学风格的封闭式临时景墙或高</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="651.9" x="115.2 125.2 135.2 145.2 155.2 165.2 175.2 185.2">档隔音施工围挡。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="114.2" x="385.6 390.6 395.6 400.6 405.6 410.6 415.6 420.6 425.6 430.6 435.6 440.6 445.6 450.6 455.6 460.6 465.6 470.6 475.6 480.6 485.6 490.6 495.6 500.6 505.6 510.6 515.6 520.6 525.6 530.6 535.6 540.6 545.6 550.6 555.6 560.6 565.6 570.6 575.6 580.6 585.6 590.6 595.6 600.6 605.6 610.6 615.6 620.6 625.6">What Earns a Luxury Boutique Hotel Its Reputation</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">品牌策略</tspan></text>
+<g mask="url(#p95_mask_11)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p95_image_13" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<path d="M360.175 414.446V427.369H337.4V414.446H360.175" fill-rule="evenodd"/>
+<path d="M382.95 420.927 360.175 433.85V408.003L382.95 420.927" fill-rule="evenodd"/>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="582.1" x="446.2 458.2 470.2 482.2 494.2 506.2 518.2">守住高端酒店的</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="582.1" x="530.2"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="582.1" x="536.2 548.2 560.2 572.2">静谧无声</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.6" x="425.6 435.6 445.6 455.6 465.6">双层隔音与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.6" x="475.6">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.6" x="485.6 495.6 505.6">白噪音</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.6" x="515.6">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.6" x="525.6 535.6 545.6 555.6 565.6 575.6 585.6 595.6">主动防御体系。采</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="616.75" x="425.6 435.6 445.6 455.6 465.6 475.6 485.6 495.6 505.6 515.6 525.6 535.6 545.6 555.6 565.6 575.6 585.6 595.6">用加厚双层中空隔音玻璃；在一期公共区</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="630.9" x="425.6 435.6 445.6 455.6 465.6 475.6 485.6 495.6 505.6 515.6 525.6 535.6 545.6 555.6 565.6 575.6 585.6 595.6">域及客房内部引入环境白噪音系统，从物</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="645.05" x="425.6 435.6 445.6 455.6 465.6 475.6 485.6 495.6 505.6 515.6 525.6 535.6 545.6 555.6 565.6 575.6 585.6 595.6">理和心理双重维度对冲施工可能带来的低</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="659.2" x="425.6 435.6 445.6 455.6 465.6 475.6">频噪音影响。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="580.2" x="764.2 776.2 788.2 800.2 812.2 824.2 836.2 848.2 860.2">消防与治安独立闭环</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="602.9" x="731.6 741.6 751.6 761.6 771.6 781.6 791.6 801.6 811.6 821.6 831.6 841.6 851.6 861.6 871.6 881.6 891.6 901.6 911.6">消防控制室、独立配电间、安防监控系统在</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="617.3" x="731.6 741.6 751.6 761.6 771.6 781.6 791.6 801.6 811.6 821.6 831.6 841.6 851.6 861.6 871.6 881.6 891.6 901.6 911.6">开业前独立验收并完全投入使用。二期清退</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="631.7" x="731.6 741.6 751.6 761.6 771.6 781.6 791.6 801.6 811.6 821.6 831.6 841.6 851.6 861.6 871.6 881.6 891.6 901.6 911.6">区域的电源、水源与一期实现物理阀门切断</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="646.1" x="731.6 741.6 751.6 761.6 771.6 781.6 791.6 801.6 811.6 821.6 831.6 841.6 851.6 861.6 871.6 881.6 891.6 901.6 911.6">与独立计量，确保一期的日常营业用电、用</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="660.5" x="731.6 741.6 751.6 761.6 771.6 781.6 791.6 801.6 811.6 821.6 831.6 841.6 851.6 861.6 871.6 881.6 891.6 901.6 911.6 921.6">水及消防安全绝对不受二期过渡状态的波及。</tspan></text>
+</g>
+</g>
+</svg>

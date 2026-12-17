@@ -1,0 +1,191 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p10_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p10_mask_3">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p10_image_4" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p10_clip_1)">
+
+<g transform="matrix(.9302752,0,0,.9272727,48,180.48001)">
+<image id="p10_image_2" width="218" height="220" xlink:href="art/a71e913c129a6ec9.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="412.25" x="111.7 127.7 143.7 159.7">易佰酒店</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75 244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999 327.59999"> ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15">C</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="43.2 50.850004 59.050004 65.55 72.05 78 80.55 86.5 89.05 95.55">OMPETITIVE</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="102.05"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="104.6 111.1 118.15 124.65 130 136.5 143 145.55">ANALYSIS</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="152.05"> </tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="154.25 164.15 174.04999 183.94998">竞品分析</tspan></text>
+<g mask="url(#p10_mask_3)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p10_image_5" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<g transform="matrix(.7294964,0,0,.7285714,285.96,180.48001)">
+<image id="p10_image_6" width="278" height="280" xlink:href="art/2a4ad810159defec.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="412.25" x="328.25 344.25 360.25 376.25 392.25 408.25 424.25">维克多云享酒店</tspan></text>
+<g transform="matrix(.94766357,0,0,.953271,522,180.48001)">
+<image id="p10_image_7" width="214" height="214" xlink:href="art/41a0a7b126b59e56.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="412.25" x="569.7 585.7 601.7 617.7 633.7 649.7">易捷钻石酒店</tspan></text>
+<g transform="matrix(.9521127,0,0,.953271,757.2,180.48001)">
+<image id="p10_image_8" width="213" height="214" xlink:href="art/8d183d9f26e5e101.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="412.25" x="826.85 842.85 858.85 874.85">格林豪泰</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="596.95" x="48">劣</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="67.249">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="77.249 87.249 97.249 107.249 117.249 127.249 137.249 147.249 157.249">部分基础大床房仅约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="167.249 172.249 182.249 187.249">7–10</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="192.249 202.249 212.249 222.249 232.249 242.249">㎡，双人入住</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="576.1" x="67.249 77.249 87.249 97.249 107.249 117.249 127.249 137.249">时活动空间偏紧。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="67.249">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="77.249 87.249 97.249 107.249 117.249 127.249 137.249 147.249 157.249 167.249 177.249 187.249 197.249 207.249 217.249 227.249 237.249">部分基础大床房无窗，缺少自然采光。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="67.249">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="77.249 87.249 97.249 107.249 117.249 127.249 137.249 147.249 157.249 167.249 177.249 187.249 197.249 207.249 217.249 227.249 237.249">小面积房型展开行李后，床边通行空间</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="631.9" x="67.249 77.249 87.249 97.249 107.249">可能受限。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="631.9" x="117.249"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="491.25" x="48">优</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="68.207">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="78.207 88.207 98.207 108.207 118.207 128.207 138.207 148.207 158.207 168.207 178.207 188.207 198.207 208.207 218.207 228.207 238.207">邻近江汉路步行街，餐饮与购物方便。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="68.207">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="78.207 88.207 98.207 108.207 118.207 128.207 138.207">距江汉路地铁站</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="148.207">C</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="153.207 163.207 173.207 183.207">口步行约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="193.207 198.207 203.207">470</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="208.207 218.207 228.207 238.207">米，轨道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="502.55" x="68.207 78.207 88.207 98.207 108.207">交通方便。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="67.099">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="77.099 87.099 97.099 107.099 117.099 127.099 137.099 147.099 157.099">提供大床、双床及约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="167.099 172.099">25</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="177.099 187.099 197.099 207.099 217.099 227.099 237.099 247.099">㎡的商务双床房，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="531.9" x="67.099 77.099 87.099 97.099 107.099 117.099 127.099">房型选择较多。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="596.95" x="283.2">劣</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="302.45">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="312.45 322.45 332.45 342.45 352.45 362.45 372.45 382.45 392.45 402.45 412.45 422.45 432.45 442.45 452.45">自驾需使用店外收费公共停车场。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="584.55" x="302.45">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="584.55" x="312.45 322.45 332.45 342.45 352.45 362.45 372.45 382.45 392.45 402.45">到大智路地铁站步行约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="584.55" x="412.45 417.45 422.45"> 1 </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="584.55" x="427.45 432.45">km</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="584.55" x="437.45">。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="607.9" x="302.45">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="607.9" x="312.45 322.45 332.45 342.45 352.45 362.45 372.45 382.45 392.45 402.45 412.45 422.45 432.45 442.45 452.45 462.45 472.45">客房无法加床或婴儿床，亲子床位安排</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="302.45 312.45 322.45">受限。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="491.25" x="283.2">优</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="303.408">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="313.408 323.408 333.408 343.408 353.408 363.408 373.408 383.408 393.408 403.408 413.408 423.408 433.408 443.408 453.408 463.408 473.408 483.408">靠近巴公房子，便于步行游览黎黄陂路。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="303.408">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="313.408 323.408 333.408 343.408 353.408 363.408 373.408 383.408 393.408 403.408 413.408 423.408 433.408 443.408 453.408 463.408 473.408 483.408">有落地窗景观房和行政套房，房型体验有</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="502.55" x="303.408 313.408 323.408">层次。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="302.3">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="312.3 322.3 332.3 342.3 352.3 362.3 372.3 382.3 392.3 402.3 412.3 422.3 432.3 442.3 452.3 462.3 472.3 482.3">设咖啡厅、酒吧和健身房，住客有较多公</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="531.9" x="302.3 312.3 322.3 332.3 342.3 352.3">共停留空间。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="596.95" x="522">劣</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="541.25">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="551.25 561.25 571.25 581.25 591.25 601.25 611.25 621.25 631.25 641.25 651.25 661.25 671.25 681.25 691.25 701.25 711.25 721.25">门店位于金色未来大厦内，首次到达较依</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="576.1" x="541.25 551.25 561.25 571.25 581.25 591.25">赖楼宇导视。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="541.25">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="551.25 561.25 571.25 581.25 591.25 601.25 611.25 621.25 631.25 641.25 651.25 661.25">公开页面显示无店内餐厅。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="541.25">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="551.25 561.25 571.25 581.25 591.25 601.25 611.25 621.25 631.25 641.25 651.25 661.25 671.25 681.25 691.25 701.25 711.25 721.25 731.25">公开页面显示无停车场，自驾需另行安排。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="491.25" x="522">优</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="542.208">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="552.208 562.208 572.208 582.208 592.208 602.208 612.208 622.208 632.208 642.208 652.208 662.208 672.208 682.208 692.208 702.208">位于京汉大道，靠近循礼门地铁站。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="542.208">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="552.208">约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="562.208 567.208 572.208 577.208 587.208 592.208"> 15–20</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="597.208">㎡</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="607.208"> </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="612.208 622.208 632.208 642.208 652.208 662.208 672.208 682.208 692.208 702.208 712.208 722.208">的大床与双床房，覆盖基础</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="502.55" x="542.208 552.208 562.208 572.208 582.208">商旅需求。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="541.1">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="519.9" x="551.1 561.1 571.1 581.1 591.1 601.1 611.1 621.1 631.1 641.1 651.1 661.1 671.1 681.1 691.1">设大堂吧，可供等候与短暂停留。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="596.95" x="757.2">劣</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="776.449">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="786.449 796.449 806.449 816.449 826.449 836.449 846.449 856.449">部分基础大床房约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="866.449 871.449 876.449"> 15</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="564.1" x="881.449 891.449 901.449 911.449 921.449 931.449 941.449 951.449 961.449">㎡，双人带行李入住</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="576.1" x="776.449 786.449 796.449">偏紧。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="776.449">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="596.55" x="786.449 796.449 806.449 816.449 826.449 836.449 846.449 856.449 866.449 876.449 886.449 896.449 906.449 916.449 926.449 936.449">部分基础房型无窗，缺少自然采光。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="776.449">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="619.9" x="786.449 796.449 806.449 816.449 826.449 836.449 846.449 856.449 866.449 876.449 886.449 896.449 906.449 916.449 926.449 936.449">基础房与套间的空间体验差异明显。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="491.25" x="757.2">优</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="777.408">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="470.1" x="787.408 797.408 807.408 817.408 827.408 837.408 847.408 857.408 867.408 877.408 887.408 897.408 907.408 917.408 927.408 937.408 947.408 957.408 967.408">位于青岛路风貌区，步行游览老汉口方便。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="777.408">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="787.408 797.408 807.408 817.408 827.408 837.408">商务双床房约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="847.408 852.408 857.408"> 28</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="490.55" x="862.408 872.408 882.408 892.408 902.408 912.408 922.408 932.408 942.408">㎡，适合两人同行。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="513.9" x="776.299">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="513.9" x="786.299 796.299 806.299">套间约</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="513.9" x="816.299 821.299 826.299"> 40</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="513.9" x="831.299 841.299 851.299 861.299 871.299 881.299 891.299 901.299 911.299 921.299 931.299 941.299">㎡，房型面积选择较丰富。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="827.55"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="832.55 842.55 852.55 862.55 872.55 882.55 892.55">参考平日房价：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="902.55 907.55 912.55">188</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="917.55"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="922.55">元</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="932.55 937.55 942.55"> / </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="947.55">晚</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="882.55 892.55 902.55 912.55 922.55">距本场地：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="932.55 937.55 942.55">0.2</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="947.55 952.55">km</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="592.55"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="597.55 607.55 617.55 627.55 637.55 647.55 657.55">参考平日房价：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="667.55">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="672.55 677.55">86</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="682.55"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="687.55">元</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="697.55 702.55 707.55"> / </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="712.55">晚</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="657.55 667.55 677.55 687.55 697.55">距本场地：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="707.55">1</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="712.55 717.55">km</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="354.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="359.8 369.8 379.8 389.8 399.8 409.8 419.8">参考平日房价：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="429.8">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="434.8 439.8">71</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="444.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="449.8">元</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="459.8 464.8 469.8"> / </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="474.8">晚</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="409.8 419.8 429.8 439.8 449.8">距本场地：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="459.8 464.8 469.8">0.4</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="474.8 479.8">km</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="114.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="119.8 129.8 139.8 149.8 159.8 169.8 179.8">参考平日房价：</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="189.8">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="194.8 199.8">65</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="204.8"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="209.8">元</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="219.8 224.8 229.8"> / </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="169.1" x="234.8">晚</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="169.8 179.8 189.8 199.8 209.8">距本场地：</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="219.8 224.8 229.8">0.5</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="148.8" x="234.8 239.8">km</tspan></text>
+</g>
+</g>
+</svg>

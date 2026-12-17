@@ -1,0 +1,60 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p97_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p97_mask_4">
+<g transform="matrix(.02428125,0,0,.030150753,791.4,512.04)">
+<image id="p97_image_5" width="1280" height="199" xlink:href="art/e57a50f921178249.webp"/>
+</g>
+</mask>
+<mask id="p97_mask_7">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p97_image_8" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p97_clip_1)">
+
+<g transform="matrix(.40661753,0,0,.40651036,60,96)">
+<image id="p97_image_2" width="2170" height="725" xlink:href="art/e2dadbcdff5e440d.webp"/>
+</g>
+<g transform="matrix(.40280185,0,0,.40270344,66,403.56004)">
+<image id="p97_image_3" width="2170" height="725" xlink:href="art/00a7e7eb96d9499b.webp"/>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="411.25" x="76 96 116">白沙洲</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="411.25" x="136">-</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="411.25" x="146 166 186 206">颂夏酒店</tspan></text>
+<g mask="url(#p97_mask_4)">
+<g transform="matrix(.02428125,0,0,.030150753,791.4,512.04)">
+<image id="p97_image_6" width="1280" height="199" xlink:href="art/b4a2b71601dd0825.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 56.75 67.05 78.200008 82.55 92.850009 101.450008 105.8 115.25 125.55 136.7 141.05 152.2 162.5 172.8 177.15001 189.15001">SPECIALIZED DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="200.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="204.8 221.35">专项</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="237.9 254.45">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 44.65 51.45 58.8 65.6 72.4 78.65 81.5 88.85 96.799999 99.649997 106.45 112.7 120.049999 126.85 133.1 139.90001 147.85">MARKETING STRATEGY</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="154.65 157.15 159.65">   </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="162.15 171.7 181.25 190.8">营销策略</tspan></text>
+<g mask="url(#p97_mask_7)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p97_image_9" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="103.25" x="75.05 95.05 115.05">黎黄陂</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="103.25" x="135.05">-</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="103.25" x="145.05 165.05">龄舍</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="103.25" x="185.05 195.05 205.05 215.05">1927</tspan></text>
+</g>
+</g>
+</svg>

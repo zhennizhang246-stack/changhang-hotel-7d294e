@@ -1,0 +1,89 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p59_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p59_mask_2">
+<g transform="matrix(.32757507,0,0,.3274486,132.2,148.80005)">
+<image id="p59_image_3" width="553" height="1654" xlink:href="art/580e9e3cf8ed50c8.webp"/>
+</g>
+</mask>
+<mask id="p59_mask_5">
+<g transform="matrix(.32757507,0,0,.3273112,411.098,148.79999)">
+<image id="p59_image_6" width="553" height="1655" xlink:href="art/dd916d4fd2bf21aa.webp"/>
+</g>
+</mask>
+<mask id="p59_mask_8">
+<g transform="matrix(.32757507,0,0,.32733295,689.946,148.95001)">
+<image id="p59_image_9" width="553" height="1661" xlink:href="art/ef65f223a7591cbf.webp"/>
+</g>
+</mask>
+<mask id="p59_mask_11">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p59_image_12" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p59_clip_1)">
+
+<g mask="url(#p59_mask_2)">
+<g transform="matrix(.32757507,0,0,.3274486,132.2,148.80005)">
+<image id="p59_image_4" width="553" height="1654" xlink:href="art/e842671863cbe941.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="470.65" x="195.7 209.7 223.7 237.7">复古气质</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="470.65" x="473.898 487.898 501.898 515.898">艺术氛围</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="470.65" x="752.146 766.146 780.146 794.146">现代雅致</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="554.15" x="141.05 153.05 165.05 177.05 189.05 201.05 213.05 225.05 237.05 249.05 261.05 273.05 285.05 297.05">色调、材质等与街道整体复古文</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="567.1" x="141.05 153.05 165.05 177.05 189.05 201.05 213.05 225.05 237.05 249.05 261.05 273.05 285.05 297.05">化气质保持统一。不刻意仿古做</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="580.05" x="141.05 153.05 165.05 177.05 189.05 201.05 213.05 225.05 237.05 249.05 261.05 273.05 285.05 297.05">旧，用现代设计手法呼应在地文</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="593" x="141.05 153.05 165.05 177.05 189.05 201.05 213.05">化与历史肌理。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="556.9" x="418.54 430.54 442.54 454.54 466.54 478.54 490.54 502.54 514.54006 526.54006 538.54006 550.54006 562.54006 574.54006 586.54006">色彩、灯光与艺术陈设相互呼应，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="569.85" x="418.54 430.54 442.54 454.54 466.54 478.54 490.54 502.54 514.54006 526.54006 538.54006 550.54006 562.54006 574.54006">用戏剧化的手法形成空间层次。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="582.8" x="418.54 430.54 442.54 454.54 466.54 478.54 490.54 502.54 514.54006 526.54006 538.54006 550.54006 562.54006 574.54006">从汉口街巷和长江航运中提取元</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="595.75" x="418.54 430.54 442.54 454.54 466.54 478.54 490.54 502.54 514.54006 526.54006 538.54006 550.54006 562.54006 574.54006">素，用当代艺术手法融入酒店空</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="608.7" x="418.54 430.54">间。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="556" x="700.454 712.454 724.454 736.454 748.454 760.454 772.454 784.454 796.454 808.454 820.454 832.454 844.454 856.454">色调清爽，材质简洁，以利落的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="568.95" x="700.454 712.454 724.454 736.454 748.454 760.454 772.454 784.454 796.454 808.454 820.454 832.454 844.454 856.454">线条和有序的布局营造现代商旅</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="581.9" x="700.454 712.454 724.454 736.454 748.454 760.454 772.454 784.454 796.454 808.454 820.454 832.454 844.454 856.454">氛围。通过温润的材质和柔和的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="594.85" x="700.454 712.454 724.454 736.454 748.454 760.454 772.454 784.454 796.454 808.454 820.454 832.454 844.454 856.454">灯光，在满足办公与会客需求的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="FangSong"><tspan y="607.8" x="700.454 712.454 724.454 736.454 748.454 760.454 772.454 784.454 796.454 808.454 820.454 832.454 844.454 856.454">同时，保留休息空间的舒适感。</tspan></text>
+<g mask="url(#p59_mask_5)">
+<g transform="matrix(.32757507,0,0,.3273112,411.098,148.79999)">
+<image id="p59_image_7" width="553" height="1655" xlink:href="art/c1ff2d2d298f5f2e.webp"/>
+</g>
+</g>
+<g mask="url(#p59_mask_8)">
+<g transform="matrix(.32757507,0,0,.32733295,689.946,148.95001)">
+<image id="p59_image_10" width="553" height="1661" xlink:href="art/bb15e9e43e203f24.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="483.35" x="193.7 198.7 203.7 208.7 213.7 218.7 223.7 228.7 233.7 238.7 243.7 248.7">Vintage vibe</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="483.35" x="454.398 459.398 464.398 469.398 474.398 479.398 484.398 489.398 494.398 499.398 504.398 509.398 514.398 519.398 524.398 529.398 534.398 539.398 544.398">Artistic atmosphere</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="FangSong"><tspan y="483.35" x="742.646 747.646 752.646 757.646 762.646 767.646 772.646 777.646 782.646 787.646 792.646 797.646 802.646 807.646 812.646">Modern Elegance</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="36.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="39.25 45.85 53 60.75 65.65 72.25 79.4 85.450008 88.100009 94.700008 102.450008 109.05 111.700008 117.75001 120.40001 128.15001 135.3 137.95 145.09999">PROJECT POSITIONING</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="152.85"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="155.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="157.25 166.8 176.35 185.90001">概念意向</tspan></text>
+<g mask="url(#p59_mask_11)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p59_image_13" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

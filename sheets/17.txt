@@ -1,0 +1,72 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p17_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p17_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p17_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p17_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75 244.35 255.75 268 279.4 287.94999 299.34999 310.74998 316.19999 327.59999"> ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="333.05 349.59999 366.14997 382.69996">城市研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 42.65 49.7 57.350004 64.4 71.450008 78.50001 84.450008 87.00001 93.50001 100.55001 107.05001 112.40001 118.90001 125.40001 127.95001 134.45001">PRODUCT ANALYSIS </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="137"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="139.2">产</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="148.75 158.65 168.54999">品分析</tspan></text>
+<g mask="url(#p17_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p17_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="192.9" x="493.05 501.05 509.05 517.05 525.05 533.05 541.05 549.05 557.05 565.05 573.05 581.05 589.05 597.05 605.05 613.05 621.05 629.05 637.05 645.05 653.05 661.05 669.05 677.05 685.05 693.05 701.05 709.05 717.05 725.05 733.05">                               </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="192.9" x="741.05 757.05 773.05 789.05 805.05 821.05">主力房型平日</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="192.9" x="837.05"> </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="Arial"><tspan y="192.9" x="845.05">¥</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="192.9" x="853.95 861.95 869.95">500</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="192.9" x="877.95 893.95">／夜</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="220.95" x="493.05 507.05 521.05 535.05 549.05 563.05 577.05 591.05 605.05 619.05 633.05 647.05 661.05 675.05 689.05 703.05 717.05 731.05 745.05">本次竞品样本中，周边经济型酒店参考价为</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="220.95" x="759.05 766.05 773.05 780.05 787.05 801.05 808.05 815.05"> 100–199</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="220.95" x="822.05 836.05 850.05 864.05">元／晚，</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="220.95" x="878.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="220.95" x="885.05 899.05">主题</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="249.5" x="493.05 507.05 521.05 535.05 549.05 563.05">精品民宿约为</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="249.5" x="577.05 584.05 591.05 598.05 605.05 619.05 626.05 633.05 640.05 647.05"> 830–1,430</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="249.5" x="654.05 668.05 682.05 696.05 710.05 724.05">元／晚。长航</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="249.5" x="738.05">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="249.5" x="752.05 766.05 780.05 794.05 808.05 822.05 836.05 850.05 864.05 878.05">一元里将主力房型定在</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="249.5" x="892.05 899.05 906.05">500</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="278.05" x="493.05 507.05 521.05 535.05 549.05 563.05 577.05 591.05 605.05 619.05 633.05 647.05 661.05 675.05 689.05 703.05 717.05 731.05 745.05 759.05 773.05 787.05 801.05 815.05 829.05 843.05 857.05 871.05 885.05 899.05">元／晚，面向愿意为住宿升级付费、预算尚未达到高价主题民宿的客</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="306.6" x="493.05 507.05 521.05 535.05 549.05 563.05 577.05 591.05 605.05 619.05 633.05 647.05 661.05 675.05 689.05 703.05 717.05 731.05 745.05 759.05 773.05 787.05 801.05 815.05 829.05 843.05 857.05 871.05 885.05 899.05">群。以客房舒适度与设计品质支撑基础房价，以航运档案展示和汉口</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="335.15" x="493.05 507.05 521.05 535.05 549.05 563.05 577.05 591.05 605.05 619.05 633.05 647.05 661.05 675.05">水岸漫游提供专程来住的理由。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="436.1" x="493 501 509 517 525 533 541 549 557 565 573 581 589 597">              </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="436.1" x="605 621 637 653 669 685 701 717 733 749 765 781 797 813 829 845 861 877 893">以百年航运文化为特色的汉口滨江精品酒店</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="484.45" x="493 507">长航</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="484.45" x="521">·</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="484.45" x="535 549 563 577 591 605 619 633 647 661 675 689 703 717 731 745 759 773 787 801 815 829 843 857 871 885 899">一元里面向城市短住与周末微度假客群，把百年航运文化融入</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="513" x="493 507 521 535 549 563 577 591 605 619 633 647 661 675 689 703 717 731 745 759 773 787 801 815 829 843 857 871 885 899">一次入住。住客在酒店首层通过船票、航线图与船舶档案读懂汉口与</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="541.55" x="493 507 521 535 549 563 577 591 605 619 633 647">长江的关系，再从沿江大道</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="541.55" x="661 668 675">147</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="541.55" x="682 696 710 724 738 752 766 780 794 808 822 836 850 864 878 892">号步行走进江滩与老街。住一晚，读</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="SimSun"><tspan y="570.1" x="493 507 521 535 549 563 577 591 605">懂一段汉口水岸史。</tspan></text>
+</g>
+</g>
+</svg>

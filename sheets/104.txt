@@ -1,0 +1,55 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p104_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p104_mask_2">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p104_image_3" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p104_clip_1)">
+
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15 39 46.35 53.149999 59.949998 66.75 73 81.5 88.3 95.65 101.9 104.75 113.25 121.2 128.55 135.35">INVESTMENT MODEL</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="141 143.65">  </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="146.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="148.5 158.05 167.6 177.15001">投资模型</tspan></text>
+<g mask="url(#p104_mask_2)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p104_image_4" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="231.55" x="404.875 424.875 444.875 464.875 484.875 504.875 524.875 544.875 564.875 584.875">长航酒店｜一二期定位</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="254.7" x="271.275">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="254.7" x="287.275 303.275 319.275 335.275 351.275 367.275 383.275 399.275 415.275 431.275 447.275 463.275 479.275 495.275 511.275 527.275 543.275 559.275 575.275 591.275 607.275 623.275 639.275 655.275 671.275 687.275 703.275 719.275 735.275">一期先做一间能住进老汉口的人文民宿，两期合体后，再把临江、</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="283.5" x="367.275 383.275 399.275 415.275 431.275 447.275 463.275 479.275 495.275 511.275 527.275 543.275 559.275 575.275 591.275 607.275 623.275">入巷与庭院停留串成完整的旅居体验。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="283.5" x="639.275">”</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="340.5" x="373.125 393.125 413.125 433.125">一期预热</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="340.5" x="453.125 463.125 483.125"> · </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="340.5" x="493.125 513.125 533.125 553.125 573.125 593.125 613.125">老汉口人文民宿</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="369.65" x="215.125 231.125 247.125 263.125 279.125 295.125 311.125 327.125 343.125 359.125 375.125 391.125 407.125 423.125 439.125 455.125 471.125 487.125 503.125 519.125 535.125 551.125 567.125 583.125 599.125 615.125 631.125 647.125 663.125 679.125 695.125 711.125 727.125 743.125 759.125 775.125">先以小体量独立开业，在首层用老船票、航线图与船舶档案讲述汉口的航运故事。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="398.45" x="195.125 211.125 227.125 243.125 259.125 275.125 291.125">住客从沿江大道</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="398.45" x="307.125 315.125 323.125">147</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="398.45" x="331.125 347.125 363.125 379.125 395.125 411.125 427.125 443.125 459.125 475.125 491.125 507.125 523.125 539.125 555.125 571.125 587.125 603.125 619.125 635.125 651.125 667.125 683.125 699.125 715.125 731.125 747.125 763.125 779.125 795.125">号出发，步行走进江滩和老街，让一次短住成为认识老汉口的起点。</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="453.7" x="283.125 303.125 323.125 343.125 363.125">二期＋一期</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="453.7" x="383.125 393.125 413.125"> · </tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="20.050002" font-family="FangSong"><tspan y="453.7" x="423.125 443.125 463.125 483.125 503.125 523.125 543.125 563.125 583.125 603.125 623.125 643.125 663.125 683.125 703.125">江滩与老汉口之间的滨江精品酒店</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="482.85" x="263.125 279.125 295.125 311.125 327.125 343.125 359.125 375.125 391.125 407.125 423.125 439.125 455.125 471.125 487.125 503.125 519.125 535.125 551.125 567.125 583.125 599.125 615.125 631.125 647.125 663.125 679.125 695.125 711.125 727.125">两期合体后，串联沿江入口、内院客房与具备江景条件的观景空间。</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="FangSong"><tspan y="511.65" x="239.125 255.125 271.125 287.125 303.125 319.125 335.125 351.125 367.125 383.125 399.125 415.125 431.125 447.125 463.125 479.125 495.125 511.125 527.125 543.125 559.125 575.125 591.125 607.125 623.125 639.125 655.125 671.125 687.125 703.125 719.125 735.125 751.125">住客可以出门走江滩、入巷访老街，回来在庭院歇脚，或在窗边坐下看江。</tspan></text>
+</g>
+</g>
+</svg>

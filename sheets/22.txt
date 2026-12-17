@@ -1,0 +1,103 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p22_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p22_mask_2">
+<g transform="matrix(.3294266,0,0,.32834146,800.446,292.926)">
+<image id="p22_image_3" width="143" height="82" xlink:href="art/c3340c460a10b4bc.webp"/>
+</g>
+</mask>
+<mask id="p22_mask_5">
+<g transform="matrix(.32931293,0,0,.32795239,150.844,289.597)">
+<image id="p22_image_6" width="147" height="84" xlink:href="art/f5e6b7f58c9122a7.webp"/>
+</g>
+</mask>
+<mask id="p22_mask_8">
+<g transform="matrix(.3294898,0,0,.32813097,478.808,289.919)">
+<image id="p22_image_9" width="147" height="84" xlink:href="art/9ad5ed4a4fdf18a3.webp"/>
+</g>
+</mask>
+<mask id="p22_mask_11">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p22_image_12" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p22_clip_1)">
+
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="244.6" x="751.418 765.31808 779.2181 793.1181 807.0181 820.91818 834.8182 848.7182 862.6182 876.51828">回到窗边看今天的长江</tspan></text>
+<g mask="url(#p22_mask_2)">
+<g transform="matrix(.3294266,0,0,.32834146,800.446,292.926)">
+<image id="p22_image_4" width="143" height="82" xlink:href="art/76d9f9291e8e474a.webp"/>
+</g>
+</g>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="425.151" x="739.1 753.1 767.1 781.1 795.1 809.1 823.1 837.1 851.1 865.1 879.1 893.1 907.1">回到酒店后，在具备江景条件</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="446.951" x="739.1 753.1 767.1 781.1 795.1 809.1 823.1 837.1 851.1 865.1 879.1 893.1 907.1">的窗边坐下来，看船经过、看</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="468.751" x="739.1 753.1 767.1 781.1 795.1 809.1 823.1 837.1 851.1 865.1 879.1 893.1 907.1">人在江滩散步。大堂里读到的</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="490.551" x="739.1 753.1 767.1 781.1 795.1 809.1 823.1 837.1 851.1 865.1 879.1 893.1 907.1">航运史，就有了一个眼前可见</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="512.351" x="802.1 816.1 830.1 844.1">的场景。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="379.779" x="756.198 770.098 783.99807 797.8981">临江窗边</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="379.779" x="811.798 818.698 832.598"> · </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="379.779" x="839.498 853.398 867.29806 881.19808">观江停留</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="241.55" x="146.464 160.364 174.26399 188.16399">以江为路</tspan></text>
+<g mask="url(#p22_mask_5)">
+<g transform="matrix(.32931293,0,0,.32795239,150.844,289.597)">
+<image id="p22_image_7" width="147" height="84" xlink:href="art/59710bb735e47a40.webp"/>
+</g>
+</g>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="425.604" x="84.791 98.791 112.791 126.791 140.791 154.791 168.791 182.791 196.791 210.791 224.791 238.791 252.791 266.79103">用老船票、航线图与船舶档案，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="447.404" x="91.791 105.791 119.791 133.791 147.791 161.791 175.791 189.791 203.791 217.791 231.791 245.791 259.79103">讲清过去人们从哪里登船、沿</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="469.204" x="140.791 154.791 168.791 182.791 196.791 210.791">江去往哪里。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="376.554" x="149.494 163.394 177.29399 191.19399">航运档案</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="241.9" x="446.693 460.593 474.49299 488.39299 502.29298 516.193 530.093 543.99307">在汉口走向近代化</tspan></text>
+<g mask="url(#p22_mask_8)">
+<g transform="matrix(.3294898,0,0,.32813097,478.808,289.919)">
+<image id="p22_image_10" width="147" height="84" xlink:href="art/59710bb735e47a40.webp"/>
+</g>
+</g>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="425.148" x="411.252 425.252 439.252 453.252 467.252 481.252 495.252 509.252 523.252 537.252 551.252 565.252 579.252">在航线图旁放一张今天的步行</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="446.948" x="411.252 425.252 439.252 453.252 467.252 481.252 495.252 509.252 523.252 537.252 551.252 565.252 579.252">地图。住客从酒店出发，先到</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="468.748" x="411.252 425.252 439.252 453.252 467.252 481.252 495.252 509.252 523.252 537.252 551.252 565.252 579.252">汉口江滩看江，再折入黎黄陂</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="490.548" x="411.252 425.252 439.252 453.252 467.252 481.252 495.252 509.252 523.252 537.252 551.252 565.252 579.252">路，看开埠时期留下的街巷与</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="512.348" x="481.252 495.252 509.252">建筑。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="377.956" x="417.533 431.43299 445.33299 459.23298">沿江大道</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="377.956" x="473.133 480.033 486.93299">147</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="377.956" x="493.833">号</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="377.956" x="507.733 514.633 528.533"> · </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="14.05" font-family="FangSong"><tspan y="377.956" x="535.433 549.333 563.23306 577.13308">步行路线</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 46.45 50.8 60.25 70.55 74.9 86.05 96.350009 106.65001 116.95001 127.250019 138.40001 149.55">SITE RESEARCH</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="160.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="165.2 181.75 198.3">前期调</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="214.85">研</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="230.15"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="235.8">|</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="239.75"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="245.2 256.35 268.35 279.5 290.65 300.94999 311.24998">CONCEPT</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="41.95" x="320.7"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="324.65 341.19999 357.74998 374.29997">概念研究</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="36.15 45.25 52.05 54.35 61.149999 67.399997 74.2">WU HAN </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="76.5 83.3 90.100009 95.200008 100.9 107.700008 114.50001 120.75001 123.05001 125.35001 131.6 139 145.8 151.5 153.8 160.6 162.90001 168.6">CULTURE: PORT CITY</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="57.75" x="174.85"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="57.75" x="177.05 187.45 197.84999 208.24999 218.64998 229.04998 239.44997 249.84996 260.24998 270.64997 281.04997">武汉与长航集团的共同点</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="72.55" x="36.15 41.850004 48.65 54.9 61.7 67.95 70.25 76.5 83.3 90.100009 92.40001 99.20001 106.60001 114.55001 122.50001 128.75 135.55 142.35">TRADE AND COMMERCE</tspan></text>
+<text fill="#4b4d4f" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="72.55" x="148.6"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="72.55" x="150.9 161.29999">自古</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="72.55" x="171.7 182.09999 192.49999 202.89998 213.29998 223.69997 234.09996 244.49996 254.89995 265.29997 275.69996 286.09996 296.49995 306.89994 317.29994 327.69993 338.0999 348.4999 358.8999 369.2999 379.6999 390.09989 400.49989 410.89988 421.29988 431.69987 442.09986 452.49986 462.89985 473.29985 483.69984 494.09983 504.49983 514.89987 525.29989 535.6999 546.0999 556.49996 566.89999 577.3 587.7 598.10006 608.50009">都沿着长江展开，同在汉口商埠的历史中留下印记，并随着交通方式和城市生活的变化不断转型。</tspan></text>
+<g mask="url(#p22_mask_11)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p22_image_13" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+</g>
+</g>
+</svg>

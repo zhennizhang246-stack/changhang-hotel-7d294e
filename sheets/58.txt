@@ -1,0 +1,77 @@
+<svg style="display:block;width:100%;height:100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1008" height="756" viewBox="0 0 1008 756">
+<defs>
+<clipPath id="p58_clip_1">
+<path d="M0 0H1008V756H0Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="p58_mask_4">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p58_image_5" width="964" height="94" xlink:href="art/97b73d1bf4c37e00.webp"/>
+</g>
+</mask>
+</defs>
+<g>
+<g clip-path="url(#p58_clip_1)">
+
+<g transform="matrix(.20018152,0,0,.20025315,494.4,384.00004)">
+<image id="p58_image_2" width="1763" height="948" xlink:href="art/afad6b6e931a87fc.webp"/>
+</g>
+<g transform="matrix(.25800003,0,0,.25809784,625.8,185.99999)">
+<image id="p58_image_3" width="1200" height="736" xlink:href="art/089100055c73144e.webp"/>
+</g>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="478.05" x="234.95 251.05 267.15 283.25 299.35 315.45 331.55003 347.65003 363.75004 379.85005 395.95005 412.05006 428.15007 444.25007 460.35008">复合社交公区（一层及屋顶花园）</tspan></text>
+<text fill="#b48b34" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.95" font-family="SimSun"><tspan y="478.05" x="234.95 251.05 267.15 283.25 299.35 315.45 331.55003 347.65003 363.75004 379.85005 395.95005 412.05006 428.15007 444.25007 460.35008">复合社交公区（一层及屋顶花园）</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri"><tspan y="493.5" x="264"> </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="493.5" x="266.7 278.7 290.7 302.7 314.7 326.7 338.7 350.7">将酒店大堂升级为</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="493.5" x="362.7">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="493.5" x="374.7 386.7">长航</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri"><tspan y="493.5" x="398.7">·</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri"><tspan y="493.5" x="401.75"> </tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="493.5" x="404.45 416.45 428.45 440.45 452.45">码头会客厅</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="493.5" x="464.45">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="522.3" x="302.45 314.45 326.45 338.45">一层引入</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="522.3" x="350.45">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="522.3" x="362.45 374.45 386.45 398.45">江海咖啡</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri"><tspan y="522.3" x="410.45">+</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="522.3" x="416.45 428.45 440.45 452.45">在地早茶</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="522.3" x="464.45">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="266.45 278.45 290.45 302.45">屋顶打造</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="314.45">“</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="326.45 338.45 350.45 362.45">微醺酒廊</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="Calibri"><tspan y="536.7" x="374.45">+</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="380.45 392.45 404.45 416.45 428.45 440.45">露台观江座席</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="452.45">”</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="536.7" x="464.45">，</tspan></text>
+<text fill="#808080" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="12" font-family="SimSun"><tspan y="565.5" x="200.45 212.45 224.45 236.45 248.45 260.45 272.45 284.45 296.45 308.45 320.45 332.45 344.45 356.45 368.45 380.45 392.45 404.45 416.45 428.45 440.45 452.45 464.45">形成白天连通江滩、夜晚俯瞰江风的立体商业磁场。</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="Arial"><tspan y="41.65" x="36.15 45.300004 49.65 60.800004 65.15 75.450008 79.8 90.950008 101.25001 111.55001 115.90001 127.90001">T H E DESIGN</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9.95" font-family="Arial"><tspan y="42.1" x="139.05"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="143.55 160.1">概念</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="15.35" font-family="SimSun"><tspan y="41.65" x="176.65 193.2">设计</tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="36.15"> </tspan></text>
+<text fill="#57585b" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="38.8 44.85 47.5 54.65 61.25 67.3 70.5 76.55 82 89.75 97.5 104.65 107.3 113.9 121.05 128.2 130.84999 137.99999 145.74999 153.49999 159.54999 165.59999 173.34999 179.95 182.59999 190.34999 196.95 204.09999 211.24999 217.84999 224.99999 227.64998 233.69998 240.29999 247.44998 250.09998 255.54998 258.19999 264.24998 266.89997 273.49998">FIRST-FLOOR AND ROOFTOP GARDEN FACILITIES</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="280.1"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="Arial"><tspan y="60.05" x="282.3"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="284.5 294.05 303.59999 313.14997 322.69996">一层及屋顶</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="10.2" font-family="SimSun"><tspan y="60.05" x="332.25 341.8 351.34999 360.89997">花园设施</tspan></text>
+<g mask="url(#p58_mask_4)">
+<g transform="matrix(.1114108,0,0,.11106382,450.36,702)">
+<image id="p58_image_6" width="964" height="94" xlink:href="art/bbe5dd3c7cdb2bc3.webp"/>
+</g>
+</g>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="32.05" font-family="Cambria"><tspan y="63.1" x="780.5 798.5 820.45 840.4 862.2 881.75 888.8 910.75 930.7 952.5">CHANG HANG</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="936.95 940.3 944.14999 947.44998">THE </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="33.5" x="948.95"> </tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="932.45">W</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="937.1">U</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="940.65">H</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="944.55">A</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="5.05" font-family="Cambria"><tspan y="39" x="947.85">N</tspan></text>
+<path d="M780.6 186H934.43997V211.56H780.6Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="199.25" x="787.65 792.15 796.65 801.15 805.65 810.15 814.65 819.15 823.65 828.15 832.65 837.15 841.65 846.15 850.65 855.15 859.65 864.15 868.65 873.15 877.65 882.15 886.65 891.15 895.65 900.15 904.65 909.15 913.65 918.15">Looking over the city at night</tspan></text>
+<path d="M494.4 384H601.8V404.64H494.4Z" fill="#1a1a1a" fill-rule="evenodd"/>
+<text fill="#ffffff" xml:space="preserve" transform="matrix(1 0 0 1 0 0)" font-size="9" font-family="FangSong"><tspan y="397.25" x="501.45 505.95 510.45 514.95 519.45 523.95 528.45 532.95 537.45 541.95 546.45 550.95 555.45 559.95 564.45 568.95 573.45 577.95 582.45 586.95 591.45 595.95">Riverside Terrace Seat</tspan></text>
+<g transform="matrix(.30637364,0,0,.3064317,288,168)">
+<image id="p58_image_7" width="1092" height="681" xlink:href="art/3d26da7c784bc797.webp"/>
+</g>
+</g>
+</g>
+</svg>
