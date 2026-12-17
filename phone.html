@@ -3,14 +3,14 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
-<title>武汉长航酒店概念设计汇报｜手机竖版</title><meta name="description" content="从沿江大道147号出发，走进长航酒店的空间设计。竖屏阅读，轻触目录跳转章节。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/phone.html?v=white9"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜手机竖版"><meta property="og:description" content="从沿江大道147号出发，走进长航酒店的空间设计。竖屏阅读，轻触目录跳转章节。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/phone.html?v=white9"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
+<title>武汉长航酒店概念设计汇报｜手机竖版</title><meta name="description" content="从沿江大道147号出发，走进长航酒店的空间设计。竖屏阅读，轻触目录跳转章节。"><link rel="canonical" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/phone.html?v=ivory10"><link rel="image_src" href="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:title" content="武汉长航酒店概念设计汇报｜手机竖版"><meta property="og:description" content="从沿江大道147号出发，走进长航酒店的空间设计。竖屏阅读，轻触目录跳转章节。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/phone.html?v=ivory10"><meta property="og:image" content="https://zhennizhang246-stack.github.io/changhang-hotel-7d294e/7.jpg"><meta property="og:image:alt" content="武汉长航酒店建筑航拍"><meta property="og:site_name" content="武汉长航酒店">
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,300;1,400;1,500&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/>
 <style>
   :root {
-    --paper:    #FFFFFF;   /* warm cream / ivory paper canvas */
+    --paper:    #FAF7F0;   /* warm cream / ivory paper canvas */
     --paper-2:  #E6E0CE;
     --ink:      #1F2BE0;   /* electric cobalt / royal blue */
     --ink-soft: #5560E5;   /* lighter cobalt for secondary marks */
@@ -1135,7 +1135,7 @@ port.id='harbor'
 let seed=147
 const rnd=()=>((seed=seed*16807%2147483647)/2147483647)
 const many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
-const ink='#264677',paper='#ffffff'
+const ink='#264677',paper='#faf7f0'
 function glints(n,x,y,w,h){
  return many(n,i=>{const v=rnd(),u=x+(rnd()-.5)*w*(.42+v),z=y+h*v,l=1+rnd()*w*.21
  return '<path opacity="'+(.12+rnd()*.55)+'" d="M'+u+' '+z+'l'+l+' -.5 -'+l*.41+' .85" style="animation-delay:-'+rnd()*6+'s"/>'})
@@ -1170,7 +1170,7 @@ const quay=port.querySelector('svg')
 const ns='http://www.w3.org/2000/svg'
 const people=document.createElementNS(ns,'g')
 quay.append(people)
-people.innerHTML='<path fill="#ffffff" stroke="#28446a" d="M1448 204L1488 225H1497L1457 204Z"/><path d="M1450 204v-8l40 21v8M1470 215v-8"/><path fill="#203959" d="M1499 225v-12h7v12Z"/>'
+people.innerHTML='<path fill="#faf7f0" stroke="#28446a" d="M1448 204L1488 225H1497L1457 204Z"/><path d="M1450 204v-8l40 21v8M1470 215v-8"/><path fill="#203959" d="M1499 225v-12h7v12Z"/>'
 const travelers=[0,1,2,3,4].map(i=>{
  const g=document.createElementNS(ns,'g')
  const c=['#173357','#785e44','#294873','#193457','#526985'][i]
